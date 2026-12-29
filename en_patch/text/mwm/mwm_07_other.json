@@ -1,0 +1,6208 @@
+{
+  "msg_battlemenu_00.mwm": {
+    "sources": [
+      "msg/msg_battlemenu_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "たたかう",
+        "en": "Fight"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "にげる",
+        "en": "Run"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "合体技",
+        "en": "Union Skill"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "スキル技",
+        "en": "Skills"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "固有技",
+        "en": "Unique Skill"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "集中攻撃",
+        "en": "All-Out Attack"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "アイテム",
+        "en": "Items"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "防御",
+        "en": "Defend"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "ためる",
+        "en": "Charge"
+      }
+    ]
+  },
+  "msg_battleresult_00.mwm": {
+    "sources": [
+      "msg/msg_battleresult_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "[STR ITEM_NAME]",
+        "en": "[STR ITEM_NAME]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "[STR CHARACTER]は、",
+        "en": "[STR CHARACTER]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "「[STR SKILL_NAME]」を習得した!",
+        "en": "learned \"[STR SKILL_NAME]\"!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "「[STR SKILL_NAME]」がLv[NUM LEVEL]になった!",
+        "en": "\"[STR SKILL_NAME]\" reached Lv[NUM LEVEL]!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "HP:[NUM HP_BEFORE]→[COL SYS_GRE][NUM HP_AFTER][COL SYS_DEF]",
+        "en": "HP:[NUM HP_BEFORE]->[COL SYS_GRE][NUM HP_AFTER][COL SYS_DEF]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "HP:[NUM HP_BEFORE]→[NUM HP_AFTER]",
+        "en": "HP:[NUM HP_BEFORE]->[NUM HP_AFTER]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "力:[NUM STR_BEFORE]→[COL SYS_GRE][NUM STR_AFTER][COL SYS_DEF]",
+        "en": "STR:[NUM STR_BEFORE]->[COL SYS_GRE][NUM STR_AFTER][COL SYS_DEF]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "力:[NUM STR_BEFORE]→[NUM STR_AFTER]",
+        "en": "STR:[NUM STR_BEFORE]->[NUM STR_AFTER]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "可愛さ:[NUM CUTE_BEFORE]→[COL SYS_GRE][NUM CUTE_AFTER][COL SYS_DEF]",
+        "en": "CUTE:[NUM CUTE_BEFORE]->[COL SYS_GRE][NUM CUTE_AFTER][COL SYS_DEF]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "可愛さ:[NUM CUTE_BEFORE]→[NUM CUTE_AFTER]",
+        "en": "CUTE:[NUM CUTE_BEFORE]->[NUM CUTE_AFTER]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "頑丈さ:[NUM VIT_BEFORE]→[COL SYS_GRE][NUM VIT_AFTER][COL SYS_DEF]",
+        "en": "VIT:[NUM VIT_BEFORE]->[COL SYS_GRE][NUM VIT_AFTER][COL SYS_DEF]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "頑丈さ:[NUM VIT_BEFORE]→[NUM VIT_AFTER]",
+        "en": "VIT:[NUM VIT_BEFORE]->[NUM VIT_AFTER]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "素早さ:[NUM AGI_BEFORE]→[COL SYS_GRE][NUM AGI_AFTER][COL SYS_DEF]",
+        "en": "AGI:[NUM AGI_BEFORE]->[COL SYS_GRE][NUM AGI_AFTER][COL SYS_DEF]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "素早さ:[NUM AGI_BEFORE]→[NUM AGI_AFTER]",
+        "en": "AGI:[NUM AGI_BEFORE]->[NUM AGI_AFTER]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "心:[NUM MIND_BEFORE]→[COL SYS_GRE][NUM MIND_AFTER][COL SYS_DEF]",
+        "en": "MIND:[NUM MIND_BEFORE]->[COL SYS_GRE][NUM MIND_AFTER][COL SYS_DEF]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "心:[NUM MIND_BEFORE]→[NUM MIND_AFTER]",
+        "en": "MIND:[NUM MIND_BEFORE]->[NUM MIND_AFTER]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "運:[NUM LUCK_BEFORE]→[COL SYS_GRE][NUM LUCK_AFTER][COL SYS_DEF]",
+        "en": "LUCK:[NUM LUCK_BEFORE]->[COL SYS_GRE][NUM LUCK_AFTER][COL SYS_DEF]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "運:[NUM LUCK_BEFORE]→[NUM LUCK_AFTER]",
+        "en": "LUCK:[NUM LUCK_BEFORE]->[NUM LUCK_AFTER]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "[STR CHARACTER]は、Lv[NUM LEVEL]になった!",
+        "en": "[STR CHARACTER] reached Lv[NUM LEVEL]!"
+      }
+    ]
+  },
+  "msg_battlesystem_00.mwm": {
+    "sources": [
+      "msg/msg_battlesystem_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "逃げ出した!",
+        "en": "Got away safely!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "逃げるのに失敗した!",
+        "en": "Couldn't escape!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "[STR CHARA_NAME]は防御している!",
+        "en": "[STR CHARA_NAME] is defending!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "[STR CHARA_NAME]は精神力をためている!",
+        "en": "[STR CHARA_NAME] is charging spirit!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "[STR ITEM_NAME_0]を獲得!",
+        "en": "Obtained [STR ITEM_NAME_0]!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "[STR ITEM_NAME_1]、",
+        "en": "[STR ITEM_NAME_1], "
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "[STR ITEM_NAME_2]、",
+        "en": "[STR ITEM_NAME_2], "
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "[STR CHARA_NAME]は逃げ出した!",
+        "en": "[STR CHARA_NAME] fled!"
+      }
+    ]
+  },
+  "msg_chapter_00.mwm": {
+    "sources": [
+      "msg/msg_chapter_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "第[NUM chapter_no]章",
+        "en": "Chapter [NUM chapter_no]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "第一章のタイトル",
+        "en": "Chapter 1 Title"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "第二章のタイトル",
+        "en": "Chapter 2 Title"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "第三章のタイトル",
+        "en": "Chapter 3 Title"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "第四章のタイトル",
+        "en": "Chapter 4 Title"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "第五章のタイトル",
+        "en": "Chapter 5 Title"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "第六章のタイトル",
+        "en": "Chapter 6 Title"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "第七章のタイトル",
+        "en": "Chapter 7 Title"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "第八章のタイトル",
+        "en": "Chapter 8 Title"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "第九章のタイトル",
+        "en": "Chapter 9 Title"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "第十章のタイトル",
+        "en": "Chapter 10 Title"
+      }
+    ]
+  },
+  "msg_dance_00.mwm": {
+    "sources": [
+      "dance/msg/msg_dance_00.mwm",
+      "pkdata/dance.kpd::msg/msg_dance_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "中断メニュー",
+        "en": "Pause Menu"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "ゲームに戻る",
+        "en": "Resume Game"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "リプレイに戻る",
+        "en": "Resume Replay"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "ダンス終了",
+        "en": "Quit Dance"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "リプレイ終了",
+        "en": "Quit Replay"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "はい",
+        "en": "Yes"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "いいえ",
+        "en": "No"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "ダンスを終了しますか?",
+        "en": "Quit Dance Mode?"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "リプレイを終了しますか?",
+        "en": "Quit Replay?"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "戻る",
+        "en": "Back"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "決定",
+        "en": "Confirm"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ダンスモード:設定選択",
+        "en": "Dance Mode: Setup"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ダンスモード:BGM選択",
+        "en": "Dance Mode: BGM Select"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "ダンスモード:ステージ選択",
+        "en": "Dance Mode: Stage Select"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "ダンスモード:成績発表",
+        "en": "Dance Mode: Results"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "BGM選択",
+        "en": "BGM Select"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ステージ選択",
+        "en": "Stage Select"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "リプレイ観賞",
+        "en": "Watch Replay"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "ダンススタート",
+        "en": "Start Dance"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "♪[STR BGM_NAME]",
+        "en": "[STR BGM_NAME]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ハイスコア",
+        "en": "High Score"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "[NUM SCORE]P",
+        "en": "[NUM SCORE]P"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "リプレイ再生",
+        "en": "Play Replay"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "リプレイ保存",
+        "en": "Save Replay"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "リトライ",
+        "en": "Retry"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "成績",
+        "en": "Results"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "[COL SYS_NAM][STR ITEM_NAME][COL SYS_DEF]を入手しました。",
+        "en": "Obtained [COL SYS_NAM][STR ITEM_NAME][COL SYS_DEF]."
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "設定を決めてダンススタートしてください。",
+        "en": "Choose your settings and start dancing."
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "ダンスで使用するBGMを選択します。",
+        "en": "Select the BGM to use for dancing."
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "ダンスで使用するステージを選択します。",
+        "en": "Select the stage to use for dancing."
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "保存したリプレイを観賞します。",
+        "en": "Watch a saved dance replay."
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "ダンスをスタートします。",
+        "en": "Start dancing."
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "BGMを選んでください。",
+        "en": "Please select a BGM."
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "ステージを選んでください。",
+        "en": "Please select a stage."
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "今回のダンスの成績です。",
+        "en": "Here are your dance results."
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "今プレイしたダンスのリプレイを再生します。",
+        "en": "Play the replay of your dance."
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "今プレイしたダンスのリプレイを保存します。",
+        "en": "Save the replay of your dance."
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "ダンスを最初からやり直します。",
+        "en": "Restart the dance from the beginning."
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "ダンスを終了します。",
+        "en": "Exit Dance Mode."
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "[COL SYS_CHR][STR CHARA_NAME][COL SYS_DEF]が\n固有技[COL SYS_NAM]『[STR SKILL_NAME]』[COL SYS_DEF]を覚えました。",
+        "en": "[COL SYS_CHR][STR CHARA_NAME][COL SYS_DEF] learned\nUnique Skill [COL SYS_NAM]\"[STR SKILL_NAME]\"[COL SYS_DEF]."
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "合体技[COL SYS_NAM]『[STR SKILL_NAME]』[COL SYS_DEF]を\n覚えました。",
+        "en": "Learned Union Skill\n[COL SYS_NAM]\"[STR SKILL_NAME]\"[COL SYS_DEF]."
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "がんばって踊れた・・・と思う!",
+        "en": "You gave it your best shot... I think!"
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "ちょっとだけ上手く踊ることができた!",
+        "en": "You danced a little better!"
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "まぁまぁ上手く踊ることができた!",
+        "en": "You danced pretty well!"
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "けっこう上手く踊ることができた!",
+        "en": "You danced really well!"
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "最後まで上手に踊ることができた!",
+        "en": "You danced wonderfully from start to finish!"
+      },
+      {
+        "index": 46,
+        "id": 46,
+        "jp": "ダンスモードでの\nダンス技術が少しアップした!",
+        "en": "Your dance skill in Dance Mode\nimproved slightly!"
+      },
+      {
+        "index": 47,
+        "id": 47,
+        "jp": "新しい曲が追加されました。",
+        "en": "A new song has been added."
+      },
+      {
+        "index": 48,
+        "id": 48,
+        "jp": "新しいステージが追加されました。",
+        "en": "A new stage has been added."
+      },
+      {
+        "index": 49,
+        "id": 49,
+        "jp": "リプレイを再生しますか?",
+        "en": "Play the replay?"
+      },
+      {
+        "index": 50,
+        "id": 50,
+        "jp": "リトライしますか?",
+        "en": "Retry this dance?"
+      }
+    ]
+  },
+  "msg_dancestage_00.mwm": {
+    "sources": [
+      "dance/msg/msg_dancestage_00.mwm",
+      "pkdata/dance.kpd::msg/msg_dancestage_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "星のスタジオ",
+        "en": "Star Studio"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "切り株ステージ",
+        "en": "Tree Stump Stage"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "民家ステージ",
+        "en": "House Stage"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "虹のスタジオ",
+        "en": "Rainbow Studio"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "公園ステージ",
+        "en": "Park Stage"
+      }
+    ]
+  },
+  "msg_face_00.mwm": {
+    "sources": [
+      "msg/msg_face_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "B★RSフェイス",
+        "en": "B★RS Face"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "セイバーフェイス",
+        "en": "Saber Face"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "デッドマスターフェイス",
+        "en": "Dead Master Face"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "なのはフェイス",
+        "en": "Nanoha Face"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "フェイトフェイス",
+        "en": "Fate Face"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ライダーフェイス",
+        "en": "Rider Face"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ルイズフェイス",
+        "en": "Louise Face"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "BGSフェイス",
+        "en": "BGS Face"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "凛フェイス",
+        "en": "Rin Face"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "シャナフェイス",
+        "en": "Shana Face"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "NPC-01",
+        "en": "NPC-01"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ザコ-01",
+        "en": "Minion-01"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ザコ-02",
+        "en": "Minion-02"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "ザコ-03",
+        "en": "Minion-03"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "ぐま子フェイス",
+        "en": "Gumako Face"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "ハルヒフェイス",
+        "en": "Haruhi Face"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "有希フェイス",
+        "en": "Yuki Face"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "みくるフェイス",
+        "en": "Mikuru Face"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "アルフフェイス",
+        "en": "Arf Face"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "ガイコツ(白)",
+        "en": "Skeleton (White)"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ガイコツ(黒)",
+        "en": "Skeleton (Black)"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "ガイコツ(赤)",
+        "en": "Skeleton (Red)"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "さくらフェイス",
+        "en": "Sakura Face"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "イリヤフェイス",
+        "en": "Illya Face"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "霊夢フェイス",
+        "en": "Reimu Face"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "魔理沙フェイス",
+        "en": "Marisa Face"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "紅莉栖フェイス",
+        "en": "Kurisu Face"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "まゆりフェイス",
+        "en": "Mayuri Face"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "まどかフェイス",
+        "en": "Madoka Face"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "レミリアフェイス",
+        "en": "Remilia Face"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "マネキン",
+        "en": "Mannequin"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "うさぎ型モンスター",
+        "en": "Rabbit Monster"
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "おばけ型モンスター",
+        "en": "Ghost Monster"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "ミルヒオーレフェイス",
+        "en": "Millhiore Face"
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "うさぎ型モンスター黒",
+        "en": "Rabbit Monster (Black)"
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "うさぎ型モンスター白",
+        "en": "Rabbit Monster (White)"
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "おばけ型モンスター紫",
+        "en": "Ghost Monster (Purple)"
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "おばけ型モンスター白",
+        "en": "Ghost Monster (White)"
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "藁",
+        "en": "Straw"
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "藁　緑",
+        "en": "Straw (Green)"
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "藁　赤",
+        "en": "Straw (Red)"
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "一つ目モンスター",
+        "en": "Cyclops Monster"
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "一つ目モンスター　青",
+        "en": "Cyclops Monster (Blue)"
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "一つ目モンスター　金",
+        "en": "Cyclops Monster (Gold)"
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "エニャフェイス",
+        "en": "Enya Face"
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "クマコフェイス",
+        "en": "Kumako Face"
+      },
+      {
+        "index": 46,
+        "id": 46,
+        "jp": "ピエロフェイス",
+        "en": "Clown Face"
+      },
+      {
+        "index": 47,
+        "id": 47,
+        "jp": "ラスボス第1形態",
+        "en": "Final Boss Form 1"
+      },
+      {
+        "index": 48,
+        "id": 48,
+        "jp": "ラスボス第2形態",
+        "en": "Final Boss Form 2"
+      }
+    ]
+  },
+  "msg_immenu_00.mwm": {
+    "sources": [
+      "msg/msg_immenu_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "コミュニケーション",
+        "en": "Communication"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "ダンス",
+        "en": "Dance"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "ねんどろの館に入る",
+        "en": "Enter Nendoro Mansion"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "出かける",
+        "en": "Go Out"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "買い物",
+        "en": "Shop"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "?????",
+        "en": "?????"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "!!注意!!",
+        "en": "!!Caution!!"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "ミッション参加条件を満たしていません。",
+        "en": "Mission requirements not met."
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "【参加必須】",
+        "en": "<Required>"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "【参加禁止】",
+        "en": "<Prohibited>"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "【参加人数】　[NUM ninzu1]人　固定",
+        "en": "<Party Size> Exactly [NUM ninzu1]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "【参加人数】　[NUM ninzu2]人　以内",
+        "en": "<Party Size> Up to [NUM ninzu2]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "【参加人数】　[NUM ninzu3]人　以上",
+        "en": "<Party Size> At least [NUM ninzu3]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "[STR chara1]\n[STR chara2]\n[STR chara3]\n[STR chara4]",
+        "en": "[STR chara1]\n[STR chara2]\n[STR chara3]\n[STR chara4]"
+      }
+    ]
+  },
+  "msg_map_00.mwm": {
+    "sources": [
+      "msg/msg_map_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ねんどろ学園・1階廊下",
+        "en": "Nendoro Academy - 1F Hallway"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "ねんどろ学園・職員室",
+        "en": "Nendoro Academy - Faculty Room"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "ねんどろ学園・保健室",
+        "en": "Nendoro Academy - Infirmary"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "ねんどろ学園・用務員室",
+        "en": "Nendoro Academy - Janitor's Room"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ねんどろ学園・2階廊下",
+        "en": "Nendoro Academy - 2F Hallway"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ねんどろ学園・2階教室A",
+        "en": "Nendoro Academy - 2F Classroom A"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ねんどろ学園・2階教室B",
+        "en": "Nendoro Academy - 2F Classroom B"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "ねんどろ学園・2階教室C",
+        "en": "Nendoro Academy - 2F Classroom C"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "ねんどろ学園・2階教室D",
+        "en": "Nendoro Academy - 2F Classroom D"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "ねんどろ学園・3階廊下",
+        "en": "Nendoro Academy - 3F Hallway"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "ねんどろ学園・3階教室A",
+        "en": "Nendoro Academy - 3F Classroom A"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ねんどろ学園・3階教室B",
+        "en": "Nendoro Academy - 3F Classroom B"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ねんどろ学園・3階教室C",
+        "en": "Nendoro Academy - 3F Classroom C"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "ねんどろ学園・会議室",
+        "en": "Nendoro Academy - Conference Room"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "ねんどろ学園・屋上",
+        "en": "Nendoro Academy - Rooftop"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "りあるの森・入口",
+        "en": "Real Forest - Entrance"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "りあるの森・1番エリア",
+        "en": "Real Forest - Area 1"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "りあるの森・4番エリア",
+        "en": "Real Forest - Area 4"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "りあるの森・5番エリア",
+        "en": "Real Forest - Area 5"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "りあるの森・7番エリア",
+        "en": "Real Forest - Area 7"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "りあるの森・2番エリア",
+        "en": "Real Forest - Area 2"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "りあるの森・3番エリア",
+        "en": "Real Forest - Area 3"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "りあるの森・6番エリア",
+        "en": "Real Forest - Area 6"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "りあるの森・8番エリア",
+        "en": "Real Forest - Area 8"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "りあるの森・9番エリア",
+        "en": "Real Forest - Area 9"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "りあるの森・10番エリア",
+        "en": "Real Forest - Area 10"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "りあるの森・大樹の広場",
+        "en": "Real Forest - Great Tree Plaza"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "ねんどろ洞窟・入口",
+        "en": "Nendoro Cave - Entrance"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "ねんどろ洞窟・地下1階C",
+        "en": "Nendoro Cave - B1F-C"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "ねんどろ洞窟・地下1階A",
+        "en": "Nendoro Cave - B1F-A"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "ねんどろ洞窟・地下1階B",
+        "en": "Nendoro Cave - B1F-B"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "ねんどろ洞窟・地下2階A",
+        "en": "Nendoro Cave - B2F-A"
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "ねんどろ洞窟・地下2階B",
+        "en": "Nendoro Cave - B2F-B"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "ねんどろ洞窟・地下2階C",
+        "en": "Nendoro Cave - B2F-C"
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "ねんどろ洞窟・地下2階D",
+        "en": "Nendoro Cave - B2F-D"
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "ねんどろ洞窟・地下3階A",
+        "en": "Nendoro Cave - B3F-A"
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "ねんどろ洞窟・地下3階B",
+        "en": "Nendoro Cave - B3F-B"
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "ねんどろ洞窟・地下3階C",
+        "en": "Nendoro Cave - B3F-C"
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "ねんどろ洞窟・地下3階D",
+        "en": "Nendoro Cave - B3F-D"
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "ねんどろ洞窟・地下4階",
+        "en": "Nendoro Cave - B4F"
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "ねんどろの森・4番エリア",
+        "en": "Nendoro Forest - Area 4"
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "ねんどろの森・6番エリア",
+        "en": "Nendoro Forest - Area 6"
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "ねんどろの森・9番エリア",
+        "en": "Nendoro Forest - Area 9"
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "ねんどろの森・8番エリア",
+        "en": "Nendoro Forest - Area 8"
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "ねんどろの森・2番エリア",
+        "en": "Nendoro Forest - Area 2"
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "ねんどろの森・5番エリア",
+        "en": "Nendoro Forest - Area 5"
+      },
+      {
+        "index": 46,
+        "id": 46,
+        "jp": "ねんどろの森・7番エリア",
+        "en": "Nendoro Forest - Area 7"
+      },
+      {
+        "index": 47,
+        "id": 47,
+        "jp": "ねんどろの森・3番エリア",
+        "en": "Nendoro Forest - Area 3"
+      },
+      {
+        "index": 48,
+        "id": 48,
+        "jp": "ねんどろの森・1番エリア",
+        "en": "Nendoro Forest - Area 1"
+      },
+      {
+        "index": 49,
+        "id": 49,
+        "jp": "ねんどろの森・入口",
+        "en": "Nendoro Forest - Entrance"
+      },
+      {
+        "index": 50,
+        "id": 50,
+        "jp": "ねんどろの森・10番エリア",
+        "en": "Nendoro Forest - Area 10"
+      },
+      {
+        "index": 51,
+        "id": 51,
+        "jp": "ねんどろの森・聖樹の広場",
+        "en": "Nendoro Forest - Sacred Tree Plaza"
+      },
+      {
+        "index": 52,
+        "id": 52,
+        "jp": "ねんどろの館・エントランス",
+        "en": "Nendoro Mansion - Entrance"
+      },
+      {
+        "index": 53,
+        "id": 53,
+        "jp": "ねんどろの館・2階廊下",
+        "en": "Nendoro Mansion - 2F Hallway"
+      },
+      {
+        "index": 54,
+        "id": 54,
+        "jp": "ねんどろの館・3階廊下",
+        "en": "Nendoro Mansion - 3F Hallway"
+      },
+      {
+        "index": 55,
+        "id": 55,
+        "jp": "ねんどろの館・1階和室",
+        "en": "Nendoro Mansion - 1F Japanese Room"
+      },
+      {
+        "index": 56,
+        "id": 56,
+        "jp": "ねんどろの館・2階和室",
+        "en": "Nendoro Mansion - 2F Japanese Room"
+      },
+      {
+        "index": 57,
+        "id": 57,
+        "jp": "ねんどろの館・3階和室",
+        "en": "Nendoro Mansion - 3F Japanese Room"
+      },
+      {
+        "index": 58,
+        "id": 58,
+        "jp": "ねんどろの館・衣装部屋",
+        "en": "Nendoro Mansion - Wardrobe Room"
+      },
+      {
+        "index": 59,
+        "id": 59,
+        "jp": "ねんどろの館・1階洋室",
+        "en": "Nendoro Mansion - 1F Western Room"
+      },
+      {
+        "index": 60,
+        "id": 60,
+        "jp": "ねんどろの館・2階洋室",
+        "en": "Nendoro Mansion - 2F Western Room"
+      },
+      {
+        "index": 61,
+        "id": 61,
+        "jp": "ねんどろの館・3階洋室",
+        "en": "Nendoro Mansion - 3F Western Room"
+      },
+      {
+        "index": 62,
+        "id": 62,
+        "jp": "ねんどろ神殿・笑顔の祭壇",
+        "en": "Nendoro Temple - Altar of Smiles"
+      },
+      {
+        "index": 63,
+        "id": 63,
+        "jp": "ねんどろ神殿・3号通路",
+        "en": "Nendoro Temple - Corridor 3"
+      },
+      {
+        "index": 64,
+        "id": 64,
+        "jp": "ねんどろ神殿・2号通路",
+        "en": "Nendoro Temple - Corridor 2"
+      },
+      {
+        "index": 65,
+        "id": 65,
+        "jp": "ねんどろ神殿・1号通路",
+        "en": "Nendoro Temple - Corridor 1"
+      },
+      {
+        "index": 66,
+        "id": 66,
+        "jp": "ねんどろ神殿・忘れられた祭壇",
+        "en": "Nendoro Temple - Forgotten Altar"
+      },
+      {
+        "index": 67,
+        "id": 67,
+        "jp": "ねんどろ神殿・4号通路",
+        "en": "Nendoro Temple - Corridor 4"
+      },
+      {
+        "index": 68,
+        "id": 68,
+        "jp": "ねんどろ神殿・6号通路",
+        "en": "Nendoro Temple - Corridor 6"
+      },
+      {
+        "index": 69,
+        "id": 69,
+        "jp": "ねんどろ神殿・5号通路",
+        "en": "Nendoro Temple - Corridor 5"
+      },
+      {
+        "index": 70,
+        "id": 70,
+        "jp": "ねんどろ神殿・西の間",
+        "en": "Nendoro Temple - West Chamber"
+      },
+      {
+        "index": 71,
+        "id": 71,
+        "jp": "ねんどろ神殿・7号通路",
+        "en": "Nendoro Temple - Corridor 7"
+      },
+      {
+        "index": 72,
+        "id": 72,
+        "jp": "ねんどろ神殿・東の間",
+        "en": "Nendoro Temple - East Chamber"
+      },
+      {
+        "index": 73,
+        "id": 73,
+        "jp": "ねんどろ神殿・ラセンの間",
+        "en": "Nendoro Temple - Spiral Chamber"
+      },
+      {
+        "index": 74,
+        "id": 74,
+        "jp": "ねんど広場背景エリア00",
+        "en": "Nendo Plaza BG Area 00"
+      },
+      {
+        "index": 75,
+        "id": 75,
+        "jp": "ねんど広場背景エリア01",
+        "en": "Nendo Plaza BG Area 01"
+      },
+      {
+        "index": 76,
+        "id": 76,
+        "jp": "ねんど到着背景エリア00",
+        "en": "Nendo Arrival BG Area 00"
+      },
+      {
+        "index": 77,
+        "id": 77,
+        "jp": "ネガクライ城・第1層北西通路",
+        "en": "Negacrai Castle - 1F NW Corridor"
+      },
+      {
+        "index": 78,
+        "id": 78,
+        "jp": "ネガクライ城・第1層中央広間",
+        "en": "Negacrai Castle - 1F Central Hall"
+      },
+      {
+        "index": 79,
+        "id": 79,
+        "jp": "ネガクライ城・第1層北東通路",
+        "en": "Negacrai Castle - 1F NE Corridor"
+      },
+      {
+        "index": 80,
+        "id": 80,
+        "jp": "ネガクライ城・第1層南西通路",
+        "en": "Negacrai Castle - 1F SW Corridor"
+      },
+      {
+        "index": 81,
+        "id": 81,
+        "jp": "ネガクライ城・エントランス",
+        "en": "Negacrai Castle - Entrance"
+      },
+      {
+        "index": 82,
+        "id": 82,
+        "jp": "ネガクライ城・第1層南東通路",
+        "en": "Negacrai Castle - 1F SE Corridor"
+      },
+      {
+        "index": 83,
+        "id": 83,
+        "jp": "ネガクライ城・第2層北西通路",
+        "en": "Negacrai Castle - 2F NW Corridor"
+      },
+      {
+        "index": 84,
+        "id": 84,
+        "jp": "ネガクライ城・第2層中央広間",
+        "en": "Negacrai Castle - 2F Central Hall"
+      },
+      {
+        "index": 85,
+        "id": 85,
+        "jp": "ネガクライ城・第2層北東通路",
+        "en": "Negacrai Castle - 2F NE Corridor"
+      },
+      {
+        "index": 86,
+        "id": 86,
+        "jp": "ネガクライ城・第2層南西通路",
+        "en": "Negacrai Castle - 2F SW Corridor"
+      },
+      {
+        "index": 87,
+        "id": 87,
+        "jp": "ネガクライ城・第2層玉座前室",
+        "en": "Negacrai Castle - 2F Antechamber"
+      },
+      {
+        "index": 88,
+        "id": 88,
+        "jp": "ネガクライ城・第2層南東通路",
+        "en": "Negacrai Castle - 2F SE Corridor"
+      },
+      {
+        "index": 89,
+        "id": 89,
+        "jp": "ネガクライ城・失われた玉座",
+        "en": "Negacrai Castle - Lost Throne"
+      },
+      {
+        "index": 90,
+        "id": 90,
+        "jp": "ネガクライ迷宮・入口",
+        "en": "Negacrai Labyrinth - Entrance"
+      },
+      {
+        "index": 91,
+        "id": 91,
+        "jp": "ネガクライ迷宮・中央通路A",
+        "en": "Negacrai Labyrinth - Central Path A"
+      },
+      {
+        "index": 92,
+        "id": 92,
+        "jp": "ネガクライ迷宮・合流地点",
+        "en": "Negacrai Labyrinth - Junction"
+      },
+      {
+        "index": 93,
+        "id": 93,
+        "jp": "ネガクライ迷宮・中央通路B",
+        "en": "Negacrai Labyrinth - Central Path B"
+      },
+      {
+        "index": 94,
+        "id": 94,
+        "jp": "ネガクライ迷宮・中央通路C",
+        "en": "Negacrai Labyrinth - Central Path C"
+      },
+      {
+        "index": 95,
+        "id": 95,
+        "jp": "ネガクライ迷宮・終着点",
+        "en": "Negacrai Labyrinth - Terminal Point"
+      },
+      {
+        "index": 96,
+        "id": 96,
+        "jp": "ネガクライ迷宮・北西通路A",
+        "en": "Negacrai Labyrinth - NW Path A"
+      },
+      {
+        "index": 97,
+        "id": 97,
+        "jp": "ネガクライ迷宮・北西通路B",
+        "en": "Negacrai Labyrinth - NW Path B"
+      },
+      {
+        "index": 98,
+        "id": 98,
+        "jp": "ネガクライ迷宮・パワースポットC",
+        "en": "Negacrai Labyrinth - Power Spot C"
+      },
+      {
+        "index": 99,
+        "id": 99,
+        "jp": "ネガクライ迷宮・北東通路A",
+        "en": "Negacrai Labyrinth - NE Path A"
+      },
+      {
+        "index": 100,
+        "id": 100,
+        "jp": "ネガクライ迷宮・北東通路B",
+        "en": "Negacrai Labyrinth - NE Path B"
+      },
+      {
+        "index": 101,
+        "id": 101,
+        "jp": "ネガクライ迷宮・パワースポットD",
+        "en": "Negacrai Labyrinth - Power Spot D"
+      },
+      {
+        "index": 102,
+        "id": 102,
+        "jp": "ネガクライ迷宮・南西通路A",
+        "en": "Negacrai Labyrinth - SW Path A"
+      },
+      {
+        "index": 103,
+        "id": 103,
+        "jp": "ネガクライ迷宮・南西通路B",
+        "en": "Negacrai Labyrinth - SW Path B"
+      },
+      {
+        "index": 104,
+        "id": 104,
+        "jp": "ネガクライ迷宮・パワースポットA",
+        "en": "Negacrai Labyrinth - Power Spot A"
+      },
+      {
+        "index": 105,
+        "id": 105,
+        "jp": "ネガクライ迷宮・南東通路A",
+        "en": "Negacrai Labyrinth - SE Path A"
+      },
+      {
+        "index": 106,
+        "id": 106,
+        "jp": "ネガクライ迷宮・南東通路B",
+        "en": "Negacrai Labyrinth - SE Path B"
+      },
+      {
+        "index": 107,
+        "id": 107,
+        "jp": "ネガクライ迷宮・パワースポットB",
+        "en": "Negacrai Labyrinth - Power Spot B"
+      },
+      {
+        "index": 108,
+        "id": 108,
+        "jp": "ナゾの地下空洞・入口",
+        "en": "Mystery Cavern - Entrance"
+      },
+      {
+        "index": 109,
+        "id": 109,
+        "jp": "ナゾの地下空洞・地下10階",
+        "en": "Mystery Cavern - B10F"
+      },
+      {
+        "index": 110,
+        "id": 110,
+        "jp": "ナゾの地下空洞・地下20階",
+        "en": "Mystery Cavern - B20F"
+      },
+      {
+        "index": 111,
+        "id": 111,
+        "jp": "ナゾの地下空洞・地下30階",
+        "en": "Mystery Cavern - B30F"
+      },
+      {
+        "index": 112,
+        "id": 112,
+        "jp": "ナゾの地下空洞・地下40階",
+        "en": "Mystery Cavern - B40F"
+      },
+      {
+        "index": 113,
+        "id": 113,
+        "jp": "ナゾの地下空洞・地下50階",
+        "en": "Mystery Cavern - B50F"
+      },
+      {
+        "index": 114,
+        "id": 114,
+        "jp": "ナゾの地下空洞・地下60階",
+        "en": "Mystery Cavern - B60F"
+      },
+      {
+        "index": 115,
+        "id": 115,
+        "jp": "ナゾの地下空洞・地下70階",
+        "en": "Mystery Cavern - B70F"
+      },
+      {
+        "index": 116,
+        "id": 116,
+        "jp": "ナゾの地下空洞・地下80階",
+        "en": "Mystery Cavern - B80F"
+      },
+      {
+        "index": 117,
+        "id": 117,
+        "jp": "ナゾの地下空洞・地下90階",
+        "en": "Mystery Cavern - B90F"
+      },
+      {
+        "index": 118,
+        "id": 118,
+        "jp": "ナゾの地下空洞・地下100階",
+        "en": "Mystery Cavern - B100F"
+      },
+      {
+        "index": 119,
+        "id": 119,
+        "jp": "ランダムダンジョン背景エリア101",
+        "en": "Random Dungeon BG Area 101"
+      },
+      {
+        "index": 120,
+        "id": 120,
+        "jp": "ランダムダンジョン背景エリア102",
+        "en": "Random Dungeon BG Area 102"
+      },
+      {
+        "index": 121,
+        "id": 121,
+        "jp": "ランダムダンジョン背景エリア103",
+        "en": "Random Dungeon BG Area 103"
+      },
+      {
+        "index": 122,
+        "id": 122,
+        "jp": "ランダムダンジョン背景エリア104",
+        "en": "Random Dungeon BG Area 104"
+      },
+      {
+        "index": 123,
+        "id": 123,
+        "jp": "ランダムダンジョン背景エリア105",
+        "en": "Random Dungeon BG Area 105"
+      },
+      {
+        "index": 124,
+        "id": 124,
+        "jp": "ランダムダンジョン背景エリア106",
+        "en": "Random Dungeon BG Area 106"
+      },
+      {
+        "index": 125,
+        "id": 125,
+        "jp": "ランダムダンジョン背景エリア107",
+        "en": "Random Dungeon BG Area 107"
+      },
+      {
+        "index": 126,
+        "id": 126,
+        "jp": "ランダムダンジョン背景エリア108",
+        "en": "Random Dungeon BG Area 108"
+      },
+      {
+        "index": 127,
+        "id": 127,
+        "jp": "ランダムダンジョン背景エリア109",
+        "en": "Random Dungeon BG Area 109"
+      },
+      {
+        "index": 128,
+        "id": 128,
+        "jp": "ランダムダンジョン背景エリア110",
+        "en": "Random Dungeon BG Area 110"
+      },
+      {
+        "index": 129,
+        "id": 129,
+        "jp": "ランダムダンジョン背景エリア111",
+        "en": "Random Dungeon BG Area 111"
+      },
+      {
+        "index": 130,
+        "id": 130,
+        "jp": "ランダムダンジョン背景エリア112",
+        "en": "Random Dungeon BG Area 112"
+      },
+      {
+        "index": 131,
+        "id": 131,
+        "jp": "ランダムダンジョン背景エリア113",
+        "en": "Random Dungeon BG Area 113"
+      },
+      {
+        "index": 132,
+        "id": 132,
+        "jp": "ランダムダンジョン背景エリア114",
+        "en": "Random Dungeon BG Area 114"
+      },
+      {
+        "index": 133,
+        "id": 133,
+        "jp": "ランダムダンジョン背景エリア115",
+        "en": "Random Dungeon BG Area 115"
+      },
+      {
+        "index": 134,
+        "id": 134,
+        "jp": "ランダムダンジョン背景エリア116",
+        "en": "Random Dungeon BG Area 116"
+      },
+      {
+        "index": 135,
+        "id": 135,
+        "jp": "ランダムダンジョン背景エリア117",
+        "en": "Random Dungeon BG Area 117"
+      },
+      {
+        "index": 136,
+        "id": 136,
+        "jp": "ランダムダンジョン背景エリア118",
+        "en": "Random Dungeon BG Area 118"
+      },
+      {
+        "index": 137,
+        "id": 137,
+        "jp": "ランダムダンジョン背景エリア119",
+        "en": "Random Dungeon BG Area 119"
+      },
+      {
+        "index": 138,
+        "id": 138,
+        "jp": "ランダムダンジョン背景エリア120",
+        "en": "Random Dungeon BG Area 120"
+      },
+      {
+        "index": 139,
+        "id": 139,
+        "jp": "ランダムダンジョン背景エリア121",
+        "en": "Random Dungeon BG Area 121"
+      },
+      {
+        "index": 140,
+        "id": 140,
+        "jp": "ランダムダンジョン背景エリア122",
+        "en": "Random Dungeon BG Area 122"
+      },
+      {
+        "index": 141,
+        "id": 141,
+        "jp": "ランダムダンジョン背景エリア123",
+        "en": "Random Dungeon BG Area 123"
+      },
+      {
+        "index": 142,
+        "id": 142,
+        "jp": "ランダムダンジョン背景エリア124",
+        "en": "Random Dungeon BG Area 124"
+      },
+      {
+        "index": 143,
+        "id": 143,
+        "jp": "ランダムダンジョン背景エリア125",
+        "en": "Random Dungeon BG Area 125"
+      },
+      {
+        "index": 144,
+        "id": 144,
+        "jp": "ランダムダンジョン背景エリア126",
+        "en": "Random Dungeon BG Area 126"
+      },
+      {
+        "index": 145,
+        "id": 145,
+        "jp": "ランダムダンジョン背景エリア127",
+        "en": "Random Dungeon BG Area 127"
+      },
+      {
+        "index": 146,
+        "id": 146,
+        "jp": "ランダムダンジョン背景エリア128",
+        "en": "Random Dungeon BG Area 128"
+      },
+      {
+        "index": 147,
+        "id": 147,
+        "jp": "ナゾの地下空洞・地下[NUM FLOOR]階",
+        "en": "Mystery Cavern - B[NUM FLOOR]F"
+      }
+    ]
+  },
+  "msg_ndch_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndch_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "???",
+        "en": "???"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "以下のプレゼントをもらいました!\n[STR present]\n[PAGE]",
+        "en": "You received the following gift!\n[STR present]\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "新しい壁紙が追加されました。\nコマンド「ながめる」から確認できます。\n[PAGE]",
+        "en": "A new wallpaper has been added.\nCheck it from the \"View\" command.\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "なにをする?",
+        "en": "What will you do?"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "呼ぶ",
+        "en": "Call"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ながめる",
+        "en": "View"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "キャラ変更",
+        "en": "Change Character"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "部屋を出る",
+        "en": "Leave Room"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "なにをする?",
+        "en": "What will you do?"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "話す",
+        "en": "Talk"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "なでる",
+        "en": "Pet"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ひと休み",
+        "en": "Take a Break"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "あそぶ",
+        "en": "Play"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "何をしてあそぶ?",
+        "en": "What do you want to play?"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "あっちむいてホイ",
+        "en": "Look That Way"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "はたあげ",
+        "en": "Flag Game"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "表情当てゲーム",
+        "en": "Expression Quiz"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "起きる",
+        "en": "Wake Up"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "どのモードであそぶ?",
+        "en": "Which mode?"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "通常モード",
+        "en": "Normal Mode"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "エンドレスモード",
+        "en": "Endless Mode"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "ハイスコア:",
+        "en": "High Score:"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "スコア:",
+        "en": "Score:"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "+[NUM add]",
+        "en": "+[NUM add]"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "中断メニュー",
+        "en": "Pause Menu"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "ミニゲームに戻る",
+        "en": "Resume Minigame"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "リトライ",
+        "en": "Retry"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "ミニゲーム終了",
+        "en": "Quit Minigame"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "終了しますか?",
+        "en": "Quit this minigame?"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "いいえ",
+        "en": "No"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "はい",
+        "en": "Yes"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "キャラクター選択",
+        "en": "Character Select"
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "戻る",
+        "en": "Back"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "決定",
+        "en": "Confirm"
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "ソート",
+        "en": "Sort"
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "ステータス",
+        "en": "Status"
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "LV",
+        "en": "LV"
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "HP",
+        "en": "HP"
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "Performer",
+        "en": "Performer"
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "攻撃力",
+        "en": "ATK"
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "魅力",
+        "en": "Charm"
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "防御力",
+        "en": "DEF"
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "力",
+        "en": "STR"
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "可愛さ",
+        "en": "CUTE"
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "頑丈さ",
+        "en": "VIT"
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "素早さ",
+        "en": "AGI"
+      },
+      {
+        "index": 46,
+        "id": 46,
+        "jp": "心",
+        "en": "MIND"
+      },
+      {
+        "index": 47,
+        "id": 47,
+        "jp": "運",
+        "en": "LUCK"
+      },
+      {
+        "index": 48,
+        "id": 48,
+        "jp": "一緒に遊ぶキャラクターをえらんでください。",
+        "en": "Select a character to play with."
+      },
+      {
+        "index": 49,
+        "id": 49,
+        "jp": "[STR character]と一緒に遊びます。",
+        "en": "Playing with [STR character]."
+      },
+      {
+        "index": 50,
+        "id": 50,
+        "jp": "キャラクターを変更します。よろしいですか?",
+        "en": "Change character. Is this OK?"
+      }
+    ]
+  },
+  "msg_ndchdialog00_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog00_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "こんにちは…\n[PAGE]",
+        "en": "Hello...\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "こんにちは…\n[PAGE]",
+        "en": "Hello...\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "こんにちは…\n[PAGE]",
+        "en": "Hello...\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "こんにちは…\n[PAGE]",
+        "en": "Hello...\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "こんにちは…\n[PAGE]",
+        "en": "Hello...\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "……元気?\n[PAGE]",
+        "en": "...Feeling well?\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "……元気?\n[PAGE]",
+        "en": "...Feeling well?\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "……元気?\n[PAGE]",
+        "en": "...Feeling well?\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "……元気?\n[PAGE]",
+        "en": "...Feeling well?\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "……元気?\n[PAGE]",
+        "en": "...Feeling well?\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "これを…\n[PAGE]",
+        "en": "Here...\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "そう…\n[PAGE]",
+        "en": "I see...\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "そう…\n[PAGE]",
+        "en": "I see...\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "そう…\n[PAGE]",
+        "en": "I see...\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "これは、その…\n[PAGE]",
+        "en": "This is, um...\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "これは、その…\n[PAGE]",
+        "en": "This is, um...\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "これは、その…\n[PAGE]",
+        "en": "This is, um...\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "また…\n[PAGE]",
+        "en": "See you...\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "上出来…\n[PAGE]",
+        "en": "Well done...\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "もっと練習したほうがいい…\n[PAGE]",
+        "en": "You should practice more...\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog01_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog01_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "おや、どうされました?\n[PAGE]",
+        "en": "Oh, is something the matter?\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "おや、どうされました?\n[PAGE]",
+        "en": "Oh, is something the matter?\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "おや、どうされました?\n[PAGE]",
+        "en": "Oh, is something the matter?\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "おや、どうされました?\n[PAGE]",
+        "en": "Oh, is something the matter?\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "おや、どうされました?\n[PAGE]",
+        "en": "Oh, is something the matter?\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "お腹が空きましたね…。\nいっしょにおやつでもどうですか?\n[PAGE]",
+        "en": "I am getting hungry...\nShall we have a snack together?\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "お腹が空きましたね…。\nいっしょにおやつでもどうですか?\n[PAGE]",
+        "en": "I am getting hungry...\nShall we have a snack together?\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "お腹が空きましたね…。\nいっしょにおやつでもどうですか?\n[PAGE]",
+        "en": "I am getting hungry...\nShall we have a snack together?\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "お腹が空きましたね…。\nいっしょにおやつでもどうですか?\n[PAGE]",
+        "en": "I am getting hungry...\nShall we have a snack together?\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "お腹が空きましたね…。\nいっしょにおやつでもどうですか?\n[PAGE]",
+        "en": "I am getting hungry...\nShall we have a snack together?\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "これを差し上げましょう\n[PAGE]",
+        "en": "Please accept this.\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "フフフ\n[PAGE]",
+        "en": "Hehehe.\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "ん…\n[PAGE]",
+        "en": "Mhm...\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "な、ななななな\n[PAGE]",
+        "en": "W-W-W-W-What?!\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "な、ななななな\n[PAGE]",
+        "en": "W-W-W-W-What?!\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "な、ななななな\n[PAGE]",
+        "en": "W-W-W-W-What?!\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "また来てください\n[PAGE]",
+        "en": "Please come again.\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁ…コホンッ\n[PAGE]",
+        "en": "*yawn*... Ahem!\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "さすがですね!\n[PAGE]",
+        "en": "Impressive!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "精進が足りないのでは?\n[PAGE]",
+        "en": "Perhaps you need more training?\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog02_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog02_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いらっしゃい…\n[PAGE]",
+        "en": "Welcome...\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "いらっしゃい…\n[PAGE]",
+        "en": "Welcome...\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "いらっしゃい…\n[PAGE]",
+        "en": "Welcome...\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "いらっしゃい…\n[PAGE]",
+        "en": "Welcome...\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "いらっしゃい…\n[PAGE]",
+        "en": "Welcome...\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "……こんにちは。\n[PAGE]",
+        "en": "...Hello.\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "……こんにちは。\n[PAGE]",
+        "en": "...Hello.\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "……こんにちは。\n[PAGE]",
+        "en": "...Hello.\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "……こんにちは。\n[PAGE]",
+        "en": "...Hello.\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "……こんにちは。\n[PAGE]",
+        "en": "...Hello.\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "これを…\n[PAGE]",
+        "en": "Here...\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "そう…\n[PAGE]",
+        "en": "I see...\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "いいと思うわ…\n[PAGE]",
+        "en": "I think that's nice...\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "そう…\n[PAGE]",
+        "en": "I see...\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "まったく…\n[PAGE]",
+        "en": "Good grief...\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "まったく…\n[PAGE]",
+        "en": "Good grief...\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "まったく…\n[PAGE]",
+        "en": "Good grief...\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "またね…\n[PAGE]",
+        "en": "See you...\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "ふふ、悪くないわね…\n[PAGE]",
+        "en": "Hehe, not bad...\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "本気でやっているのかしら…\n[PAGE]",
+        "en": "Are you even trying...?\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog03_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog03_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "待ってたよ!\n[PAGE]",
+        "en": "I was waiting for you!\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "待ってたよ!\n[PAGE]",
+        "en": "I was waiting for you!\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "待ってたよ!\n[PAGE]",
+        "en": "I was waiting for you!\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "待ってたよ!\n[PAGE]",
+        "en": "I was waiting for you!\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "待ってたよ!\n[PAGE]",
+        "en": "I was waiting for you!\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "こんにちは♪　元気?\n私は元気いっぱいだよ!\n[PAGE]",
+        "en": "Hello! Feeling good?\nI'm full of energy!\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "こんにちは♪　元気?\n私は元気いっぱいだよ!\n[PAGE]",
+        "en": "Hello! Feeling good?\nI'm full of energy!\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "こんにちは♪　元気?\n私は元気いっぱいだよ!\n[PAGE]",
+        "en": "Hello! Feeling good?\nI'm full of energy!\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "こんにちは♪　元気?\n私は元気いっぱいだよ!\n[PAGE]",
+        "en": "Hello! Feeling good?\nI'm full of energy!\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "こんにちは♪　元気?\n私は元気いっぱいだよ!\n[PAGE]",
+        "en": "Hello! Feeling good?\nI'm full of energy!\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "はい、プレゼント!\n[PAGE]",
+        "en": "Here, a present for you!\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "あははっ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "あはっ♪\n[PAGE]",
+        "en": "Aha!\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "あははっ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "えっ?　えっ?\n[PAGE]",
+        "en": "Huh? Huh?!\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "えっ?　えっ?\n[PAGE]",
+        "en": "Huh? Huh?!\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "えっ?　えっ?\n[PAGE]",
+        "en": "Huh? Huh?!\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "またね!\n[PAGE]",
+        "en": "See you later!\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "やったね、バッチリ!\n[PAGE]",
+        "en": "Way to go, nailed it!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "次に期待…だね!\n[PAGE]",
+        "en": "Better luck next time... right!\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog04_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog04_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いらっしゃい\n[PAGE]",
+        "en": "Welcome.\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "いらっしゃい\n[PAGE]",
+        "en": "Welcome.\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "いらっしゃい\n[PAGE]",
+        "en": "Welcome.\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "いらっしゃい\n[PAGE]",
+        "en": "Welcome.\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "いらっしゃい\n[PAGE]",
+        "en": "Welcome.\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "こんにちは。\n今日はなにをするの?\n[PAGE]",
+        "en": "Hello.\nWhat are we doing today?\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "こんにちは。\n今日はなにをするの?\n[PAGE]",
+        "en": "Hello.\nWhat are we doing today?\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "こんにちは。\n今日はなにをするの?\n[PAGE]",
+        "en": "Hello.\nWhat are we doing today?\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "こんにちは。\n今日はなにをするの?\n[PAGE]",
+        "en": "Hello.\nWhat are we doing today?\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "こんにちは。\n今日はなにをするの?\n[PAGE]",
+        "en": "Hello.\nWhat are we doing today?\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "これ、大事にしてね?\n[PAGE]",
+        "en": "Take good care of this, okay?\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ハハッ!\n[PAGE]",
+        "en": "Haha!\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ぁ…\n[PAGE]",
+        "en": "Ah...\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "ハハッ!\n[PAGE]",
+        "en": "Haha!\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "あぅぅ…\n[PAGE]",
+        "en": "Auu...\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "あぅぅ…\n[PAGE]",
+        "en": "Auu...\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "あぅぅ…\n[PAGE]",
+        "en": "Auu...\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "またね\n[PAGE]",
+        "en": "See you.\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "いい感じだよ!\n[PAGE]",
+        "en": "Looking good!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "調子悪かったのかな?\n[PAGE]",
+        "en": "Were you feeling off today?\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog05_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog05_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "どうされましたか?\n[PAGE]",
+        "en": "Is something the matter?\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "どうされましたか?\n[PAGE]",
+        "en": "Is something the matter?\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "どうされましたか?\n[PAGE]",
+        "en": "Is something the matter?\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "どうされましたか?\n[PAGE]",
+        "en": "Is something the matter?\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "どうされましたか?\n[PAGE]",
+        "en": "Is something the matter?\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ごきげんよう。\n今日は何して遊びましょうか?\n[PAGE]",
+        "en": "Good day.\nWhat shall we play today?\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ごきげんよう。\n今日は何して遊びましょうか?\n[PAGE]",
+        "en": "Good day.\nWhat shall we play today?\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "ごきげんよう。\n今日は何して遊びましょうか?\n[PAGE]",
+        "en": "Good day.\nWhat shall we play today?\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "ごきげんよう。\n今日は何して遊びましょうか?\n[PAGE]",
+        "en": "Good day.\nWhat shall we play today?\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "ごきげんよう。\n今日は何して遊びましょうか?\n[PAGE]",
+        "en": "Good day.\nWhat shall we play today?\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "これを差し上げます\n[PAGE]",
+        "en": "Please take this.\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ウフフ\n[PAGE]",
+        "en": "Ufufu.\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "コホンッ…\n[PAGE]",
+        "en": "Ahem...\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "ウフフ\n[PAGE]",
+        "en": "Ufufu.\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "ちょ…\n[PAGE]",
+        "en": "Hey...\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "ちょ…\n[PAGE]",
+        "en": "Hey...\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ちょ…\n[PAGE]",
+        "en": "Hey...\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "いつでも来てください\n[PAGE]",
+        "en": "Please visit anytime.\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ん…ふぁぁ…\n[PAGE]",
+        "en": "Mm... *yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "さすがですね\n[PAGE]",
+        "en": "Impressive.\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "調子が悪いのですか?\n[PAGE]",
+        "en": "Are you feeling unwell?\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog06_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog06_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "おかえり…べ、別に待ってたわけじゃ…\n[PAGE]",
+        "en": "Welcome back... N-Not that I was waiting...\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "おかえり…べ、別に待ってたわけじゃ…\n[PAGE]",
+        "en": "Welcome back... N-Not that I was waiting...\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "おかえり…べ、別に待ってたわけじゃ…\n[PAGE]",
+        "en": "Welcome back... N-Not that I was waiting...\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "おかえり…べ、別に待ってたわけじゃ…\n[PAGE]",
+        "en": "Welcome back... N-Not that I was waiting...\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "おかえり…べ、別に待ってたわけじゃ…\n[PAGE]",
+        "en": "Welcome back... N-Not that I was waiting...\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "なにか用かしら?　用があるなら、\nちゃちゃっと終わらせてよね。\n[PAGE]",
+        "en": "Need something? If you do,\nlet's get it over with quickly.\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "なにか用かしら?　用があるなら、\nちゃちゃっと終わらせてよね。\n[PAGE]",
+        "en": "Need something? If you do,\nlet's get it over with quickly.\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "なにか用かしら?　用があるなら、\nちゃちゃっと終わらせてよね。\n[PAGE]",
+        "en": "Need something? If you do,\nlet's get it over with quickly.\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "なにか用かしら?　用があるなら、\nちゃちゃっと終わらせてよね。\n[PAGE]",
+        "en": "Need something? If you do,\nlet's get it over with quickly.\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "なにか用かしら?　用があるなら、\nちゃちゃっと終わらせてよね。\n[PAGE]",
+        "en": "Need something? If you do,\nlet's get it over with quickly.\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "ありがたく使いなさいよね!\n[PAGE]",
+        "en": "Be grateful and put it to good use!\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "アッハッハ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "フ、フンッ!\n[PAGE]",
+        "en": "H-Hmph!\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "アッハッハ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "ちょ、ちょちょちょ…\n[PAGE]",
+        "en": "W-W-Wait a second...\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "ちょ、ちょちょちょ…\n[PAGE]",
+        "en": "W-W-Wait a second...\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ちょ、ちょちょちょ…\n[PAGE]",
+        "en": "W-W-Wait a second...\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "また来てくれてもいいわよ?\n[PAGE]",
+        "en": "I guess you can come again.\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁぁぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "アンタにしては上出来ね!\n[PAGE]",
+        "en": "Not bad, for you!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "だらしないわねぇ!\n[PAGE]",
+        "en": "How pathetic!\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog07_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog07_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "あぁ…\n[PAGE]",
+        "en": "Yeah...\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "あぁ…\n[PAGE]",
+        "en": "Yeah...\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "あぁ…\n[PAGE]",
+        "en": "Yeah...\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "あぁ…\n[PAGE]",
+        "en": "Yeah...\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "あぁ…\n[PAGE]",
+        "en": "Yeah...\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "そう………。\n[PAGE]",
+        "en": "I see...\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "そう………。\n[PAGE]",
+        "en": "I see...\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "そう………。\n[PAGE]",
+        "en": "I see...\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "そう………。\n[PAGE]",
+        "en": "I see...\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "そう………。\n[PAGE]",
+        "en": "I see...\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "む…\n[PAGE]",
+        "en": "Hmm...\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "くくく…\n[PAGE]",
+        "en": "Heh heh...\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "フッ\n[PAGE]",
+        "en": "Hmph.\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "…\n[PAGE]",
+        "en": "...\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "うーむ…\n[PAGE]",
+        "en": "Hmm...\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "うーむ…\n[PAGE]",
+        "en": "Hmm...\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "うーむ…\n[PAGE]",
+        "en": "Hmm...\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フッ\n[PAGE]",
+        "en": "Hmph.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "うむ\n[PAGE]",
+        "en": "Mhm.\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "くくく…\n[PAGE]",
+        "en": "Heh heh...\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "おぉ…\n[PAGE]",
+        "en": "Oh...\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "ふーん…\n[PAGE]",
+        "en": "Hmm...\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog08_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog08_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "あら、いらっしゃい\n[PAGE]",
+        "en": "Oh, welcome.\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "あら、いらっしゃい\n[PAGE]",
+        "en": "Oh, welcome.\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "あら、いらっしゃい\n[PAGE]",
+        "en": "Oh, welcome.\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "あら、いらっしゃい\n[PAGE]",
+        "en": "Oh, welcome.\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "あら、いらっしゃい\n[PAGE]",
+        "en": "Oh, welcome.\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "退屈してたの。\n遊んであげてもいいわよ♪\n[PAGE]",
+        "en": "I was bored.\nI suppose I can play with you!\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "退屈してたの。\n遊んであげてもいいわよ♪\n[PAGE]",
+        "en": "I was bored.\nI suppose I can play with you!\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "退屈してたの。\n遊んであげてもいいわよ♪\n[PAGE]",
+        "en": "I was bored.\nI suppose I can play with you!\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "退屈してたの。\n遊んであげてもいいわよ♪\n[PAGE]",
+        "en": "I was bored.\nI suppose I can play with you!\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "退屈してたの。\n遊んであげてもいいわよ♪\n[PAGE]",
+        "en": "I was bored.\nI suppose I can play with you!\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "これをあげるわ\n[PAGE]",
+        "en": "I'll give you this.\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "アハハッ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ポッ\n[PAGE]",
+        "en": "*blush*\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "アハハッ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "あ、あれ?\n[PAGE]",
+        "en": "H-Huh?\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "あ、あれ?\n[PAGE]",
+        "en": "H-Huh?\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "あ、あれ?\n[PAGE]",
+        "en": "H-Huh?\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "またね\n[PAGE]",
+        "en": "See you.\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "うん、まぁまぁね!\n[PAGE]",
+        "en": "Yeah, pretty decent!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "調子悪いんじゃない?\n[PAGE]",
+        "en": "Are you having an off day?\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog09_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog09_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "待ってたよー。\n会いたかったー。\n[PAGE]",
+        "en": "I was waiting for you!\nI missed you!\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "来てくれたんだ!\nうれしい!\n[PAGE]",
+        "en": "You came!\nI'm so happy!\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "こんにちは!\n元気だった?\n[PAGE]",
+        "en": "Hello!\nHow have you been?\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "あっ　こんにちは。\n今日は何の用?\n[PAGE]",
+        "en": "Oh, hello.\nWhat brings you here today?\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "あれ…\nどうかしたの?\n[PAGE]",
+        "en": "Huh...\nIs something wrong?\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ずっといっしょにいたいなー。\n[PAGE]",
+        "en": "I want to stay together forever!\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ゆっくりしていってね!\n[PAGE]",
+        "en": "Make yourself at home!\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "元気だったみたいだね!\n[PAGE]",
+        "en": "Looks like you're doing great!\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "今日はまだ帰らないの?\n[PAGE]",
+        "en": "Not heading home yet today?\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "ん…どうかした?\n[PAGE]",
+        "en": "Hm... what's up?\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "いつもありがとう!\n[STR present1]をあげるね!\n(このメッセージは仮です)\n[PAGE]",
+        "en": "Thanks for everything!\nHere's [STR present1] for you!\n(Placeholder message)\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ありがとうー!\n[PAGE]",
+        "en": "Thank you!\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "うれしいなぁ。\n[PAGE]",
+        "en": "I'm so happy.\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "えへへ…\n[PAGE]",
+        "en": "Ehehe...\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "さわらないでよー\n[PAGE]",
+        "en": "Don't touch me!\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "やめてよー\n[PAGE]",
+        "en": "Stop it!\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ほっといてよ。\n[PAGE]",
+        "en": "Leave me alone.\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "もう満足だよー。\nありがとうー!\n[PAGE]",
+        "en": "I'm totally satisfied!\nThank you!\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "またねー\n[PAGE]",
+        "en": "See ya!\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "今日はなにしようか?\n[PAGE]",
+        "en": "What should we do today?\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふわぁー…\nたいくつだねー\n[PAGE]",
+        "en": "*yawn*...\nI'm so bored...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "すごいね!\nぜんぜんかなわなかった!\n[PAGE]",
+        "en": "Amazing!\nI didn't stand a chance!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "あんまり\nおもしろくなかったな～…",
+        "en": "That wasn't\nvery fun..."
+      }
+    ]
+  },
+  "msg_ndchdialog10_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog10_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いらっしゃいぐまー!\n[PAGE]",
+        "en": "Welcome, guma!\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "いらっしゃいぐまー!\n[PAGE]",
+        "en": "Welcome, guma!\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "いらっしゃいぐまー!\n[PAGE]",
+        "en": "Welcome, guma!\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "いらっしゃいぐまー!\n[PAGE]",
+        "en": "Welcome, guma!\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "いらっしゃいぐまー!\n[PAGE]",
+        "en": "Welcome, guma!\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "いらっしゃいぐま!\nうどん食べるぐま?\n[PAGE]",
+        "en": "Welcome, guma!\nWant some udon, guma?\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "いらっしゃいぐま!\nうどん食べるぐま?\n[PAGE]",
+        "en": "Welcome, guma!\nWant some udon, guma?\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "いらっしゃいぐま!\nうどん食べるぐま?\n[PAGE]",
+        "en": "Welcome, guma!\nWant some udon, guma?\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "いらっしゃいぐま!\nうどん食べるぐま?\n[PAGE]",
+        "en": "Welcome, guma!\nWant some udon, guma?\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "いらっしゃいぐま!\nうどん食べるぐま?\n[PAGE]",
+        "en": "Welcome, guma!\nWant some udon, guma?\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "これ、あげるぐま!\n[PAGE]",
+        "en": "Here, take this, guma!\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "アッハッハ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ぐま♪\n[PAGE]",
+        "en": "Guma!\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "アッハッハ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "ぐ、ぐま\n[PAGE]",
+        "en": "G-Guma!\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "ぐ、ぐま\n[PAGE]",
+        "en": "G-Guma!\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ぐ、ぐま\n[PAGE]",
+        "en": "G-Guma!\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "また来るぐまー!\n[PAGE]",
+        "en": "Come again, guma!\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ぐぅむあー\n[PAGE]",
+        "en": "Guuumaa...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "おお!なかなかやるぐまー!\n[PAGE]",
+        "en": "Ooh! Pretty good, guma!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "もうちょっと頑張ってほしいぐま\n[PAGE]",
+        "en": "Try a little harder, guma.\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog11_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog11_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "なによ。何か言いたいことがあんの?\n[PAGE]",
+        "en": "What is it? Got something to say?\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "なによ。何か言いたいことがあんの?\n[PAGE]",
+        "en": "What is it? Got something to say?\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "なによ。何か言いたいことがあんの?\n[PAGE]",
+        "en": "What is it? Got something to say?\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "なによ。何か言いたいことがあんの?\n[PAGE]",
+        "en": "What is it? Got something to say?\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "なによ。何か言いたいことがあんの?\n[PAGE]",
+        "en": "What is it? Got something to say?\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "SOS団の団員としてしっかり、\nキリキリ働きなさい!\n[PAGE]",
+        "en": "As an SOS Brigade member,\nget to work on the double!\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "SOS団の団員としてしっかり、\nキリキリ働きなさい!\n[PAGE]",
+        "en": "As an SOS Brigade member,\nget to work on the double!\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "SOS団の団員としてしっかり、\nキリキリ働きなさい!\n[PAGE]",
+        "en": "As an SOS Brigade member,\nget to work on the double!\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "SOS団の団員としてしっかり、\nキリキリ働きなさい!\n[PAGE]",
+        "en": "As an SOS Brigade member,\nget to work on the double!\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "フフっ♪いい所に来たわね。\nおもしろい事思いついたとこなのよ。\n[PAGE]",
+        "en": "Hehe, good timing!\nI just thought of something fun!\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "これ、大事に使いなさいよ!\n[PAGE]",
+        "en": "Put this to good use!\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "んっふふんふふん♪\n[PAGE]",
+        "en": "Hmm-hmm-hmm!\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "な、なによ…\n[PAGE]",
+        "en": "W-What is it...\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "んっふふんふふん♪\n[PAGE]",
+        "en": "Hmm-hmm-hmm!\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "ちょ…\n[PAGE]",
+        "en": "Hey...\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "ちょ…\n[PAGE]",
+        "en": "Hey...\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ちょ…\n[PAGE]",
+        "en": "Hey...\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "ふふーん♪\n[PAGE]",
+        "en": "Heh-heh!\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "良かったら、また来てもいいわよ[PAGE]",
+        "en": "You can drop by again if you want.[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "ふふーん♪\n[PAGE]",
+        "en": "Heh-heh!\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁぁぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "ふーん、やればできるじゃない!\n[PAGE]",
+        "en": "Hmph, guess you can do it when you try!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "あんたそれでもSOS団の一員なの?!\n[PAGE]",
+        "en": "And you call yourself an SOS Brigade member?!\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog12_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog12_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "…来た\n[PAGE]",
+        "en": "...You're here.\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "…来た\n[PAGE]",
+        "en": "...You're here.\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "…来た\n[PAGE]",
+        "en": "...You're here.\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "…来た\n[PAGE]",
+        "en": "...You're here.\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "…来た\n[PAGE]",
+        "en": "...You're here.\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "うん……。\n[PAGE]",
+        "en": "Yeah...\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "うん……。\n[PAGE]",
+        "en": "Yeah...\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "うん……。\n[PAGE]",
+        "en": "Yeah...\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "うん……。\n[PAGE]",
+        "en": "Yeah...\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "うん……。\n[PAGE]",
+        "en": "Yeah...\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "…これ\n[PAGE]",
+        "en": "...Here.\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "うん…\n[PAGE]",
+        "en": "Yeah...\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "最良の状態であると認識している\n[PAGE]",
+        "en": "Recognized as optimal condition.\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "うん…\n[PAGE]",
+        "en": "Yeah...\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "状況を精査しなおす…\n[PAGE]",
+        "en": "Re-evaluating situation...\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "状況を精査しなおす…\n[PAGE]",
+        "en": "Re-evaluating situation...\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "状況を精査しなおす…\n[PAGE]",
+        "en": "Re-evaluating situation...\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "そう…\n[PAGE]",
+        "en": "I see...\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "…また\n[PAGE]",
+        "en": "...Later.\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "そう…\n[PAGE]",
+        "en": "I see...\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぅ…\n[PAGE]",
+        "en": "Phew...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "上出来\n[PAGE]",
+        "en": "Well done.\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "あなたの能力ならランクアップも可能\n[PAGE]",
+        "en": "With your abilities, ranking up is possible.\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog13_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog13_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "きょ、今日もよろしくお願いしますぅ\n[PAGE]",
+        "en": "N-Nice to see you again today!\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "きょ、今日もよろしくお願いしますぅ\n[PAGE]",
+        "en": "N-Nice to see you again today!\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "きょ、今日もよろしくお願いしますぅ\n[PAGE]",
+        "en": "N-Nice to see you again today!\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "きょ、今日もよろしくお願いしますぅ\n[PAGE]",
+        "en": "N-Nice to see you again today!\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "きょ、今日もよろしくお願いしますぅ\n[PAGE]",
+        "en": "N-Nice to see you again today!\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ちょっと休憩しましょうかぁ。\n[PAGE]",
+        "en": "Shall we take a little break?\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ちょっと休憩しましょうかぁ。\n[PAGE]",
+        "en": "Shall we take a little break?\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "ちょっと休憩しましょうかぁ。\n[PAGE]",
+        "en": "Shall we take a little break?\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "ちょっと休憩しましょうかぁ。\n[PAGE]",
+        "en": "Shall we take a little break?\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "ちょっと休憩しましょうかぁ。\n[PAGE]",
+        "en": "Shall we take a little break?\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "はい、これ差し上げます♪\n[PAGE]",
+        "en": "Here, please take this!\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "フフフフ\n[PAGE]",
+        "en": "Hehehehe.\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "わぁ…\n[PAGE]",
+        "en": "Whoa...\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "フフフフ\n[PAGE]",
+        "en": "Hehehehe.\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "あ…え…あぅぅ\n[PAGE]",
+        "en": "Ah... um... auu...\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "あ…え…あぅぅ\n[PAGE]",
+        "en": "Ah... um... auu...\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "あ…え…あぅぅ\n[PAGE]",
+        "en": "Ah... um... auu...\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "エヘへ\n[PAGE]",
+        "en": "Ehehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "今日は話を聞いてくれてありがとう\n[PAGE]",
+        "en": "Thanks for listening to me today.\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "エヘへ\n[PAGE]",
+        "en": "Ehehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "うわぁ、すご～い♪\n[PAGE]",
+        "en": "Whoa, amazing!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "つ、次はきっと上手くできますよ!\n[PAGE]",
+        "en": "I-I'm sure you'll do great next time!\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog14_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog14_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "よくきたね!\n[PAGE]",
+        "en": "Glad you came!\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "よくきたね!\n[PAGE]",
+        "en": "Glad you came!\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "よくきたね!\n[PAGE]",
+        "en": "Glad you came!\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "よくきたね!\n[PAGE]",
+        "en": "Glad you came!\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "よくきたね!\n[PAGE]",
+        "en": "Glad you came!\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ちょうどヒマだったんだ。\n遊んでよ♪\n[PAGE]",
+        "en": "I was just bored.\nPlay with me!\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ちょうどヒマだったんだ。\n遊んでよ♪\n[PAGE]",
+        "en": "I was just bored.\nPlay with me!\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "ちょうどヒマだったんだ。\n遊んでよ♪\n[PAGE]",
+        "en": "I was just bored.\nPlay with me!\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "ちょうどヒマだったんだ。\n遊んでよ♪\n[PAGE]",
+        "en": "I was just bored.\nPlay with me!\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "ちょうどヒマだったんだ。\n遊んでよ♪\n[PAGE]",
+        "en": "I was just bored.\nPlay with me!\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "これをあげようかな\n[PAGE]",
+        "en": "Maybe I'll give you this.\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "アッハッハ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "わぁ!\n[PAGE]",
+        "en": "Whoa!\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "アッハッハ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "うぅ…\n[PAGE]",
+        "en": "Ugh...\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "うぅ…\n[PAGE]",
+        "en": "Ugh...\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "うぅ…\n[PAGE]",
+        "en": "Ugh...\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "またきてよね\n[PAGE]",
+        "en": "Come again, okay?\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁぁぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "さすがだねぇ!\n[PAGE]",
+        "en": "Nice going!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "もうちょっと頑張ってよねー\n[PAGE]",
+        "en": "Come on, try a bit harder!\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog15_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog15_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ゆっくりしていってくださいね\n[PAGE]",
+        "en": "Please make yourself at home.\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "ゆっくりしていってくださいね\n[PAGE]",
+        "en": "Please make yourself at home.\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "ゆっくりしていってくださいね\n[PAGE]",
+        "en": "Please make yourself at home.\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "ゆっくりしていってくださいね\n[PAGE]",
+        "en": "Please make yourself at home.\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ゆっくりしていってくださいね\n[PAGE]",
+        "en": "Please make yourself at home.\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "おいしいパンが焼けたんですよ♪\nおひとつ、いかがですか?\n[PAGE]",
+        "en": "I just baked some delicious bread!\nWould you like some?\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "おいしいパンが焼けたんですよ♪\nおひとつ、いかがですか?\n[PAGE]",
+        "en": "I just baked some delicious bread!\nWould you like some?\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "おいしいパンが焼けたんですよ♪\nおひとつ、いかがですか?\n[PAGE]",
+        "en": "I just baked some delicious bread!\nWould you like some?\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "おいしいパンが焼けたんですよ♪\nおひとつ、いかがですか?\n[PAGE]",
+        "en": "I just baked some delicious bread!\nWould you like some?\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "おいしいパンが焼けたんですよ♪\nおひとつ、いかがですか?\n[PAGE]",
+        "en": "I just baked some delicious bread!\nWould you like some?\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "これ、使ってください\n[PAGE]",
+        "en": "Please use this.\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "あははっ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ぽー\n[PAGE]",
+        "en": "Whoa...\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "あははっ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "えっと…えっと…\n[PAGE]",
+        "en": "Um... er...\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "えっと…えっと…\n[PAGE]",
+        "en": "Um... er...\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "えっと…えっと…\n[PAGE]",
+        "en": "Um... er...\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "また来てくださいね\n[PAGE]",
+        "en": "Please come again.\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "わぁ、すごいですね!\n[PAGE]",
+        "en": "Whoa, you're amazing!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "調子、悪いんですか?\n[PAGE]",
+        "en": "Are you not feeling well?\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog16_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog16_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いらっしゃーい♪\n[PAGE]",
+        "en": "Welcome!\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "いらっしゃーい♪\n[PAGE]",
+        "en": "Welcome!\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "いらっしゃーい♪\n[PAGE]",
+        "en": "Welcome!\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "いらっしゃーい♪\n[PAGE]",
+        "en": "Welcome!\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "いらっしゃーい♪\n[PAGE]",
+        "en": "Welcome!\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "いらっしゃーい♪\n[PAGE]",
+        "en": "Welcome!\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "こんにちは。\nわたしと遊んでくれるの?\n[PAGE]",
+        "en": "Hello.\nWill you play with me?\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "こんにちは。\nわたしと遊んでくれるの?\n[PAGE]",
+        "en": "Hello.\nWill you play with me?\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "こんにちは。\nわたしと遊んでくれるの?\n[PAGE]",
+        "en": "Hello.\nWill you play with me?\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "こんにちは。\nわたしと遊んでくれるの?\n[PAGE]",
+        "en": "Hello.\nWill you play with me?\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "これ、あげるね!\n[PAGE]",
+        "en": "Here, for you!\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "あははっ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "あはっ\n[PAGE]",
+        "en": "Aha.\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "あははっ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "ちょ…\n[PAGE]",
+        "en": "Hey...\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "ちょ…\n[PAGE]",
+        "en": "Hey...\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ちょ…\n[PAGE]",
+        "en": "Hey...\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "なぁんだ、もう帰っちゃうの?\n[PAGE]",
+        "en": "Aww, leaving already?\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "うん、いい感じだね!\n[PAGE]",
+        "en": "Yeah, looking good!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "もうちょっとできると思ってたのに\n[PAGE]",
+        "en": "I thought you could do a bit better.\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog17_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog17_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "あら、いらっしゃい\n[PAGE]",
+        "en": "Oh, welcome.\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "あら、いらっしゃい\n[PAGE]",
+        "en": "Oh, welcome.\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "あら、いらっしゃい\n[PAGE]",
+        "en": "Oh, welcome.\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "あら、いらっしゃい\n[PAGE]",
+        "en": "Oh, welcome.\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "あら、いらっしゃい\n[PAGE]",
+        "en": "Oh, welcome.\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ちょうどいい所に来てくれたわね。\nヒマしてたの。遊んでくれる?\n[PAGE]",
+        "en": "You came at just the right time.\nI was bored. Wanna play?\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ちょうどいい所に来てくれたわね。\nヒマしてたの。遊んでくれる?\n[PAGE]",
+        "en": "You came at just the right time.\nI was bored. Wanna play?\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "ちょうどいい所に来てくれたわね。\nヒマしてたの。遊んでくれる?\n[PAGE]",
+        "en": "You came at just the right time.\nI was bored. Wanna play?\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "ちょうどいい所に来てくれたわね。\nヒマしてたの。遊んでくれる?\n[PAGE]",
+        "en": "You came at just the right time.\nI was bored. Wanna play?\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "ちょうどいい所に来てくれたわね。\nヒマしてたの。遊んでくれる?\n[PAGE]",
+        "en": "You came at just the right time.\nI was bored. Wanna play?\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "ほら、受け取りなさい\n[PAGE]",
+        "en": "Here, take this.\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "アハハッ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "まぁ、その…\n[PAGE]",
+        "en": "Well, um...\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "まぁ、その…\n[PAGE]",
+        "en": "Well, um...\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "まぁ、その…\n[PAGE]",
+        "en": "Well, um...\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "またね\n[PAGE]",
+        "en": "See you.\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁぁぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "やるわね!なかなかのものよ!\n[PAGE]",
+        "en": "Not bad! Quite impressive!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "あら、こんなもんだったかしら?\n[PAGE]",
+        "en": "Oh, was that all you had?\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog18_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog18_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "おぅ、よく来たな!\n[PAGE]",
+        "en": "Yo, glad you came!\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "おぅ、よく来たな!\n[PAGE]",
+        "en": "Yo, glad you came!\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "おぅ、よく来たな!\n[PAGE]",
+        "en": "Yo, glad you came!\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "おぅ、よく来たな!\n[PAGE]",
+        "en": "Yo, glad you came!\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "おぅ、よく来たな!\n[PAGE]",
+        "en": "Yo, glad you came!\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ヒマだから遊ぼうぜ?　な?\n[PAGE]",
+        "en": "I'm bored, so let's play, yeah?\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ヒマだから遊ぼうぜ?　な?\n[PAGE]",
+        "en": "I'm bored, so let's play, yeah?\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "ヒマだから遊ぼうぜ?　な?\n[PAGE]",
+        "en": "I'm bored, so let's play, yeah?\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "ヒマだから遊ぼうぜ?　な?\n[PAGE]",
+        "en": "I'm bored, so let's play, yeah?\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "ヒマだから遊ぼうぜ?　な?\n[PAGE]",
+        "en": "I'm bored, so let's play, yeah?\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "いいもんやるよ!\n[PAGE]",
+        "en": "Here's something good!\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "はっはっはー\n[PAGE]",
+        "en": "Hahaha!\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ぅおっほー\n[PAGE]",
+        "en": "Whoa-ho!\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "はっはっはー\n[PAGE]",
+        "en": "Hahaha!\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "んなっ!\n[PAGE]",
+        "en": "Wha-!\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "んなっ!\n[PAGE]",
+        "en": "Wha-!\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "んなっ!\n[PAGE]",
+        "en": "Wha-!\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "ヘヘッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "またな!\n[PAGE]",
+        "en": "See ya!\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "ヘヘッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁあああ!\n[PAGE]",
+        "en": "*yawn*!\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "おお!やるじゃねーか!\n[PAGE]",
+        "en": "Whoa! You're pretty good!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "おいおい、調子でも悪いのか?\n[PAGE]",
+        "en": "Hey hey, having an off day?\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog19_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog19_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ハロー、よくきたわね\n[PAGE]",
+        "en": "Hello, glad you came.\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "ハロー、よくきたわね\n[PAGE]",
+        "en": "Hello, glad you came.\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "ハロー、よくきたわね\n[PAGE]",
+        "en": "Hello, glad you came.\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "ハロー、よくきたわね\n[PAGE]",
+        "en": "Hello, glad you came.\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ハロー、よくきたわね\n[PAGE]",
+        "en": "Hello, glad you came.\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "その…ちょっとだけなら、\n相手してあげてもいいわよ。\n[PAGE]",
+        "en": "Um... if it's just for a bit,\nI guess I can keep you company.\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "その…ちょっとだけなら、\n相手してあげてもいいわよ。\n[PAGE]",
+        "en": "Um... if it's just for a bit,\nI guess I can keep you company.\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "その…ちょっとだけなら、\n相手してあげてもいいわよ。\n[PAGE]",
+        "en": "Um... if it's just for a bit,\nI guess I can keep you company.\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "その…ちょっとだけなら、\n相手してあげてもいいわよ。\n[PAGE]",
+        "en": "Um... if it's just for a bit,\nI guess I can keep you company.\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "その…ちょっとだけなら、\n相手してあげてもいいわよ。\n[PAGE]",
+        "en": "Um... if it's just for a bit,\nI guess I can keep you company.\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "はい、アンタにあげるわ\n[PAGE]",
+        "en": "Here, you can have this.\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "アッハッハ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ぁ…\n[PAGE]",
+        "en": "Ah...\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "アッハッハ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "ちょ…おま…\n[PAGE]",
+        "en": "H-Hey, you...\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "ちょ…おま…\n[PAGE]",
+        "en": "H-Hey, you...\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ちょ…おま…\n[PAGE]",
+        "en": "H-Hey, you...\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "ま、またきてもいいわよ\n[PAGE]",
+        "en": "W-Well, you can visit again.\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "なかなかやるじゃない!\n[PAGE]",
+        "en": "Not bad at all!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "ま、こんなこともあるわよね\n[PAGE]",
+        "en": "Well, days like this happen.\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog20_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog20_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "あ、おかえり～♪\n[PAGE]",
+        "en": "Oh, welcome back!\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "あ、おかえり～♪\n[PAGE]",
+        "en": "Oh, welcome back!\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "あ、おかえり～♪\n[PAGE]",
+        "en": "Oh, welcome back!\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "あ、おかえり～♪\n[PAGE]",
+        "en": "Oh, welcome back!\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "あ、おかえり～♪\n[PAGE]",
+        "en": "Oh, welcome back!\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "まゆしぃのお部屋へようこそ!\nゆっくりしていってね!\n[PAGE]",
+        "en": "Welcome to Mayushii's room!\nMake yourself at home!\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "まゆしぃのお部屋へようこそ!\nゆっくりしていってね!\n[PAGE]",
+        "en": "Welcome to Mayushii's room!\nMake yourself at home!\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "まゆしぃのお部屋へようこそ!\nゆっくりしていってね!\n[PAGE]",
+        "en": "Welcome to Mayushii's room!\nMake yourself at home!\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "まゆしぃのお部屋へようこそ!\nゆっくりしていってね!\n[PAGE]",
+        "en": "Welcome to Mayushii's room!\nMake yourself at home!\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "まゆしぃのお部屋へようこそ!\nゆっくりしていってね!\n[PAGE]",
+        "en": "Welcome to Mayushii's room!\nMake yourself at home!\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "これあげるー\n[PAGE]",
+        "en": "Here you go!\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "アハハッ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ふわぁぁ!\n[PAGE]",
+        "en": "Fuwaa!\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "アハハッ!\n[PAGE]",
+        "en": "Ahaha!\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "ふえぇ?\n[PAGE]",
+        "en": "Fueeh?\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "ふえぇ?\n[PAGE]",
+        "en": "Fueeh?\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ふえぇ?\n[PAGE]",
+        "en": "Fueeh?\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "バイバーイ!\n[PAGE]",
+        "en": "Bye-bye!\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "やったぁ!すごいすごい!\n[PAGE]",
+        "en": "Yay! Amazing, amazing!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "調子が悪かったの?\n[PAGE]",
+        "en": "Were you not feeling well?\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog21_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog21_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "待ってたよー。\n会いたかったー。\n[PAGE]",
+        "en": "I was waiting for you!\nI missed you!\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "来てくれたんだ!\nうれしい!\n[PAGE]",
+        "en": "You came!\nI'm so happy!\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "こんにちは!\n元気だった?\n[PAGE]",
+        "en": "Hello!\nHow have you been?\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "あっ　こんにちは。\n今日は何の用?\n[PAGE]",
+        "en": "Oh, hello.\nWhat brings you here today?\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "あれ…\nどうかしたの?\n[PAGE]",
+        "en": "Huh...\nIs something wrong?\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ずっといっしょにいたいなー。\n[PAGE]",
+        "en": "I want to stay together forever!\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ゆっくりしていってね!\n[PAGE]",
+        "en": "Make yourself at home!\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "元気だったみたいだね!\n[PAGE]",
+        "en": "Looks like you're doing great!\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "今日はまだ帰らないの?\n[PAGE]",
+        "en": "Not heading home yet today?\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "ん…どうかした?\n[PAGE]",
+        "en": "Hm... what's up?\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "いつもありがとう!\n[STR present1]をあげるね!\n(このメッセージは仮です)\n[PAGE]",
+        "en": "Thanks for everything!\nHere's [STR present1] for you!\n(Placeholder message)\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ありがとうー!\n[PAGE]",
+        "en": "Thank you!\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "うれしいなぁ。\n[PAGE]",
+        "en": "I'm so happy.\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "えへへ…\n[PAGE]",
+        "en": "Ehehe...\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "さわらないでよー\n[PAGE]",
+        "en": "Don't touch me!\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "やめてよー\n[PAGE]",
+        "en": "Stop it!\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ほっといてよ。\n[PAGE]",
+        "en": "Leave me alone.\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "もう満足だよー。\nありがとうー!\n[PAGE]",
+        "en": "I'm totally satisfied!\nThank you!\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "またねー\n[PAGE]",
+        "en": "See ya!\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "今日はなにしようか?\n[PAGE]",
+        "en": "What should we do today?\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふわぁー…\nたいくつだねー\n[PAGE]",
+        "en": "*yawn*...\nI'm so bored...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "すごいね!\nぜんぜんかなわなかった!\n[PAGE]",
+        "en": "Amazing!\nI didn't stand a chance!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "あんまり\nおもしろくなかったな～…",
+        "en": "That wasn't\nvery fun..."
+      }
+    ]
+  },
+  "msg_ndchdialog22_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog22_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "あら、いらっしゃい\n[PAGE]",
+        "en": "Oh, welcome.\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "あら、いらっしゃい\n[PAGE]",
+        "en": "Oh, welcome.\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "あら、いらっしゃい\n[PAGE]",
+        "en": "Oh, welcome.\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "あら、いらっしゃい\n[PAGE]",
+        "en": "Oh, welcome.\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "あら、いらっしゃい\n[PAGE]",
+        "en": "Oh, welcome.\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "今日は何して遊びましょうか?\n[PAGE]",
+        "en": "What shall we play today?\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "今日は何して遊びましょうか?\n[PAGE]",
+        "en": "What shall we play today?\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "今日は何して遊びましょうか?\n[PAGE]",
+        "en": "What shall we play today?\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "今日は何して遊びましょうか?\n[PAGE]",
+        "en": "What shall we play today?\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "今日は何して遊びましょうか?\n[PAGE]",
+        "en": "What shall we play today?\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "これを持っていくといいわ\n[PAGE]",
+        "en": "You may take this with you.\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ウフフ\n[PAGE]",
+        "en": "Ufufu.\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ぁ…\n[PAGE]",
+        "en": "Ah...\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "ウフフ\n[PAGE]",
+        "en": "Ufufu.\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "な、な…\n[PAGE]",
+        "en": "W-What...\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "な、な…\n[PAGE]",
+        "en": "W-What...\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "な、な…\n[PAGE]",
+        "en": "W-What...\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "ごきげんよう\n[PAGE]",
+        "en": "Good day.\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "フフッ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "フフッ、なかなかいいんじゃない?\n[PAGE]",
+        "en": "Hehe, not bad at all.\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "あらあら、期待ハズレだったかしら?\n[PAGE]",
+        "en": "Oh my, how disappointing.\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog23_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog23_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "あ、来てくださったんですね!\n[PAGE]",
+        "en": "Oh, you came to visit!\n[PAGE]"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "あ、来てくださったんですね!\n[PAGE]",
+        "en": "Oh, you came to visit!\n[PAGE]"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "あ、来てくださったんですね!\n[PAGE]",
+        "en": "Oh, you came to visit!\n[PAGE]"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "あ、来てくださったんですね!\n[PAGE]",
+        "en": "Oh, you came to visit!\n[PAGE]"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "あ、来てくださったんですね!\n[PAGE]",
+        "en": "Oh, you came to visit!\n[PAGE]"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "こんにちは♪\n一緒に歌でも歌いませんか?\n[PAGE]",
+        "en": "Hello!\nWould you like to sing together?\n[PAGE]"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "こんにちは♪\n一緒に歌でも歌いませんか?\n[PAGE]",
+        "en": "Hello!\nWould you like to sing together?\n[PAGE]"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "こんにちは♪\n一緒に歌でも歌いませんか?\n[PAGE]",
+        "en": "Hello!\nWould you like to sing together?\n[PAGE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "こんにちは♪\n一緒に歌でも歌いませんか?\n[PAGE]",
+        "en": "Hello!\nWould you like to sing together?\n[PAGE]"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "こんにちは♪\n一緒に歌でも歌いませんか?\n[PAGE]",
+        "en": "Hello!\nWould you like to sing together?\n[PAGE]"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "はい、これ差し上げます!\n[PAGE]",
+        "en": "Here, please accept this!\n[PAGE]"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "あはっ♪\n[PAGE]",
+        "en": "Aha!\n[PAGE]"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "へへ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "あはっ♪\n[PAGE]",
+        "en": "Aha!\n[PAGE]"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "ふえええ\n[PAGE]",
+        "en": "Fueeeh!\n[PAGE]"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "ふえええ\n[PAGE]",
+        "en": "Fueeeh!\n[PAGE]"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ふえええ\n[PAGE]",
+        "en": "Fueeeh!\n[PAGE]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "ふふっ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "きっと、また来てくださいね?\n[PAGE]",
+        "en": "Please be sure to visit again, okay?\n[PAGE]"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "ふふっ\n[PAGE]",
+        "en": "Hehe.\n[PAGE]"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ふぁ…\n[PAGE]",
+        "en": "*yawn*...\n[PAGE]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "何してあそぶ?\n[PAGE]",
+        "en": "What shall we play?\n[PAGE]"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "わぁ!さすがですね♪\n[PAGE]",
+        "en": "Whoa! Impressive!\n[PAGE]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "調子、悪かったんですか?\n[PAGE]",
+        "en": "Were you not feeling well?\n[PAGE]"
+      }
+    ]
+  },
+  "msg_ndchdialog_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_ndchdialog_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "ラベル用",
+        "en": "Label"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "ラベル用",
+        "en": "Label"
+      }
+    ]
+  },
+  "msg_present_00.mwm": {
+    "sources": [
+      "pkdata/ndch.kpd::msg/msg_present_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "学割セット",
+        "en": "Student Discount Set"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "日本刀",
+        "en": "Katana"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "お母さんからの仕送り",
+        "en": "Allowance from Mom"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "アタッチメント",
+        "en": "Attachment"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "コスプレ衣装",
+        "en": "Cosplay Outfit"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "マキシム機関銃",
+        "en": "Maxim Machine Gun"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "竹刀",
+        "en": "Bamboo Sword"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "ドクロステッキ・紫",
+        "en": "Skull Staff (Purple)"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "リボン3点セット",
+        "en": "3-Ribbon Set"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "ハルバート",
+        "en": "Halberd"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "安心移動セット",
+        "en": "Safe Travel Set"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "魔法の杖・ベテラン",
+        "en": "Magic Staff (Veteran)"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ノコギリソード",
+        "en": "Saw Sword"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "指差し棒",
+        "en": "Pointer Stick"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "ラッキーセット",
+        "en": "Lucky Set"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "トイガン",
+        "en": "Toy Gun"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "スイーツセット",
+        "en": "Sweets Set"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "ボーンブレイド",
+        "en": "Bone Blade"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "おたま",
+        "en": "Ladle"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "うどんセット(3人前)",
+        "en": "Udon Set (3 Servings)"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "魔剣ベルセルク",
+        "en": "Demon Blade Berserk"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "巫女鈴",
+        "en": "Shrine Bell"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "ブラックスターロッド",
+        "en": "Black Star Rod"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "天才セット",
+        "en": "Genius Set"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "ニャンニャンニャンセット",
+        "en": "Meow-Meow-Meow Set"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "パラソルソード・紫",
+        "en": "Parasol Sword (Purple)"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "アイドルセット",
+        "en": "Idol Set"
+      }
+    ]
+  }
+}

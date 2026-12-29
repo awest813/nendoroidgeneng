@@ -1,0 +1,1605 @@
+[
+  {
+    "id": 2600,
+    "jp": "[TALK バリゾガーン]おいでなすったか!\nさっきはコテンパンにやられた…。",
+    "en": "[TALK Barizogaan]So you've arrived!\nYou really did a number on me back\nthere...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s020.lbn"
+    ]
+  },
+  {
+    "id": 2601,
+    "jp": "[TALK バリゾガーン]いやいやいや!\nさっきの像とオレはかんけーないぜ?",
+    "en": "[TALK Barizogaan]No, no, no!\nI've got nothing to do with that statue\nfrom earlier, alright?",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s020.lbn"
+    ]
+  },
+  {
+    "id": 2602,
+    "jp": "[TALK バリゾガーン]ここの番人をやるために、\n急いで走ってここに来たわけでもないぜ?",
+    "en": "[TALK Barizogaan]And I definitely didn't sprint all the\nway over here to be the gatekeeper\neither, got it?",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s020.lbn"
+    ]
+  },
+  {
+    "id": 2603,
+    "jp": "[TALK バリゾガーン]………。",
+    "en": "[TALK Barizogaan].......",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s020.lbn"
+    ]
+  },
+  {
+    "id": 2604,
+    "jp": "[TALK バリゾガーン]ぬわっ!?",
+    "en": "[TALK Barizogaan]Gwah!?",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s020.lbn"
+    ]
+  },
+  {
+    "id": 2605,
+    "jp": "[TALK バリゾガーン]こっちの事情をベラベラと\n喋らせやがって…。",
+    "en": "[TALK Barizogaan]Making me spill all my own secrets...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s020.lbn"
+    ]
+  },
+  {
+    "id": 2606,
+    "jp": "[TALK バリゾガーン]もう許せん!\n勝負だァーーーーー!!!",
+    "en": "[TALK Barizogaan]Now you've done it!\nLet's fight!!!!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s020.lbn"
+    ]
+  },
+  {
+    "id": 2607,
+    "jp": "[TALK バリゾガーン]ぐぬぬぬぬぬ…。\nまた負けた…。",
+    "en": "[TALK Barizogaan]Grrrrgh...\nI lost again...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s020.lbn"
+    ]
+  },
+  {
+    "id": 2608,
+    "jp": "[TALK バリゾガーン]いや、初めて負けた…!",
+    "en": "[TALK Barizogaan]No, I mean, I lost for the FIRST time...!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s020.lbn"
+    ]
+  },
+  {
+    "id": 2609,
+    "jp": "[TALK バリゾガーン]いやー負けた負けた。\nあー負けた、負けた。初めて負けたわー。",
+    "en": "[TALK Barizogaan]Man, I lost, I lost.\nYep, totally lost for the very first\ntime ever!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s020.lbn"
+    ]
+  },
+  {
+    "id": 2610,
+    "jp": "[TALK バリゾガーン]これをやるから、さっさと先に行けよ!",
+    "en": "[TALK Barizogaan]Here, take this and get going already!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s020.lbn"
+    ]
+  },
+  {
+    "id": 2611,
+    "jp": "[TALK ビステリー]あらヤダッ!?\n[COL SYS_CHR]バリゾガーン[COL SYS_DEF]のやつ負けちゃったのね…。",
+    "en": "[TALK Bistery]Oh my goodness!?\n[COL SYS_CHR]Barizogaan[COL SYS_DEF] actually lost...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s030.lbn"
+    ]
+  },
+  {
+    "id": 2612,
+    "jp": "[TALK ビステリー]まったくもう…。\nあの子は困ったものね。\n勢いで行動しすぎなのよ。",
+    "en": "[TALK Bistery]Honestly...\nThat boy is such a handful.\nHe always charges in without thinking.",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s030.lbn"
+    ]
+  },
+  {
+    "id": 2613,
+    "jp": "[TALK ビステリー]さて、グチはここまでにして…。",
+    "en": "[TALK Bistery]Now then, enough complaining...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s030.lbn"
+    ]
+  },
+  {
+    "id": 2614,
+    "jp": "[TALK ビステリー][COL SYS_CHR]「ネガクライ軍団で一番眼がキレイ」[COL SYS_DEF]な\n[COL SYS_CHR]ビステリー様[COL SYS_DEF]が相手になるわ!",
+    "en": "[TALK Bistery]Lady [COL SYS_CHR]Bistery[COL SYS_DEF], [COL SYS_CHR]'the prettiest eyes in the Negacrai Army'[COL SYS_DEF],\nshall be your opponent!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s030.lbn"
+    ]
+  },
+  {
+    "id": 2615,
+    "jp": "[TALK ビステリー]えっ?\nそうでもないって?",
+    "en": "[TALK Bistery]Huh?\n'Not really'?!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s030.lbn"
+    ]
+  },
+  {
+    "id": 2616,
+    "jp": "[TALK ビステリー]ムキーッ!",
+    "en": "[TALK Bistery]Grrrrr!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s030.lbn"
+    ]
+  },
+  {
+    "id": 2617,
+    "jp": "[TALK ビステリー]キレイじゃない!",
+    "en": "[TALK Bistery]They ARE pretty!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s030.lbn"
+    ]
+  },
+  {
+    "id": 2618,
+    "jp": "[TALK ビステリー]キレイすぎるじゃない!",
+    "en": "[TALK Bistery]They're TOO pretty!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s030.lbn"
+    ]
+  },
+  {
+    "id": 2619,
+    "jp": "[TALK ビステリー]わたしの最大の特徴よ!\nわたしと言ったらこれじゃない!",
+    "en": "[TALK Bistery]They're my defining feature!\nIt's what I'm all about!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s030.lbn"
+    ]
+  },
+  {
+    "id": 2620,
+    "jp": "[TALK ビステリー]もー!!!!　許さないわ!　勝負よ!",
+    "en": "[TALK Bistery]Ugh!!!! Unforgivable! Let's fight!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s030.lbn"
+    ]
+  },
+  {
+    "id": 2621,
+    "jp": "[TALK ビステリー]もー!!!　モー!!!　MOー!!!\n負けちゃった!!　くやしーー!!!",
+    "en": "[TALK Bistery]Ugh!!! UGH!!! UGH!!!\nI lost!! How frustrating!!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s030.lbn"
+    ]
+  },
+  {
+    "id": 2622,
+    "jp": "[TALK ビステリー]さっさと先に進むといいわ!!",
+    "en": "[TALK Bistery]Just hurry up and move on already!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s030.lbn"
+    ]
+  },
+  {
+    "id": 2623,
+    "jp": "[TALK ビステリー]あ、後。\nこれを受け取りなさい!\n遠慮せずに受け取りなさい!!",
+    "en": "[TALK Bistery]Oh, and also...\nTake this!\nDon't hold back, just take it!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s030.lbn"
+    ]
+  },
+  {
+    "id": 2624,
+    "jp": "[TALK ビステリー]敗者に情けはいらないわ。\n先に行けばいいのよ!!",
+    "en": "[TALK Bistery]A loser needs no pity.\nGo on ahead already!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s030.lbn"
+    ]
+  },
+  {
+    "id": 2625,
+    "jp": "[TALK イセコッツ]遅えよ、お前ら!\n待ちくたびれたぜェッ!",
+    "en": "[TALK Isecotz]You're late!\nI got tired of waiting for ya!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s040.lbn"
+    ]
+  },
+  {
+    "id": 2626,
+    "jp": "[TALK イセコッツ][COL SYS_NAM]ネガクライ軍団四天王[COL SYS_DEF]がひとり\n[COL SYS_CHR]イセコッツ様[COL SYS_DEF]が、お前らの邪魔をするため、\nまたまた、地獄の淵から舞い戻ってきたぜェッ!!!",
+    "en": "[TALK Isecotz]One of the [COL SYS_NAM]Four Heavenly Kings of the Negacrai Army[COL SYS_DEF],\nthe great [COL SYS_CHR]Isecotz[COL SYS_DEF], has returned once\nagain from the depths of hell to stand\nin your way!!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s040.lbn"
+    ]
+  },
+  {
+    "id": 2627,
+    "jp": "[TALK イセコッツ]ここを通すわけにはいかねぇなー。\nなにせ、オレ様は[COL SYS_NAM]地獄の門番[COL SYS_DEF]…。",
+    "en": "[TALK Isecotz]Can't let you pass through here.\nAfter all, I am the [COL SYS_NAM]Gatekeeper of Hell[COL SYS_DEF]...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s040.lbn"
+    ]
+  },
+  {
+    "id": 2628,
+    "jp": "[TALK イセコッツ]([COL SYS_NAM]地獄の門番[COL SYS_DEF]…。\n　くぅーッ。カッコいい響きだぜ…。\n　[COL SYS_NAM]地獄の門番[COL SYS_DEF]…。フフフッ…。)",
+    "en": "[TALK Isecotz]([COL SYS_NAM]Gatekeeper of Hell[COL SYS_DEF]...\nMan, that has such a cool ring to it...\n[COL SYS_NAM]Gatekeeper of Hell[COL SYS_DEF]... Hehehe...)",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s040.lbn"
+    ]
+  },
+  {
+    "id": 2629,
+    "jp": "[TALK イセコッツ]はっ!?",
+    "en": "[TALK Isecotz]Gah!?",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s040.lbn"
+    ]
+  },
+  {
+    "id": 2630,
+    "jp": "[TALK イセコッツ]アブねえ、アブねえ。\n自分の世界に入り込んでしまったッ!",
+    "en": "[TALK Isecotz]Whoa, close one!\nAlmost got lost in my own world there!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s040.lbn"
+    ]
+  },
+  {
+    "id": 2631,
+    "jp": "[TALK イセコッツ][COL SYS_NAM]地獄の門番[COL SYS_DEF]、[COL SYS_CHR]イセコッツ様[COL SYS_DEF]が相手だッ!\nかかって来やがれッ!",
+    "en": "[TALK Isecotz]Your opponent is the [COL SYS_NAM]Gatekeeper of Hell[COL SYS_DEF],\nthe great [COL SYS_CHR]Isecotz[COL SYS_DEF]! Bring it on!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s040.lbn"
+    ]
+  },
+  {
+    "id": 2632,
+    "jp": "[TALK イセコッツ]ま…負けた…ちくしょーーーーッ!",
+    "en": "[TALK Isecotz]I... I lost... Damn iiiit!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s040.lbn"
+    ]
+  },
+  {
+    "id": 2633,
+    "jp": "[TALK イセコッツ]信じらんねぇ…。\nくそーーーーーッ!",
+    "en": "[TALK Isecotz]Unbelievable...\nCrap!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s040.lbn"
+    ]
+  },
+  {
+    "id": 2634,
+    "jp": "[TALK イセコッツ][COL SYS_NAM]地獄の門番[COL SYS_DEF]なのに…。\nこれあげるし、先に進んでいいから、\nなかったことにしろーーーー!",
+    "en": "[TALK Isecotz]Even though I'm the [COL SYS_NAM]Gatekeeper of Hell[COL SYS_DEF]...\nTake this and go on ahead, just pretend\nthis never happened!!!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s040.lbn"
+    ]
+  },
+  {
+    "id": 2635,
+    "jp": "[TALK パプキーナ]はい、は～い!\nよく来たね～。退屈してたんだ～!",
+    "en": "[TALK Papkina]Hi, hii~!\nWelcome~! I was getting so bored~!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s050.lbn"
+    ]
+  },
+  {
+    "id": 2636,
+    "jp": "[TALK パプキーナ]ねぇねぇ。聞いてよぉー。\nこんな場所で、門番やってろって言われてさー。\nちょーつまんないんだよー。",
+    "en": "[TALK Papkina]Hey, hey, listen to this!\nThey told me to play gatekeeper in a\nplace like this! It's sooo boring!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s050.lbn"
+    ]
+  },
+  {
+    "id": 2637,
+    "jp": "[TALK パプキーナ]たまーに[COL SYS_CHR]バリゾガーン[COL SYS_DEF]とか遊びに\n来るんだけど、基本的にあいつは\nテンション高いだけで、しんどいしー。",
+    "en": "[TALK Papkina][COL SYS_CHR]Barizogaan[COL SYS_DEF] drops by to hang out\nsometimes, but he's just loud and\nhyper, so it's totally exhausting!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s050.lbn"
+    ]
+  },
+  {
+    "id": 2638,
+    "jp": "[TALK パプキーナ]もぅー。\nこんな暗いところで人を待つだけの\nお仕事なんてありえないよー。",
+    "en": "[TALK Papkina]Uuuugh!\nJust waiting around for people in a\ndark place like this? No way!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s050.lbn"
+    ]
+  },
+  {
+    "id": 2639,
+    "jp": "[TALK パプキーナ]もっとキラキラしててー。\nかわいーいステージとかでなら、\n待っててあげてもいいけどなー。",
+    "en": "[TALK Papkina]If it were a sparkly, super cute stage,\nmaybe I wouldn't mind waiting~",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s050.lbn"
+    ]
+  },
+  {
+    "id": 2640,
+    "jp": "[TALK パプキーナ]でも、そんな退屈ともおさらばね。\nだって、あなたたちと遊べるんだもん!",
+    "en": "[TALK Papkina]But it's bye-bye boredom now!\n'Cause I get to play with you guys!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s050.lbn"
+    ]
+  },
+  {
+    "id": 2641,
+    "jp": "[TALK パプキーナ]ってことで～～～～遊ぼう♪",
+    "en": "[TALK Papkina]So~~~~ let's play~!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s050.lbn"
+    ]
+  },
+  {
+    "id": 2642,
+    "jp": "[TALK パプキーナ]負けちゃったーん。\nちょーつまんなーい。",
+    "en": "[TALK Papkina]Aww, I lost~\nSooo boring~",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s050.lbn"
+    ]
+  },
+  {
+    "id": 2643,
+    "jp": "[TALK パプキーナ]別に本気だしてなかったもーん。",
+    "en": "[TALK Papkina]Not like I was even trying anyway~",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s050.lbn"
+    ]
+  },
+  {
+    "id": 2644,
+    "jp": "[TALK パプキーナ]これ渡さないといけないのかー。\nこれ、わたしがほしかったのになー。\nちょーかわいいんだよー♪",
+    "en": "[TALK Papkina]I have to hand this over?\nAww, I wanted it for myself~\nIt's super cute~!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s050.lbn"
+    ]
+  },
+  {
+    "id": 2645,
+    "jp": "[TALK パプキーナ]次に進めばー?\nもうテンションさがっちゃったから\nどうでもいいやー。",
+    "en": "[TALK Papkina]Go on to the next floor, whatever~\nMy mood's totally killed now anyway~",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s050.lbn"
+    ]
+  },
+  {
+    "id": 2646,
+    "jp": "[TALK 四天王][COL SYS_NAM]我らッ![COL SYS_DEF]",
+    "en": "[TALK Four Heavenly Kings][COL SYS_NAM]We are![COL SYS_DEF]",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2647,
+    "jp": "[TALK 四天王][COL SYS_NAM]四天王戦隊ッ![COL SYS_DEF]",
+    "en": "[TALK Four Heavenly Kings][COL SYS_NAM]Four Heavenly Kings Squadron![COL SYS_DEF]",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2648,
+    "jp": "[TALK 四天王][COL SYS_NAM]ネガクラインジャー!![COL SYS_DEF]",
+    "en": "[TALK Four Heavenly Kings][COL SYS_NAM]Negacraingers!![COL SYS_DEF]",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2649,
+    "jp": "[TALK 四天王]……………。",
+    "en": "[TALK Four Heavenly Kings].........",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2650,
+    "jp": "[TALK バリゾガーン]ケッケッケ!\nバッチリ決まったな!",
+    "en": "[TALK Barizogaan]Kekeke!\nNailed it!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2651,
+    "jp": "[TALK ビステリー]どこがよッ!\nどこにバッチリ決まったと思える所があったのよ!",
+    "en": "[TALK Bistery]WHERE?!\nWhat part of that did you think we\nnailed?!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2652,
+    "jp": "[TALK イセコッツ][COL SYS_NAM]四天王戦隊[COL SYS_DEF]ってのがイマイチ、\nピンと来ないのが問題じゃないのか?",
+    "en": "[TALK Isecotz]Maybe the problem is that [COL SYS_NAM]Four Heavenly Kings Squadron[COL SYS_DEF]\njust doesn't pop enough?",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2653,
+    "jp": "[TALK イセコッツ]やっぱり、\n[COL SYS_NAM]「地獄の門番イセコッツ様が率いる戦隊」[COL SYS_DEF]とか…?",
+    "en": "[TALK Isecotz]How about [COL SYS_NAM]'The Squadron Led by Gatekeeper of Hell Isecotz'[COL SYS_DEF]?",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2654,
+    "jp": "[TALK パプキーナ]えー。語呂悪いよー。\n[COL SYS_NAM]イセコッツがメイン[COL SYS_DEF]ってのでマイナス100点ー。\nそもそも、戦隊とか興味ないしー。",
+    "en": "[TALK Papkina]Ew, that's way too clunky!\nMinus 100 points just for [COL SYS_NAM]making Isecotz the lead[COL SYS_DEF]!\nBesides, I don't even care about\nsquadron stuff!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2655,
+    "jp": "[TALK バリゾガーン]うるせーなッ!\nいいんだよ!　いいんだよッ!　細かい事は!\nカッコいいじゃねーか!!!",
+    "en": "[TALK Barizogaan]Shut up!\nWho cares about the tiny details?!\nIt's awesome, ain't it?!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2656,
+    "jp": "[TALK ビステリー]かっこいいっていうから、\nやってみたのに見苦しいだけじゃないの!!!\n恥かいちゃったじゃない!!",
+    "en": "[TALK Bistery]I only went along with it because you\nsaid it'd be cool, and it was just\nembarrassing!!! I'm mortified!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2657,
+    "jp": "[TALK イセコッツ]もういいじゃねーか!!　とにかくッ!\nここから先を通りたいなら、オレたち\n[COL SYS_CHR]地獄の門番イセコッツ様[COL SYS_DEF]が率い…",
+    "en": "[TALK Isecotz]Oh, who cares!! Anyway!\nIf you wanna pass, you'll have to go\nthrough us, led by [COL SYS_CHR]Gatekeeper of Hell Isecotz[COL SYS_DEF]--",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2658,
+    "jp": "[TALK パプキーナ]はい、は～い!\nじゃあ、ここはあたしたち全員で相手になるから～。\n勝負ねっ♪",
+    "en": "[TALK Papkina]Yes, yes~!\nAll four of us will take you on at\nonce, okay? Let's fight~!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2659,
+    "jp": "[TALK イセコッツ]ぐはぁああ!\n4人がかりでもだめなのかよ…。",
+    "en": "[TALK Isecotz]Gwaaah!\nEven four-on-one wasn't enough...?",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2660,
+    "jp": "[TALK パプキーナ]もー!!\n[COL SYS_CHR]バリゾガーン[COL SYS_DEF]が邪魔したんだもーん。\n本気出せなかったーーーー!",
+    "en": "[TALK Papkina]Ugh!!\n[COL SYS_CHR]Barizogaan[COL SYS_DEF] got in my way!\nI couldn't go all out!!!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2661,
+    "jp": "[TALK バリゾガーン]オレは精一杯やれる事をやった!\n人のせいにするんじゃないよ!",
+    "en": "[TALK Barizogaan]I gave it everything I had!\nDon't go blaming me!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2662,
+    "jp": "[TALK ビステリー]はい。はい。\nみんなー素直に負けを認めましょうねー。",
+    "en": "[TALK Bistery]Yes, yes.\nEveryone, let's just admit defeat like\ngood little villains.",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2663,
+    "jp": "[TALK パプキーナ]は～い!\n楽しかったからいいや～。\n[COL SYS_CHR]バリゾガーン[COL SYS_DEF]が足を引っ張ったけど。",
+    "en": "[TALK Papkina]Okaaay~!\nWell, it was fun so whatever~\nEven if [COL SYS_CHR]Barizogaan[COL SYS_DEF] dragged us down.",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2664,
+    "jp": "[TALK パプキーナ]やっぱり、強いね～。\nこれあげる～。",
+    "en": "[TALK Papkina]You guys really are strong~\nHere, take this~",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2665,
+    "jp": "[TALK イセコッツ]素直に渡すんじゃねぇよ!",
+    "en": "[TALK Isecotz]Don't just hand it right over!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2666,
+    "jp": "[TALK イセコッツ]あーもう。\nお前ら次に行け!　さっさと行け!",
+    "en": "[TALK Isecotz]Ugh, whatever!\nGo on to the next floor! Shoo!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s060.lbn"
+    ]
+  },
+  {
+    "id": 2667,
+    "jp": "[TALK コクレイ]やっと来たわね…。",
+    "en": "[TALK Kokurei]So you finally made it...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s070.lbn"
+    ]
+  },
+  {
+    "id": 2668,
+    "jp": "[TALK コクレイ][COL SYS_NAM]四天王たち[COL SYS_DEF]は倒されたようね。\n全く、役に立たないやつら…。",
+    "en": "[TALK Kokurei]It seems the [COL SYS_NAM]Four Heavenly Kings[COL SYS_DEF] were\ndefeated. Utterly useless fools...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s070.lbn"
+    ]
+  },
+  {
+    "id": 2669,
+    "jp": "[TALK コクレイ][COL SYS_NAM]四天王戦隊[COL SYS_DEF]だとか、下らない…。",
+    "en": "[TALK Kokurei][COL SYS_NAM]Four Heavenly Kings Squadron[COL SYS_DEF]... How absurd...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s070.lbn"
+    ]
+  },
+  {
+    "id": 2670,
+    "jp": "[TALK コクレイ]なによ、[COL SYS_NAM]ネガクラインジャー[COL SYS_DEF]って…。\nふざけてるの!?　[COL SYS_CHR]ネガクライ様[COL SYS_DEF]を愚弄するなんて、\n私は絶対に許せない…!",
+    "en": "[TALK Kokurei]What even is [COL SYS_NAM]Negacraingers[COL SYS_DEF]...?\nAre they mocking us?! I will never\nforgive anyone who makes a mockery\nof Lady [COL SYS_CHR]Negacrai[COL SYS_DEF]...!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s070.lbn"
+    ]
+  },
+  {
+    "id": 2671,
+    "jp": "[TALK コクレイ]私がどんなに、\n[COL SYS_CHR]ネガクライ様[COL SYS_DEF]を想っているのか、\nあいつらは何も分かっていない!",
+    "en": "[TALK Kokurei]They have no idea how deeply I\ncherish Lady [COL SYS_CHR]Negacrai[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s070.lbn"
+    ]
+  },
+  {
+    "id": 2672,
+    "jp": "[TALK コクレイ]毎朝、[COL SYS_NAM]あのお方の写真を見つめながら、\nポエムを一日一つ作る[COL SYS_DEF]事を日課にしているほどの、\n私のこの想い!!",
+    "en": "[TALK Kokurei]My devotion is so deep that every\nmorning I make it my daily routine to\n[COL SYS_NAM]gaze at her photo and write a poem\nfor her[COL SYS_DEF]!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s070.lbn"
+    ]
+  },
+  {
+    "id": 2673,
+    "jp": "[TALK コクレイ]………。",
+    "en": "[TALK Kokurei].......",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s070.lbn"
+    ]
+  },
+  {
+    "id": 2674,
+    "jp": "[TALK コクレイ]な…なに!?　な…なんでもないわッ!\nひとり言を勝手に聞いてるんじゃないわよ!!",
+    "en": "[TALK Kokurei]Wh-What?! N-Nothing at all!\nDon't eavesdrop on people talking to\nthemselves!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s070.lbn"
+    ]
+  },
+  {
+    "id": 2675,
+    "jp": "[TALK コクレイ]さぁ、勝負しなさい!\nこの怒り…晴らしてくれる!",
+    "en": "[TALK Kokurei]Now, fight me!\nI'll vent all this rage on you!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s070.lbn"
+    ]
+  },
+  {
+    "id": 2676,
+    "jp": "[TALK コクレイ]つ…強いわね…。",
+    "en": "[TALK Kokurei]S-So strong...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s070.lbn"
+    ]
+  },
+  {
+    "id": 2677,
+    "jp": "[TALK コクレイ]しかし…この無念…。\nあのお方が晴らしてくれるはず…。",
+    "en": "[TALK Kokurei]Still... she will avenge this regret\nfor me...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s070.lbn"
+    ]
+  },
+  {
+    "id": 2678,
+    "jp": "[TALK コクレイ]これは褒美だ…。受け取れ。",
+    "en": "[TALK Kokurei]This is your reward... Take it.",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s070.lbn"
+    ]
+  },
+  {
+    "id": 2679,
+    "jp": "[TALK コクレイ]この先におられるのは、\n強くて、[COL SYS_NAM]美しくて[COL SYS_DEF]、気高くて、カリスマ性があって、\n[COL SYS_NAM]美しくて[COL SYS_DEF]、頭が良くて、[COL SYS_NAM]美しい[COL SYS_DEF]、あのお方だ。",
+    "en": "[TALK Kokurei]Waiting ahead is she who is strong,\n[COL SYS_NAM]beautiful[COL SYS_DEF], noble, charismatic, [COL SYS_NAM]beautiful[COL SYS_DEF],\nbrilliant, and [COL SYS_NAM]beautiful[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s070.lbn"
+    ]
+  },
+  {
+    "id": 2680,
+    "jp": "[TALK コクレイ]覚悟して…先に進むんだな…。",
+    "en": "[TALK Kokurei]Steel yourselves... and press on...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s070.lbn"
+    ]
+  },
+  {
+    "id": 2681,
+    "jp": "[TALK ネガクライ]やはり、お前たちが来たか。",
+    "en": "[TALK Negacrai]I knew it would be you.",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2682,
+    "jp": "[TALK ネガクライ]数多の冒険者たちがこの迷宮に挑んできたが、\nここまでたどり着いたのはお前たちだけだ。",
+    "en": "[TALK Negacrai]Countless adventurers have challenged\nthis labyrinth, yet you're the only\nones who made it this far.",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2683,
+    "jp": "[TALK ネガクライ]流石だな、褒めてやろう。",
+    "en": "[TALK Negacrai]Impressive. I'll give you credit.",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2684,
+    "jp": "[TALK ネガクライ]……。",
+    "en": "[TALK Negacrai]......",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2685,
+    "jp": "[TALK ネガクライ]…その……あれだ…。",
+    "en": "[TALK Negacrai]...Well... you see...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2686,
+    "jp": "[TALK ネガクライ]あの後、これからの事を\n色々と考えていたら、なんだかよくわからんうちに、\nここに来てしまったのだ。",
+    "en": "[TALK Negacrai]After all that, I was thinking about\nwhat to do next, and before I knew it,\nI somehow ended up down here.",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2687,
+    "jp": "[TALK ネガクライ]いつの間にか[COL SYS_NAM]手下たち[COL SYS_DEF]は…\nどこかにいってしまうし…。",
+    "en": "[TALK Negacrai]Before I noticed, my [COL SYS_NAM]minions[COL SYS_DEF] had\nall wandered off somewhere...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2688,
+    "jp": "[TALK ネガクライ]しかも、上の方から[COL SYS_NAM]楽しそうにドタバタ\nはしゃいでいる音[COL SYS_DEF]が聞こえてくるし…。",
+    "en": "[TALK Negacrai]And on top of that, I could hear\n[COL SYS_NAM]them having a noisy, fun time\nclomping around[COL SYS_DEF] upstairs...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2689,
+    "jp": "[TALK ネガクライ]……い、いや、\n断じて[COL SYS_NAM]寂しい[COL SYS_DEF]とか、そういうわけではないぞ!",
+    "en": "[TALK Negacrai]...N-No, I was definitely NOT [COL SYS_NAM]lonely[COL SYS_DEF]\nor anything like that!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2690,
+    "jp": "[TALK ネガクライ]…ま、まぁ、せっかくだから暇つぶしに、\nここで迷宮の奥深くに行こうとする冒険者を\n全力でもてなしているわけだ。",
+    "en": "[TALK Negacrai]...W-Well, to kill time, I've been\ngiving my fullest hospitality to any\nadventurers trying to reach the depths\nof this labyrinth.",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2691,
+    "jp": "[TALK ネガクライ]だが……あいつらときたら、\n大半はアタシの姿を見て、逃げ出してしまう……。\nまったく………腰抜け共め…。",
+    "en": "[TALK Negacrai]Except most of them take one look at\nme and run away screaming...\nHonestly... bunch of cowards...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2692,
+    "jp": "[TALK ネガクライ]さぁ!　お喋りは終わりだ!!\nこの先を通りたかったら、\nアタシとのバトルに勝ってみろ!!",
+    "en": "[TALK Negacrai]Alright! Enough chatter!!\nIf you want to pass, beat me in a\nbattle!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2693,
+    "jp": "[TALK ネガクライ]全力でもてなしてやる!　勝負だ!!",
+    "en": "[TALK Negacrai]I'll treat you to my finest\nhospitality! Let's fight!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2694,
+    "jp": "[TALK ネガクライ]ぐっ…。負けた…か…。",
+    "en": "[TALK Negacrai]Ngh... I... lost...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2695,
+    "jp": "[TALK ネガクライ]これを受け取れ。",
+    "en": "[TALK Negacrai]Take this.",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2696,
+    "jp": "[TALK ネガクライ]どうだ?　アタシのもてなし…。\n楽しんでくれたか?",
+    "en": "[TALK Negacrai]Well? My hospitality...\nDid you enjoy it?",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2697,
+    "jp": "[TALK ネガクライ]そうか!!　楽しんでくれたか!!",
+    "en": "[TALK Negacrai]Really?! You enjoyed it?!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2698,
+    "jp": "[TALK ネガクライ]そうかそうか…。\nこういう風にして交流を深めるのだな…。",
+    "en": "[TALK Negacrai]I see, I see...\nSo this is how you bond with people...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2699,
+    "jp": "[TALK ネガクライ]先に進んでいいぞ。\nそれに、これより先の道中はもっと険しくなるから\n心してかかるのだな。",
+    "en": "[TALK Negacrai]You may go on ahead.\nThe path beyond gets even rougher,\nso stay sharp.",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s080.lbn"
+    ]
+  },
+  {
+    "id": 2700,
+    "jp": "[TALK ネガクライ]フッフッフ…。",
+    "en": "[TALK Negacrai]Heh heh heh...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s090.lbn"
+    ]
+  },
+  {
+    "id": 2701,
+    "jp": "[TALK ネガクライ]びっくりしただろう!!\nまさか、アタシが変身して待っているとは、\n思わなかっただろう!!",
+    "en": "[TALK Negacrai]Surprised, aren't you?!\nBet you never expected me to wait\nhere transformed!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s090.lbn"
+    ]
+  },
+  {
+    "id": 2702,
+    "jp": "[TALK ネガクライ]あれっ?　そんなにびっくりしてないぞ…。\nいや…。まさか…。渾身のサプライズだろ!!!!",
+    "en": "[TALK Negacrai]Huh? You don't look all that surprised...\nWait... Come on! That was my ultimate\nsurprise!!!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s090.lbn"
+    ]
+  },
+  {
+    "id": 2703,
+    "jp": "[TALK ネガクライ]とにかく!\nアタシの真の力の恐ろしさ、また味わってもらうぞ!!",
+    "en": "[TALK Negacrai]Anyway!\nTime for you to taste the terror of\nmy true power once again!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s090.lbn"
+    ]
+  },
+  {
+    "id": 2704,
+    "jp": "[TALK ネガクライ]勝負だ!!　覚悟しろ!!",
+    "en": "[TALK Negacrai]Let's fight!! Brace yourselves!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s090.lbn"
+    ]
+  },
+  {
+    "id": 2705,
+    "jp": "[TALK ネガクライ]ぐぅうううう。\n負けたか…。",
+    "en": "[TALK Negacrai]Guuuuuh.\nI lost...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s090.lbn"
+    ]
+  },
+  {
+    "id": 2706,
+    "jp": "[TALK ネガクライ]しかし…もうちょっと、驚くと思ったが…。\n絶対に予想だにせぬ事態が起きただろ…!\n[COL SYS_NAM]パワーアップした、アタシ[COL SYS_DEF]だぞ!!",
+    "en": "[TALK Negacrai]Still... I thought you'd be a little\nmore shocked...\nIt's [COL SYS_NAM]me, powered up[COL SYS_DEF], after all!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s090.lbn"
+    ]
+  },
+  {
+    "id": 2707,
+    "jp": "[TALK ネガクライ]サプライズにも動じないお前たち…。\nさすがだな…。",
+    "en": "[TALK Negacrai]Not even phased by my surprise...\nImpressive...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s090.lbn"
+    ]
+  },
+  {
+    "id": 2708,
+    "jp": "[TALK ネガクライ]これを受け取れ…。",
+    "en": "[TALK Negacrai]Take this...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s090.lbn"
+    ]
+  },
+  {
+    "id": 2709,
+    "jp": "[TALK ネガクライ]ここから先は何が待っているかわからん…。",
+    "en": "[TALK Negacrai]Even I don't know what waits ahead...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s090.lbn"
+    ]
+  },
+  {
+    "id": 2710,
+    "jp": "[TALK ネガクライ]せいぜい、気をつけるんだな。フフフ…。",
+    "en": "[TALK Negacrai]Do try to be careful. Hehehe...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s090.lbn"
+    ]
+  },
+  {
+    "id": 2711,
+    "jp": "[TALK ネガクライ]……………。",
+    "en": "[TALK Negacrai].........",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2712,
+    "jp": "[TALK ネガクライ]驚いたか?",
+    "en": "[TALK Negacrai]Surprised?",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2713,
+    "jp": "[TALK ネガクライ]アタシはお前たちの知る[COL SYS_CHR]ネガクライ[COL SYS_DEF]ではない。",
+    "en": "[TALK Negacrai]I am not the [COL SYS_CHR]Negacrai[COL SYS_DEF] you know.",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2714,
+    "jp": "[TALK ネガクライ]アタシはもう一人のアタシ…。",
+    "en": "[TALK Negacrai]I am another version of myself...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2715,
+    "jp": "[TALK ネガクライ]お前たちよりも強くありたいと願い、\nそして、究極の孤独に耐え忍ぶ事で…",
+    "en": "[TALK Negacrai]By wishing to be stronger than you,\nand enduring the ultimate solitude...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2716,
+    "jp": "[TALK ネガクライ]さらなるパワーアップをする事ができた…。",
+    "en": "[TALK Negacrai]I managed to power up even further...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2717,
+    "jp": "[TALK ネガクライ]実際こんな事になって、\n一番驚いているのはこのアタシなんだが…。",
+    "en": "[TALK Negacrai]Honestly, I'm the one most surprised\nthat this actually happened...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2718,
+    "jp": "[TALK ネガクライ]コホン…。とにかく礼を言おう…。",
+    "en": "[TALK Negacrai]Ahem... Anyway, I owe you my thanks...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2719,
+    "jp": "[TALK ネガクライ]さぁ、ホントに最後の決戦だ!!",
+    "en": "[TALK Negacrai]Now, for the TRUE final showdown!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2720,
+    "jp": "[TALK ネガクライ]もうこれ以上のサプライズは……。\n思いつかないからな!!",
+    "en": "[TALK Negacrai]Because I seriously can't think of\nany bigger surprise than this!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2721,
+    "jp": "[TALK ネガクライ]この溢れるパワー!!\n負ける気はしない!!　全力で戦おうではないか!!!",
+    "en": "[TALK Negacrai]This overflowing power!!\nThere's no way I'll lose!! Let's give\nit everything we've got!!!",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2722,
+    "jp": "[TALK ネガクライ]ま…負けた…。\n究極のパワーを手に入れた、このアタシが…。",
+    "en": "[TALK Negacrai]I... lost...\nEven after gaining ultimate power...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2723,
+    "jp": "[TALK ネガクライ]く…悔しいが…!　み…認めたくないが!!\nお前たちは強い…強すぎる…。",
+    "en": "[TALK Negacrai]I-It frustrates me...! I don't want\nto admit it!! You're strong... way\ntoo strong...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2724,
+    "jp": "[TALK ネガクライ]アタシに勝利した証だ…。\n持っていくがよい…。",
+    "en": "[TALK Negacrai]Proof of your victory over me...\nTake it...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2725,
+    "jp": "[TALK ネガクライ]まぁ………。\nあれだけ暴れた後でいうのも、なんだが…。",
+    "en": "[TALK Negacrai]Well...\nA bit awkward to say after going on\na rampage like that, but...",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2726,
+    "jp": "[TALK ネガクライ]とりあえず…。攻略おめでとう。",
+    "en": "[TALK Negacrai]Anyway... congratulations on clearing\nthe labyrinth.",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2727,
+    "jp": "[TALK ネガクライ]アタシは当分ここにいる。\nまた来い…。そしてまた…戦おう。",
+    "en": "[TALK Negacrai]I'll be hanging around here for a while.\nCome back again... and let's fight\nagain.",
+    "files": [
+      "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s100.lbn"
+    ]
+  },
+  {
+    "id": 2728,
+    "jp": "[TALK 生徒]あなたが学園で噂になっている子ね…。\nとっても強いらしいわね。",
+    "en": "[TALK Student]So you're the girl everyone at the\nacademy's been talking about...\nI hear you're really strong.",
+    "files": [
+      "pkdata/script/sub_mission/submission03.kpd::submission03/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 2729,
+    "jp": "[TALK 生徒]でも、わたしがこの学園で\n一番強いんだから…。\nどっちが強いか戦ってきめましょう!",
+    "en": "[TALK Student]But I'm the strongest one at this\nacademy...\nLet's battle and see who's stronger!",
+    "files": [
+      "pkdata/script/sub_mission/submission03.kpd::submission03/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 2730,
+    "jp": "[TALK 生徒]前回は負けてしまったけど、\n今回は一味ちがうんだからね!",
+    "en": "[TALK Student]I may have lost last time, but I'm\nin a whole different league now!",
+    "files": [
+      "pkdata/script/sub_mission/submission04.kpd::submission04/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 2731,
+    "jp": "[TALK 生徒]覚悟!",
+    "en": "[TALK Student]Prepare yourself!",
+    "files": [
+      "pkdata/script/sub_mission/submission04.kpd::submission04/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 2732,
+    "jp": "[TALK 生徒]つ…強い…。",
+    "en": "[TALK Student]S-So strong...",
+    "files": [
+      "pkdata/script/sub_mission/submission04.kpd::submission04/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 2733,
+    "jp": "[TALK 生徒]まだまだ、トレーニングが足りないみたいね…。\n次こそは負けないんだから!",
+    "en": "[TALK Student]Guess I still haven't trained enough...\nI won't lose next time!",
+    "files": [
+      "pkdata/script/sub_mission/submission04.kpd::submission04/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 2734,
+    "jp": "[TALK 生徒]今度こそ…。今度こそ負けないんだから!\n学校一の実力者は1人で充分!",
+    "en": "[TALK Student]This time... This time I won't lose!\nThere's only room for ONE top fighter\nat this school!",
+    "files": [
+      "pkdata/script/sub_mission/submission05.kpd::submission05/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 2735,
+    "jp": "[TALK 生徒]勝負!!",
+    "en": "[TALK Student]Let's fight!!",
+    "files": [
+      "pkdata/script/sub_mission/submission05.kpd::submission05/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 2736,
+    "jp": "[TALK 生徒]負けた…。",
+    "en": "[TALK Student]I lost...",
+    "files": [
+      "pkdata/script/sub_mission/submission05.kpd::submission05/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 2737,
+    "jp": "[TALK 生徒]フフッ。",
+    "en": "[TALK Student]Heh.",
+    "files": [
+      "pkdata/script/sub_mission/submission05.kpd::submission05/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 2738,
+    "jp": "[TALK 生徒]でも、全力を出し尽くして負けたから、\n悔いはないわ。\nむしろ清々しいの。",
+    "en": "[TALK Student]I gave it everything I had, so I have\nno regrets.\nActually, I feel pretty refreshed.",
+    "files": [
+      "pkdata/script/sub_mission/submission05.kpd::submission05/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 2739,
+    "jp": "[TALK 生徒]あなたはナンバーワンよ。\nわたしはナンバーツーでも問題ないわ!",
+    "en": "[TALK Student]You're number one.\nI'm totally fine with being number two!",
+    "files": [
+      "pkdata/script/sub_mission/submission05.kpd::submission05/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 2740,
+    "jp": "[TALK 生徒]また相手になってね!\n次は負けないようにトレーニング頑張るから。",
+    "en": "[TALK Student]Fight me again sometime!\nI'll train hard so I don't lose next\ntime.",
+    "files": [
+      "pkdata/script/sub_mission/submission05.kpd::submission05/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 2741,
+    "jp": "[TALK 生徒]あなたが依頼を受けてくれたのね。\nありがとう。",
+    "en": "[TALK Student]So you're the one who took my request.\nThank you.",
+    "files": [
+      "pkdata/script/sub_mission/submission06.kpd::submission06/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 2742,
+    "jp": "[TALK 生徒][COL SYS_NAM]ワイルドラビット[COL SYS_DEF]っていう、モンスターが盗んでいった\nわたしと友達の[COL SYS_NAM]学生証[COL SYS_DEF]を取りかえしてほしいの。",
+    "en": "[TALK Student]Monsters called [COL SYS_NAM]Wild Rabbits[COL SYS_DEF] stole my\nfriend's and my [COL SYS_NAM]Student IDs[COL SYS_DEF].\nI need you to get them back.",
+    "files": [
+      "pkdata/script/sub_mission/submission06.kpd::submission06/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 2743,
+    "jp": "[TALK 生徒][COL SYS_NAM]学生証[COL SYS_DEF]は全部で3つよ。\nよろしくね。",
+    "en": "[TALK Student]There are 3 [COL SYS_NAM]Student IDs[COL SYS_DEF] in total.\nI'm counting on you.",
+    "files": [
+      "pkdata/script/sub_mission/submission06.kpd::submission06/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 2744,
+    "jp": "[TALK 生徒]わたしはここで、[COL SYS_NAM]ワイルドラビット[COL SYS_DEF]が\n[COL SYS_NAM]学園[COL SYS_DEF]の外に出ていかないか見張ってるわ。",
+    "en": "[TALK Student]I'll keep watch here to make sure no\n[COL SYS_NAM]Wild Rabbits[COL SYS_DEF] slip outside the [COL SYS_NAM]Academy[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/sub_mission/submission06.kpd::submission06/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 2745,
+    "jp": "[TALK 生徒]全部取りかえしてくれたのね!\n助かったわ。ありがとう!",
+    "en": "[TALK Student]You got them all back!\nYou're a lifesaver! Thank you!",
+    "files": [
+      "pkdata/script/sub_mission/submission06.kpd::submission06/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 2746,
+    "jp": "[TALK 生徒][COL SYS_NAM]ワイルドラビット[COL SYS_DEF]から取りかえしてほしい\n[COL SYS_NAM]学生証[COL SYS_DEF]は全部で3つよ。",
+    "en": "[TALK Student]There are 3 [COL SYS_NAM]Student IDs[COL SYS_DEF] in total\nto recover from the [COL SYS_NAM]Wild Rabbits[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/sub_mission/submission06.kpd::submission06/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 2747,
+    "jp": "[TALK 生徒]残りあと1つね。",
+    "en": "[TALK Student]Just 1 left.",
+    "files": [
+      "pkdata/script/sub_mission/submission06.kpd::submission06/st00_s000.lbn",
+      "pkdata/script/sub_mission/submission48.kpd::submission48/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 2748,
+    "jp": "[TALK 生徒]たのんだわ!",
+    "en": "[TALK Student]I'm counting on you!",
+    "files": [
+      "pkdata/script/sub_mission/submission06.kpd::submission06/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 2749,
+    "jp": "[TALK 生徒]残りあと2つね。",
+    "en": "[TALK Student]2 more to go.",
+    "files": [
+      "pkdata/script/sub_mission/submission06.kpd::submission06/st00_s000.lbn",
+      "pkdata/script/sub_mission/submission48.kpd::submission48/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 2750,
+    "jp": "[TALK 生徒]大事なエンピツを落としちゃったのよ…。\n探してくれる?",
+    "en": "[TALK Student]I dropped my precious pencil...\nCould you look for it?",
+    "files": [
+      "pkdata/script/sub_mission/submission07.kpd::submission07/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 2751,
+    "jp": "[COL SYS_NAM]黄金のエンピツ[COL SYS_DEF]を1本手に入れた!",
+    "en": "Obtained 1 [COL SYS_NAM]Golden Pencil[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/sub_mission/submission07.kpd::submission07/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 2752,
+    "jp": "[TALK]黄金のエンピツを一本手に入れた！",
+    "en": "[TALK]Obtained 1 Golden Pencil!",
+    "files": [
+      "pkdata/script/sub_mission/submission07.kpd::submission07/st00_s005.lbn",
+      "pkdata/script/sub_mission/submission07.kpd::submission07/st00_s009.lbn"
+    ]
+  },
+  {
+    "id": 2753,
+    "jp": "[TALK チアガール]引き受けてくれてありがとう。\n探してほしいのは、メイド服を着た子なの。",
+    "en": "[TALK Cheerleader]Thanks for taking the job.\nThe girl I need you to find is wearing\na maid outfit.",
+    "files": [
+      "pkdata/script/sub_mission/submission08.kpd::submission08/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 2754,
+    "jp": "[TALK チアガール]あの子ったらどこ行っちゃったのかしら。",
+    "en": "[TALK Cheerleader]Where on earth could she have gone?",
+    "files": [
+      "pkdata/script/sub_mission/submission08.kpd::submission08/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 2755,
+    "jp": "[TALK メイド]え、わたしを探してる人がー?\n人違いだと思いますよー",
+    "en": "[TALK Maid]Huh, someone's looking for me?\nI think you've got the wrong person~",
+    "files": [
+      "pkdata/script/sub_mission/submission08.kpd::submission08/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 2756,
+    "jp": "[TALK メイド]ん、何だ?　メイド服の子が家出…?\n確かに私はメイドだが、人違いだろう。",
+    "en": "[TALK Maid]Hm, what? A maid girl ran away from\nhome...? Sure, I'm a maid, but you've\ngot the wrong person.",
+    "files": [
+      "pkdata/script/sub_mission/submission08.kpd::submission08/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 2757,
+    "jp": "[TALK メイド]……そういえば確か、そのような人物が\n[COL SYS_NAM]ねんどろの森[COL SYS_DEF]へ行ったのを見かけたな。",
+    "en": "[TALK Maid]...Come to think of it, I did see\nsomeone matching that description head\ninto [COL SYS_NAM]Nendoro Forest[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/sub_mission/submission08.kpd::submission08/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 2758,
+    "jp": "[TALK メイド]わっ、何なに!?",
+    "en": "[TALK Maid]Whoa, wh-what is it?!",
+    "files": [
+      "pkdata/script/sub_mission/submission08.kpd::submission08/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 2759,
+    "jp": "[TALK メイド]えっ!?　家出!?\nそんなのしてないよ!",
+    "en": "[TALK Maid]Huh!? Ran away from home?!\nI didn't do anything like that!",
+    "files": [
+      "pkdata/script/sub_mission/submission08.kpd::submission08/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 2760,
+    "jp": "[TALK メイド]ちょっと遊びに出かけただけなのに、\nあの子、また勘違いしたんだねー。",
+    "en": "[TALK Maid]I just went out to play for a bit--\nshe got the wrong idea again, huh?",
+    "files": [
+      "pkdata/script/sub_mission/submission08.kpd::submission08/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 2761,
+    "jp": "[TALK メイド]教えに来てくれてありがとう。\nちゃんと戻るから心配しなくていいよー。",
+    "en": "[TALK Maid]Thanks for coming to tell me.\nI'll head right back, so don't worry~",
+    "files": [
+      "pkdata/script/sub_mission/submission08.kpd::submission08/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 2762,
+    "jp": "[TALK メイド]メイド服の子が家出…?\n私のことではないと思いますが…。",
+    "en": "[TALK Maid]A girl in a maid outfit ran away...?\nI don't believe that would be me...",
+    "files": [
+      "pkdata/script/sub_mission/submission08.kpd::submission08/st06_s004.lbn"
+    ]
+  },
+  {
+    "id": 2763,
+    "jp": "[TALK メイド]そういえば先ほど、メイド服を着た方が\n[COL SYS_NAM]洞窟[COL SYS_DEF]へ向かったのを見かけましたよ。",
+    "en": "[TALK Maid]Now that you mention it, I saw someone\nin a maid outfit heading toward the\n[COL SYS_NAM]Cave[COL SYS_DEF] just a moment ago.",
+    "files": [
+      "pkdata/script/sub_mission/submission08.kpd::submission08/st06_s004.lbn"
+    ]
+  },
+  {
+    "id": 2764,
+    "jp": "[TALK チアガール]来たわね!",
+    "en": "[TALK Cheerleader]So you're here!",
+    "files": [
+      "pkdata/script/sub_mission/submission11.kpd::submission11/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 2765,
+    "jp": "[TALK チアガール]わたしたちの団結力に勝てるかしら?",
+    "en": "[TALK Cheerleader]Think you can beat our teamwork?",
+    "files": [
+      "pkdata/script/sub_mission/submission11.kpd::submission11/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 2766,
+    "jp": "[TALK チアガール]2番手は私たちよ!",
+    "en": "[TALK Cheerleader]We're up second!",
+    "files": [
+      "pkdata/script/sub_mission/submission11.kpd::submission11/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 2767,
+    "jp": "[TALK チアガール]最後は3人よ!\nギブアップしたほうがいいんじゃない?",
+    "en": "[TALK Cheerleader]Three of us for the finale!\nMaybe you should just give up?",
+    "files": [
+      "pkdata/script/sub_mission/submission11.kpd::submission11/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 2768,
+    "jp": "[TALK チアガール]まいったわ…。\nわたしたちの負けよ…。",
+    "en": "[TALK Cheerleader]We give up...\nYou win...",
+    "files": [
+      "pkdata/script/sub_mission/submission11.kpd::submission11/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 2769,
+    "jp": "[TALK 生徒]わたしたち!　最強の制服軍団です!\n制服によって、得意な戦法が違うのよ!",
+    "en": "[TALK Student]We are the strongest Uniform Corps!\nEach uniform has its own signature\nfighting style!",
+    "files": [
+      "pkdata/script/sub_mission/submission12.kpd::submission12/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 2770,
+    "jp": "[TALK 生徒]あなたに見切れるかしら?\nいくわよっ!",
+    "en": "[TALK Student]Think you can read our moves?\nHere we come!",
+    "files": [
+      "pkdata/script/sub_mission/submission12.kpd::submission12/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 2771,
+    "jp": "[TALK 生徒]次は私たちよ!!",
+    "en": "[TALK Student]We're up next!!",
+    "files": [
+      "pkdata/script/sub_mission/submission12.kpd::submission12/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 2772,
+    "jp": "[TALK 生徒]手ごわいわね…。\nでも、次はどうかしら!!",
+    "en": "[TALK Student]You're tough...\nLet's see how you handle the next one!!",
+    "files": [
+      "pkdata/script/sub_mission/submission12.kpd::submission12/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 2773,
+    "jp": "[TALK 生徒]最後は混成チームで挑むわよ!!",
+    "en": "[TALK Student]For the finale, we're coming at you\nwith a mixed team!!",
+    "files": [
+      "pkdata/script/sub_mission/submission12.kpd::submission12/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 2774,
+    "jp": "[TALK 生徒]すごい…。強い…。",
+    "en": "[TALK Student]Amazing... So strong...",
+    "files": [
+      "pkdata/script/sub_mission/submission12.kpd::submission12/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 2775,
+    "jp": "[TALK 生徒]わたしたちの実力なんてまだまだね。\n恐れ入ったわ…。",
+    "en": "[TALK Student]Looks like we still have a long way\nto go. I'm impressed...",
+    "files": [
+      "pkdata/script/sub_mission/submission12.kpd::submission12/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 2776,
+    "jp": "[TALK くのいち]みつかってしまったか…\nくっ!!　ここは勝負だ!!",
+    "en": "[TALK Kunoichi]You found me...!\nNgh!! Then we fight!!",
+    "files": [
+      "pkdata/script/sub_mission/submission15.kpd::submission15/st06_s004.lbn"
+    ]
+  },
+  {
+    "id": 2777,
+    "jp": "[TALK くのいち]負けた…。",
+    "en": "[TALK Kunoichi]I lost...",
+    "files": [
+      "pkdata/script/sub_mission/submission15.kpd::submission15/st06_s004.lbn"
+    ]
+  },
+  {
+    "id": 2778,
+    "jp": "[TALK くのいち]見つかってしまったから、\nバトルに勝って、なかったことにしようと思ったが…。\nダメだったか…。",
+    "en": "[TALK Kunoichi]Since you spotted me, I figured I'd\nwin a battle and pretend it never\nhappened... No luck, huh...",
+    "files": [
+      "pkdata/script/sub_mission/submission15.kpd::submission15/st06_s004.lbn"
+    ]
+  },
+  {
+    "id": 2779,
+    "jp": "[TALK くのいち]完敗じゃないか…。\n私の誇りはズタズタだ…。",
+    "en": "[TALK Kunoichi]Complete defeat...\nMy pride is in tatters...",
+    "files": [
+      "pkdata/script/sub_mission/submission15.kpd::submission15/st06_s004.lbn"
+    ]
+  },
+  {
+    "id": 2780,
+    "jp": "[TALK くのいち]次はこうは行かんぞ!!\n覚えておけ!",
+    "en": "[TALK Kunoichi]It won't go like this next time!!\nMark my words!",
+    "files": [
+      "pkdata/script/sub_mission/submission15.kpd::submission15/st06_s004.lbn"
+    ]
+  },
+  {
+    "id": 2781,
+    "jp": "[TALK くのいち]またもや見つかってしまったか…。\nえぇいっ!　勝負だ!",
+    "en": "[TALK Kunoichi]Found again...?!\nRgh! Have at you!",
+    "files": [
+      "pkdata/script/sub_mission/submission16.kpd::submission16/st06_s010.lbn"
+    ]
+  },
+  {
+    "id": 2782,
+    "jp": "[TALK くのいち]ぐぅぅ…。また負けた…。",
+    "en": "[TALK Kunoichi]Grrr... Lost again...",
+    "files": [
+      "pkdata/script/sub_mission/submission16.kpd::submission16/st06_s010.lbn"
+    ]
+  },
+  {
+    "id": 2783,
+    "jp": "[TALK くのいち]見つかる上にまたしても負けるとは…。\nふるさとの皆に合わす顔がない…。",
+    "en": "[TALK Kunoichi]Spotted AND defeated again...\nI can't face everyone back home...",
+    "files": [
+      "pkdata/script/sub_mission/submission16.kpd::submission16/st06_s010.lbn"
+    ]
+  },
+  {
+    "id": 2784,
+    "jp": "[TALK くのいち]次こそは、見つからぬ!　そして負けぬ!\n覚えておけ!",
+    "en": "[TALK Kunoichi]Next time I won't be found--and I\nwon't lose! Mark my words!",
+    "files": [
+      "pkdata/script/sub_mission/submission16.kpd::submission16/st06_s010.lbn"
+    ]
+  },
+  {
+    "id": 2785,
+    "jp": "[TALK くのいち]なぜ、見つかる!\nなぜ見つかるのだーーーーー!!",
+    "en": "[TALK Kunoichi]Why do you keep finding me?!\nHOW do you keep finding meeeeee!!",
+    "files": [
+      "pkdata/script/sub_mission/submission17.kpd::submission17/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 2786,
+    "jp": "[TALK くのいち]このまま、帰すわけにはいかぬ!!\nいざ、尋常に…勝負!!",
+    "en": "[TALK Kunoichi]I cannot let you leave like this!!\nStand and fight me fairly!!",
+    "files": [
+      "pkdata/script/sub_mission/submission17.kpd::submission17/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 2787,
+    "jp": "[TALK くのいち]無…無念…。",
+    "en": "[TALK Kunoichi]How... how regrettable...",
+    "files": [
+      "pkdata/script/sub_mission/submission17.kpd::submission17/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 2788,
+    "jp": "[TALK くのいち]まだまだ、修行が足りないようだな…。\n完敗だよ。",
+    "en": "[TALK Kunoichi]My training is still lacking...\nI admit complete defeat.",
+    "files": [
+      "pkdata/script/sub_mission/submission17.kpd::submission17/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 2789,
+    "jp": "[TALK くのいち]君との勝負はいい勉強になる。\n暇があったら、また私を探してくれ。",
+    "en": "[TALK Kunoichi]Fighting you is always a great lesson.\nCome find me again whenever you have\nthe time.",
+    "files": [
+      "pkdata/script/sub_mission/submission17.kpd::submission17/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 2790,
+    "jp": "[TALK くのいち]では、さらばだ!!",
+    "en": "[TALK Kunoichi]Until then, farewell!!",
+    "files": [
+      "pkdata/script/sub_mission/submission17.kpd::submission17/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 2791,
+    "jp": "[TALK 森の住人]依頼受けてくれてありがとっ☆",
+    "en": "[TALK Forest Dweller]Thanks for taking my request!",
+    "files": [
+      "pkdata/script/sub_mission/submission18.kpd::submission18/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 2792,
+    "jp": "[TALK 森の住人]あのね、大事な商品の[COL SYS_NAM]ペンダント[COL SYS_DEF]が\n盗まれちゃったの。",
+    "en": "[TALK Forest Dweller]You see, some super important\n[COL SYS_NAM]Pendants[COL SYS_DEF] I was going to sell got\nstolen!",
+    "files": [
+      "pkdata/script/sub_mission/submission18.kpd::submission18/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 2793,
+    "jp": "[TALK 森の住人]しかも3つも!!\nもぉ、ほんとにショックよー。",
+    "en": "[TALK Forest Dweller]Three of them!! I'm totally devastated!",
+    "files": [
+      "pkdata/script/sub_mission/submission18.kpd::submission18/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 2794,
+    "jp": "[TALK 森の住人]だからね、取りかえしてきてほしいの!\n[COL SYS_NAM]ペンダント[COL SYS_DEF]を盗んだのは\n[COL SYS_NAM]ワイルドラビット[COL SYS_DEF]よっ!",
+    "en": "[TALK Forest Dweller]So I need you to get them back!\nThe culprits who stole the [COL SYS_NAM]Pendants[COL SYS_DEF]\nare [COL SYS_NAM]Wild Rabbits[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/sub_mission/submission18.kpd::submission18/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 2795,
+    "jp": "[TALK 森の住人]よろしくねっ☆",
+    "en": "[TALK Forest Dweller]I'm counting on you!",
+    "files": [
+      "pkdata/script/sub_mission/submission18.kpd::submission18/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 2796,
+    "jp": "[TALK 森の住人]わあ～、[COL SYS_NAM]ペンダント[COL SYS_DEF]だわ!\nほんとにありがとうっ☆",
+    "en": "[TALK Forest Dweller]Whoa~, my [COL SYS_NAM]Pendants[COL SYS_DEF]!\nThank you so much!",
+    "files": [
+      "pkdata/script/sub_mission/submission18.kpd::submission18/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 2797,
+    "jp": "[TALK 森の住人][COL SYS_NAM]ワイルドラビット[COL SYS_DEF]に盗まれた\n[COL SYS_NAM]ペンダント[COL SYS_DEF]は、全部で3つ☆",
+    "en": "[TALK Forest Dweller]There are 3 [COL SYS_NAM]Pendants[COL SYS_DEF] in total stolen\nby the [COL SYS_NAM]Wild Rabbits[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/sub_mission/submission18.kpd::submission18/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 2798,
+    "jp": "[TALK 森の住人]あと1つね!",
+    "en": "[TALK Forest Dweller]Just 1 left!",
+    "files": [
+      "pkdata/script/sub_mission/submission18.kpd::submission18/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 2799,
+    "jp": "[TALK 森の住人]おねがいね～☆",
+    "en": "[TALK Forest Dweller]Please help me out~!",
+    "files": [
+      "pkdata/script/sub_mission/submission18.kpd::submission18/st06_s009.lbn"
+    ]
+  }
+]

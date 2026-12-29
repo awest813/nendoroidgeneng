@@ -1,0 +1,3016 @@
+{
+  "msg_battlechara_00000000_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000000_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "(・・・攻撃)",
+        "en": "(...Attack.)"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "(攻撃開始・・・)",
+        "en": "(Starting attack...)"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "(始動・・・)",
+        "en": "(Engaging...)"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "(実行・・・)",
+        "en": "(Executing...)"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "(・・・決める)",
+        "en": "(...Finishing this.)"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "(解放・・・)",
+        "en": "(Releasing...)"
+      }
+    ]
+  },
+  "msg_battlechara_00000001_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000001_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いくぞっ!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "悪いがここまでだ!",
+        "en": "Sorry, but this ends here!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "手加減はしない!",
+        "en": "I won't hold back!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "見切った!",
+        "en": "I see through you!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "覚悟はできているかっ!?",
+        "en": "Are you prepared?!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "終わりにしましょう",
+        "en": "Let us end this."
+      }
+    ]
+  },
+  "msg_battlechara_00000002_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000002_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "(行くわよ・・・)",
+        "en": "(Here I come...)"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "(私の番ね・・・)",
+        "en": "(It's my turn...)"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "(ふふふ・・・)",
+        "en": "(Hehehe...)"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "(可愛がってあげるわ・・・)",
+        "en": "(I'll play with you...)"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "(そこで待っていなさい・・・)",
+        "en": "(Stay right there...)"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "(今楽にしてあげる・・・)",
+        "en": "(I'll put you out of your misery...)"
+      }
+    ]
+  },
+  "msg_battlechara_00000003_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000003_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いっくよー!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "ごめんね!",
+        "en": "Sorry about this!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "高町なのは、いっきまーす!",
+        "en": "Nanoha Takamachi, moving out!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "よーい、どんっ!",
+        "en": "Ready, set, go!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "お願い、レイジングハート!",
+        "en": "Please, Raising Heart!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "受けてみてっ!",
+        "en": "Take this!"
+      }
+    ]
+  },
+  "msg_battlechara_00000004_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000004_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ついてこられる?",
+        "en": "Can you keep up?"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "攻め込むっ!",
+        "en": "Moving in!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "避けれるものならっ!",
+        "en": "Dodge this if you can!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "できるだけ早く!",
+        "en": "As fast as I can!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "いこう、バルディッシュ!",
+        "en": "Let's go, Bardiche!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "手は抜かない・・・!",
+        "en": "I won't hold back...!"
+      }
+    ]
+  },
+  "msg_battlechara_00000005_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000005_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ついてこられますか?",
+        "en": "Can you keep up with me?"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "消えなさい",
+        "en": "Disappear."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "排除して差し上げましょう",
+        "en": "Allow me to eliminate you."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "お手並み拝見します",
+        "en": "Show me what you can do."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "余興はここまでです",
+        "en": "The warm-up is over."
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "絶望を差し上げましょう",
+        "en": "Allow me to grant you despair."
+      }
+    ]
+  },
+  "msg_battlechara_00000006_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000006_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いくわよー!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "こうでよかったかしら?",
+        "en": "Was this how it goes?"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "しつけがなってないわね",
+        "en": "You have no manners!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "受けてみなさい!",
+        "en": "Take this!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "虚無の力、見せてあげる",
+        "en": "I'll show you the power of the Void!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "後悔しても遅いんだから!",
+        "en": "It's too late for regrets!"
+      }
+    ]
+  },
+  "msg_battlechara_00000007_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000007_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "む・・・",
+        "en": "Hmm..."
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "む・・・",
+        "en": "Hmm..."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "うむ・・・",
+        "en": "Mhm..."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "うむ・・・",
+        "en": "Mhm..."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ふぅぅぅぅ・・・",
+        "en": "Hmph..."
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ふぅぅぅぅ・・・",
+        "en": "Hmph..."
+      }
+    ]
+  },
+  "msg_battlechara_00000008_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000008_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いくわ!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "くらいなさい!",
+        "en": "Take this!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "避けられるかしら?",
+        "en": "Think you can dodge?"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "Es ist gros,Es ist klein",
+        "en": "Es ist gross, es ist klein."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "Anfang",
+        "en": "Anfang!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "これならどう?",
+        "en": "How about this?"
+      }
+    ]
+  },
+  "msg_battlechara_00000009_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000009_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いくわよー!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "こうでよかったかしら?",
+        "en": "Was this how it goes?"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "しつけがなってないわね",
+        "en": "You have no manners!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "受けてみなさい!",
+        "en": "Take this!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "虚無の力、見せてあげる",
+        "en": "I'll show you the power of the Void!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "後悔しても遅いんだから!",
+        "en": "It's too late for regrets!"
+      }
+    ]
+  },
+  "msg_battlechara_00000010_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000010_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "攻撃するぐま!",
+        "en": "Attacking, guma!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "思いっきりいくぐま!",
+        "en": "Going all out, guma!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "お仕置きぐま!",
+        "en": "Punishment time, guma!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "ぐまぐーま!",
+        "en": "Guma-guuma!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "うどんの力をみるがいいぐま!",
+        "en": "Behold the power of udon, guma!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "任せるぐま!",
+        "en": "Leave it to me, guma!"
+      }
+    ]
+  },
+  "msg_battlechara_00000011_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000011_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いくわよー!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "邪魔なのよ、邪魔!",
+        "en": "Out of my way, move it!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "今回はどうしようかしら?",
+        "en": "What should I do this time?"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "まっかせなさーい!",
+        "en": "Leave it all to me!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "さぁ、主役の登場よ!",
+        "en": "Now, time for the star to shine!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "派手にいくわよー!",
+        "en": "Let's make this flashy!"
+      }
+    ]
+  },
+  "msg_battlechara_00000012_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000012_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "行動開始",
+        "en": "Commencing action."
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "…許可を",
+        "en": "...Permission requested."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "実行する",
+        "en": "Executing."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "私に任せて",
+        "en": "Leave it to me."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "プログラム展開…",
+        "en": "Deploying program..."
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "コマンドの変更を確認…",
+        "en": "Command change confirmed..."
+      }
+    ]
+  },
+  "msg_battlechara_00000013_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000013_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いっいきます!",
+        "en": "H-Here I go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "よろしくおねがいしますぅ",
+        "en": "P-Please go easy on me!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "や、やります!",
+        "en": "I-I'll do it!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "大丈夫かな・・・",
+        "en": "Will I be okay...?"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ま、任せてくださいー",
+        "en": "L-Leave it to me!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "な、なんとかしてみます",
+        "en": "I-I'll figure something out!"
+      }
+    ]
+  },
+  "msg_battlechara_00000014_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000014_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "くらえっ!",
+        "en": "Eat this!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "受けてみな!",
+        "en": "Take this!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "いくよ!",
+        "en": "Here I come!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "なめんじゃないよ!",
+        "en": "Don't underestimate me!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "フェイトのために、がんばるんだ!",
+        "en": "I'll do my best for Fate!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "どうなっても知らないよ!",
+        "en": "Don't blame me for what happens!"
+      }
+    ]
+  },
+  "msg_battlechara_00000015_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000015_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "やってみます!",
+        "en": "I'll give it a try!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "私にできることを・・・",
+        "en": "Whatever I can do..."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "私だって・・・",
+        "en": "Even I can..."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "みなさんのためにも!",
+        "en": "For everyone's sake too!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "任せてください!",
+        "en": "Leave it to me!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "準備が整いました!",
+        "en": "I'm all ready!"
+      }
+    ]
+  },
+  "msg_battlechara_00000016_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000016_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "よーし!",
+        "en": "All right!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "なにしよっかなぁ",
+        "en": "What should I do?"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "いいこと考えた!",
+        "en": "Ooh, I have a good idea!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "やっちゃうわよ!",
+        "en": "I'm gonna get you!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "とっておきよ!",
+        "en": "Here's my trump card!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ちょっとだけ、本気出してあげる",
+        "en": "I'll get just a little serious."
+      }
+    ]
+  },
+  "msg_battlechara_00000017_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000017_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "邪魔よ!",
+        "en": "Out of the way!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "どんどんいくわよ!",
+        "en": "Let's keep this going!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "これはどう?",
+        "en": "How about this?"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "当たると痛いわよ",
+        "en": "This is gonna hurt if it hits."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "とっておきよ!",
+        "en": "Here's my trump card!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "覚悟してちょうだい!",
+        "en": "Brace yourself!"
+      }
+    ]
+  },
+  "msg_battlechara_00000018_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000018_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いくぜっ!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "くらえっ!",
+        "en": "Take this!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "なめんなよっ!",
+        "en": "Don't mess with me!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "やっぱ攻撃だよな!",
+        "en": "Attacking's the best way!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "人知れず砕けちれ!",
+        "en": "Shatter without a trace!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "でかいのいくぜ!",
+        "en": "Here comes a big one!"
+      }
+    ]
+  },
+  "msg_battlechara_00000019_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000019_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いくわよ!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "みてなさい!",
+        "en": "Watch closely!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "私だって頑張るんだから",
+        "en": "I can pull my weight too!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "いくお!・・・じゃなくて、いくわよ!",
+        "en": "Let's go-o! ...I mean, here I go!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "さーて、上手くいくかしら?",
+        "en": "Now, will this work?"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "これを使いましょうか!",
+        "en": "Let's use this!"
+      }
+    ]
+  },
+  "msg_battlechara_00000020_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000020_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "がんばるよぉ",
+        "en": "I'll do my best!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "役に立てるかなぁ",
+        "en": "Hope I can help!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "せーの!",
+        "en": "Ready, set!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "いっくよー!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "まゆしぃにおまかせなのです",
+        "en": "Leave it to Mayushii!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "まゆしぃの出番ー",
+        "en": "It's Mayushii's turn!"
+      }
+    ]
+  },
+  "msg_battlechara_00000021_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000021_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いっいきます!",
+        "en": "H-Here I go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "よろしくおねがいしますぅ",
+        "en": "P-Please go easy on me!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "や、やります!",
+        "en": "I-I'll do it!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "大丈夫かな・・・",
+        "en": "Will I be okay...?"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ま、任せてくださいー",
+        "en": "L-Leave it to me!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "な、なんとかしてみます",
+        "en": "I-I'll figure something out!"
+      }
+    ]
+  },
+  "msg_battlechara_00000022_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000022_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "受けてみなさい!",
+        "en": "Take this!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "避けれるかしら?",
+        "en": "Can you dodge this?"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "楽しませてちょうだい",
+        "en": "Entertain me."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "いくわよ",
+        "en": "Here I come."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "さぁ、恐れなさい",
+        "en": "Now, tremble in fear!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "どうするの?",
+        "en": "What will you do?"
+      }
+    ]
+  },
+  "msg_battlechara_00000023_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_00000023_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "自分にできることは、頑張らないとです!",
+        "en": "I have to do everything I can!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "いっきますよー!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "任せてください!",
+        "en": "Leave it to me!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "出番ですね!",
+        "en": "It's my turn!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "みなさん、おまたせしました♪",
+        "en": "Sorry to keep you waiting!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "勝って、楽しい明日を掴みましょう!",
+        "en": "Let's win and seize a bright tomorrow!"
+      }
+    ]
+  },
+  "msg_battlechara_01000000_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000000_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いくぞー!",
+        "en": "Let's go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "いくぞー!",
+        "en": "Let's go!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "いくぞー!",
+        "en": "Let's go!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "いくぞー!",
+        "en": "Let's go!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "がんばるぞー!",
+        "en": "Let's do this!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "がんばるぞー!",
+        "en": "Let's do this!"
+      }
+    ]
+  },
+  "msg_battlechara_01000001_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000001_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "キキー!",
+        "en": "Kiki!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "キキー!",
+        "en": "Kiki!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "キキー!",
+        "en": "Kiki!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "キキー!",
+        "en": "Kiki!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "キキー!",
+        "en": "Kiki!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "キキー!",
+        "en": "Kiki!"
+      }
+    ]
+  },
+  "msg_battlechara_01000002_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000002_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ムー!",
+        "en": "Muu!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "ムー!",
+        "en": "Muu!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "ムー!",
+        "en": "Muu!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "ムー!",
+        "en": "Muu!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ムー!",
+        "en": "Muu!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ムー!",
+        "en": "Muu!"
+      }
+    ]
+  },
+  "msg_battlechara_01000003_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000003_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "オォォォォォ・・・・",
+        "en": "Ooooooh..."
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "オォォォォォ・・・・",
+        "en": "Ooooooh..."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "オォォォォォ・・・・",
+        "en": "Ooooooh..."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "オォォォォォ・・・・",
+        "en": "Ooooooh..."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "オォォォォォ・・・・",
+        "en": "Ooooooh..."
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "オォォォォォ・・・・",
+        "en": "Ooooooh..."
+      }
+    ]
+  },
+  "msg_battlechara_01000004_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000004_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "オォォォォォ・・・・",
+        "en": "Ooooooh..."
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "オォォォォォ・・・・",
+        "en": "Ooooooh..."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "オォォォォォ・・・・",
+        "en": "Ooooooh..."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "オォォォォォ・・・・",
+        "en": "Ooooooh..."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "オォォォォォ・・・・",
+        "en": "Ooooooh..."
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "オォォォォォ・・・・",
+        "en": "Ooooooh..."
+      }
+    ]
+  },
+  "msg_battlechara_01000005_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000005_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "くらえっ!",
+        "en": "Eat this!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "受けてみな!",
+        "en": "Take this!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "いくよ!",
+        "en": "Here I come!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "なめんじゃないよ!",
+        "en": "Don't underestimate me!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "フェイトのために、がんばるんだ!",
+        "en": "I'll do my best for Fate!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "どうなっても知らないよ!",
+        "en": "Don't blame me for what happens!"
+      }
+    ]
+  },
+  "msg_battlechara_01000006_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000006_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "よーし!",
+        "en": "All right!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "なにしよっかなぁ",
+        "en": "What should I do?"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "いいこと考えた!",
+        "en": "Ooh, I have a good idea!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "やっちゃうわよ!",
+        "en": "I'm gonna get you!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "とっておきよ!",
+        "en": "Here's my trump card!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ちょっとだけ、本気出してあげる",
+        "en": "I'll get just a little serious."
+      }
+    ]
+  },
+  "msg_battlechara_01000007_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000007_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ついてこられる?",
+        "en": "Can you keep up?"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "攻め込むっ!",
+        "en": "Moving in!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "避けれるものならっ!",
+        "en": "Dodge this if you can!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "できるだけ早く!",
+        "en": "As fast as I can!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "いこう、バルディッシュ!",
+        "en": "Let's go, Bardiche!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "手は抜かない・・・!",
+        "en": "I won't hold back...!"
+      }
+    ]
+  },
+  "msg_battlechara_01000008_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000008_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ついてこられますか?",
+        "en": "Can you keep up with me?"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "消えなさい",
+        "en": "Disappear."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "排除して差し上げましょう",
+        "en": "Allow me to eliminate you."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "お手並み拝見します",
+        "en": "Show me what you can do."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "余興はここまでです",
+        "en": "The warm-up is over."
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "絶望を差し上げましょう",
+        "en": "Allow me to grant you despair."
+      }
+    ]
+  },
+  "msg_battlechara_01000009_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000009_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いくぜっ!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "くらえっ!",
+        "en": "Take this!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "なめんなよっ!",
+        "en": "Don't mess with me!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "やっぱ攻撃だよな!",
+        "en": "Attacking's the best way!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "人知れず砕けちれ!",
+        "en": "Shatter without a trace!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "でかいのいくぜ!",
+        "en": "Here comes a big one!"
+      }
+    ]
+  },
+  "msg_battlechara_01000010_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000010_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "受けてみなさい!",
+        "en": "Take this!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "避けれるかしら?",
+        "en": "Can you dodge this?"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "楽しませてちょうだい",
+        "en": "Entertain me."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "いくわよ",
+        "en": "Here I come."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "さぁ、恐れなさい",
+        "en": "Now, tremble in fear!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "どうしますか?",
+        "en": "What will you do?"
+      }
+    ]
+  },
+  "msg_battlechara_01000011_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000011_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "(行くわよ・・・)",
+        "en": "(Here I come...)"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "(私の番ね・・・)",
+        "en": "(It's my turn...)"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "(ふふふ・・・)",
+        "en": "(Hehehe...)"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "(可愛がって上げるわ・・・)",
+        "en": "(I'll play with you...)"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "(そこで待っていなさい・・・)",
+        "en": "(Stay right there...)"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "(今楽にしてあげる・・・)",
+        "en": "(I'll put you out of your misery...)"
+      }
+    ]
+  },
+  "msg_battlechara_01000012_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000012_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "む・・・",
+        "en": "Hmm..."
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "うむ・・・",
+        "en": "Mhm..."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "・・・",
+        "en": "..."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "・・・",
+        "en": "..."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ふぅぅぅぅ・・・",
+        "en": "Hmph..."
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "・・・",
+        "en": "..."
+      }
+    ]
+  },
+  "msg_battlechara_01000013_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000013_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いくわよ",
+        "en": "Here I come."
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "・・・それでは",
+        "en": "...Now then."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "お黙りなさい",
+        "en": "Silence."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "片付けましょう",
+        "en": "Let's finish this."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "見せてちょうだい、あなたの泣き顔…",
+        "en": "Show me your crying face..."
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "見せてちょうだい、あなたの泣き顔…",
+        "en": "Show me your crying face..."
+      }
+    ]
+  },
+  "msg_battlechara_01000014_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000014_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "いっくよー♪",
+        "en": "Here I go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "はいはーい♪",
+        "en": "Right away!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "殴っちゃうよー♪",
+        "en": "I'm gonna smack you!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "あたしの出番ねー♪",
+        "en": "It's my turn!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "見せてよ♪あなたの泣き顔っ♪",
+        "en": "Show me your crying face!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "見せてよ♪あなたの泣き顔っ♪",
+        "en": "Show me your crying face!"
+      }
+    ]
+  },
+  "msg_battlechara_01000015_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000015_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "オラオラ、いくぜェ!",
+        "en": "Alright, here I go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "オレの出番か!",
+        "en": "My turn already?!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "こっちの番だぜェ!",
+        "en": "Now it's my turn!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "泣かしてやるぞ!",
+        "en": "I'll make you cry!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "見せろよ!おまえの泣き顔っ!",
+        "en": "Show me your crying face!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "見せろよ!おまえの泣き顔っ!",
+        "en": "Show me your crying face!"
+      }
+    ]
+  },
+  "msg_battlechara_01000016_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000016_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "では、行くぞ",
+        "en": "Now, here I go."
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "仕方ないな…",
+        "en": "Very well..."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "遊んでやろう",
+        "en": "I'll play with you."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "肩慣らしにはなるだろう",
+        "en": "This should be a nice warm-up."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "見せてみろ、お前の泣き顔…!",
+        "en": "Show me your crying face...!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "見せてみろ、お前の泣き顔…!",
+        "en": "Show me your crying face...!"
+      }
+    ]
+  },
+  "msg_battlechara_01000017_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000017_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "さぁ・・・行くぞ・・・!",
+        "en": "Now... here I come...!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "壊してくれよう・・・!",
+        "en": "I shall shatter you...!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "おおおお・・・・!",
+        "en": "Ooooh...!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "まだ刃向かうか・・・!",
+        "en": "You still defy me...!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "見せるがいい…お前の泣き顔!!",
+        "en": "Show me... your crying face!!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "見せるがいい…お前の泣き顔!!",
+        "en": "Show me... your crying face!!"
+      }
+    ]
+  },
+  "msg_battlechara_01000018_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000018_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "やってみます!",
+        "en": "I'll give it a try!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "私にできることを・・・",
+        "en": "Whatever I can do..."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "私だって・・・",
+        "en": "Even I can..."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "みなさんのためにも!",
+        "en": "For everyone's sake too!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "任せてください!",
+        "en": "Leave it to me!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "準備が整いました!",
+        "en": "I'm all ready!"
+      }
+    ]
+  },
+  "msg_battlechara_01000019_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000019_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ケーケッケッケ!",
+        "en": "Ke-ke-ke-ke!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "これは痛ぇぞ!",
+        "en": "This is gonna hurt!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "ケーケッケッケ!",
+        "en": "Ke-ke-ke-ke!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "これは痛ぇぞ!",
+        "en": "This is gonna hurt!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ケーケッケッケ!",
+        "en": "Ke-ke-ke-ke!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "これは痛ぇぞ!",
+        "en": "This is gonna hurt!"
+      }
+    ]
+  },
+  "msg_battlechara_01000020_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000020_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ホホホ、行くわよ!",
+        "en": "Hohoho, here I go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "覚悟しなさい!",
+        "en": "Prepare yourself!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "ホホホ、行くわよ!",
+        "en": "Hohoho, here I go!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "覚悟しなさい!",
+        "en": "Prepare yourself!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ホホホ、行くわよ!",
+        "en": "Hohoho, here I go!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "覚悟しなさい!",
+        "en": "Prepare yourself!"
+      }
+    ]
+  },
+  "msg_battlechara_01000021_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000021_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "行きますよ!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "行きますよ!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "行きますよ!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "行きますよ!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "行きますよ!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "行きますよ!",
+        "en": "Here I go!"
+      }
+    ]
+  },
+  "msg_battlechara_01000022_00.mwm": {
+    "sources": [
+      "msg/msg_battlechara_01000022_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "行っくよー!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "行っくよー!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "行っくよー!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "行っくよー!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "行っくよー!",
+        "en": "Here I go!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "行っくよー!",
+        "en": "Here I go!"
+      }
+    ]
+  },
+  "msg_character_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_character_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ブラック★ロックシューター",
+        "en": "Black★Rock Shooter"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "セイバー",
+        "en": "Saber"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "デッドマスター",
+        "en": "Dead Master"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "高町なのは",
+        "en": "Nanoha Takamachi"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "フェイト・テスタロッサ",
+        "en": "Fate Testarossa"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ライダー",
+        "en": "Rider"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ルイズ",
+        "en": "Louise"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "ブラックゴールドソー",
+        "en": "Black Gold Saw"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "遠坂凛",
+        "en": "Rin Tohsaka"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "シャナ",
+        "en": "Shana"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "涼宮ハルヒ",
+        "en": "Haruhi Suzumiya"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "長門有希",
+        "en": "Yuki Nagato"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "朝比奈みくる",
+        "en": "Mikuru Asahina"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "アルフ",
+        "en": "Arf"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "間桐桜",
+        "en": "Sakura Matou"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "ぐま子",
+        "en": "Gumako"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "イリヤ",
+        "en": "Illya"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "博麗霊夢",
+        "en": "Reimu Hakurei"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "霧雨魔理沙",
+        "en": "Marisa Kirisame"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "牧瀬紅莉栖",
+        "en": "Kurisu Makise"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "椎名まゆり",
+        "en": "Mayuri Shiina"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "鹿目まどか",
+        "en": "Madoka Kaname"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "レミリア・スカーレット",
+        "en": "Remilia Scarlet"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "ミルヒオーレ",
+        "en": "Millhiore"
+      }
+    ]
+  },
+  "msg_enemy_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_enemy_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "生徒",
+        "en": "Student"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "女性警官",
+        "en": "Policewoman"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "セーラー服",
+        "en": "Sailor Uniform"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "バニーガール",
+        "en": "Bunny Girl"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ナース",
+        "en": "Nurse"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "メイドさん",
+        "en": "Maid"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "水着",
+        "en": "Swimsuit"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "チアガール",
+        "en": "Cheerleader"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "スケルトン",
+        "en": "Skeleton"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "ブラックスカル",
+        "en": "Black Skull"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "レッドボーン",
+        "en": "Red Bone"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "スカート短いテスト用",
+        "en": "Short Skirt Test"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "スカート長いテスト用",
+        "en": "Long Skirt Test"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "一番重い組み合わせ",
+        "en": "Heaviest Combo"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "敵BRS",
+        "en": "Enemy BRS"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "敵セイバー",
+        "en": "Enemy Saber"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "敵デッドマスター",
+        "en": "Enemy Dead Master"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "敵ライダー",
+        "en": "Enemy Rider"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "ワイルドラビット",
+        "en": "Wild Rabbit"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "トリッキーバニー",
+        "en": "Tricky Bunny"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "マッドキラー",
+        "en": "Mad Killer"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "フォーアイズ",
+        "en": "Four Eyes"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "ワンダーマリス",
+        "en": "Wonder Malice"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "ホワイトメイジ",
+        "en": "White Mage"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "スケアクロウ",
+        "en": "Scarecrow"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "カースドール",
+        "en": "Curse Doll"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "ガーディアン",
+        "en": "Guardian"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "サイクロプス",
+        "en": "Cyclops"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "バロール",
+        "en": "Balor"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "ホワイトオーガ",
+        "en": "White Ogre"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "マネキン",
+        "en": "Mannequin"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "マネキン",
+        "en": "Mannequin"
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "マネキン",
+        "en": "Mannequin"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "マネキン",
+        "en": "Mannequin"
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "マネキン",
+        "en": "Mannequin"
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "アルフ",
+        "en": "Arf"
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "笑顔の像",
+        "en": "Statue of Smiles"
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "コクレイ",
+        "en": "Kokurei"
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "パプキーナ",
+        "en": "Papkina"
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "イセコッツ",
+        "en": "Isecotz"
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "ネガクライ",
+        "en": "Negacrai"
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "ネガクライ",
+        "en": "Negacrai"
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "イリヤ",
+        "en": "Illya"
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "狩人",
+        "en": "Hunter"
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "くのいち",
+        "en": "Kunoichi"
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "海賊",
+        "en": "Pirate"
+      },
+      {
+        "index": 46,
+        "id": 46,
+        "jp": "マタドール",
+        "en": "Matador"
+      },
+      {
+        "index": 47,
+        "id": 47,
+        "jp": "少佐",
+        "en": "Major"
+      },
+      {
+        "index": 48,
+        "id": 48,
+        "jp": "中佐",
+        "en": "Lt. Colonel"
+      },
+      {
+        "index": 49,
+        "id": 49,
+        "jp": "大佐",
+        "en": "Colonel"
+      },
+      {
+        "index": 50,
+        "id": 50,
+        "jp": "女王様",
+        "en": "Queen"
+      },
+      {
+        "index": 51,
+        "id": 51,
+        "jp": "未来戦士",
+        "en": "Future Soldier"
+      },
+      {
+        "index": 52,
+        "id": 52,
+        "jp": "フェイト・テスタロッサ",
+        "en": "Fate Testarossa"
+      },
+      {
+        "index": 53,
+        "id": 53,
+        "jp": "ライダー",
+        "en": "Rider"
+      },
+      {
+        "index": 54,
+        "id": 54,
+        "jp": "デッドマスター",
+        "en": "Dead Master"
+      },
+      {
+        "index": 55,
+        "id": 55,
+        "jp": "ブラックゴールドソー",
+        "en": "Black Gold Saw"
+      },
+      {
+        "index": 56,
+        "id": 56,
+        "jp": "霧雨魔理沙",
+        "en": "Marisa Kirisame"
+      },
+      {
+        "index": 57,
+        "id": 57,
+        "jp": "レミリア・スカーレット",
+        "en": "Remilia Scarlet"
+      },
+      {
+        "index": 58,
+        "id": 58,
+        "jp": "生徒",
+        "en": "Student"
+      },
+      {
+        "index": 59,
+        "id": 59,
+        "jp": "水泳部員",
+        "en": "Swim Club Member"
+      },
+      {
+        "index": 60,
+        "id": 60,
+        "jp": "アマゾネス",
+        "en": "Amazoness"
+      },
+      {
+        "index": 61,
+        "id": 61,
+        "jp": "カウガール",
+        "en": "Cowgirl"
+      },
+      {
+        "index": 62,
+        "id": 62,
+        "jp": "はいから娘",
+        "en": "Haikara Girl"
+      },
+      {
+        "index": 63,
+        "id": 63,
+        "jp": "浴衣ガール",
+        "en": "Yukata Girl"
+      },
+      {
+        "index": 64,
+        "id": 64,
+        "jp": "原始人",
+        "en": "Cavegirl"
+      },
+      {
+        "index": 65,
+        "id": 65,
+        "jp": "???",
+        "en": "???"
+      },
+      {
+        "index": 66,
+        "id": 66,
+        "jp": "バリゾガーン",
+        "en": "Barizogaan"
+      },
+      {
+        "index": 67,
+        "id": 67,
+        "jp": "ビステリー",
+        "en": "Bistery"
+      },
+      {
+        "index": 68,
+        "id": 68,
+        "jp": "間桐桜",
+        "en": "Sakura Matou"
+      },
+      {
+        "index": 69,
+        "id": 69,
+        "jp": "踊り子",
+        "en": "Dancer"
+      },
+      {
+        "index": 70,
+        "id": 70,
+        "jp": "大工さん",
+        "en": "Carpenter"
+      },
+      {
+        "index": 71,
+        "id": 71,
+        "jp": "偽フェイト・テスタロッサ",
+        "en": "Fake Fate Testarossa"
+      },
+      {
+        "index": 72,
+        "id": 72,
+        "jp": "偽アルフ",
+        "en": "Fake Arf"
+      },
+      {
+        "index": 73,
+        "id": 73,
+        "jp": "偽ライダー",
+        "en": "Fake Rider"
+      },
+      {
+        "index": 74,
+        "id": 74,
+        "jp": "偽間桐桜",
+        "en": "Fake Sakura Matou"
+      },
+      {
+        "index": 75,
+        "id": 75,
+        "jp": "偽イリヤ",
+        "en": "Fake Illya"
+      },
+      {
+        "index": 76,
+        "id": 76,
+        "jp": "偽ブラックゴールドソー",
+        "en": "Fake Black Gold Saw"
+      },
+      {
+        "index": 77,
+        "id": 77,
+        "jp": "偽デッドマスター",
+        "en": "Fake Dead Master"
+      },
+      {
+        "index": 78,
+        "id": 78,
+        "jp": "偽霧雨魔理沙",
+        "en": "Fake Marisa Kirisame"
+      },
+      {
+        "index": 79,
+        "id": 79,
+        "jp": "偽レミリア・スカーレット",
+        "en": "Fake Remilia Scarlet"
+      },
+      {
+        "index": 80,
+        "id": 80,
+        "jp": "世紀末戦士",
+        "en": "Wasteland Warrior"
+      },
+      {
+        "index": 81,
+        "id": 81,
+        "jp": "護衛兵",
+        "en": "Guard"
+      },
+      {
+        "index": 82,
+        "id": 82,
+        "jp": "パジャマ娘",
+        "en": "Pajama Girl"
+      },
+      {
+        "index": 83,
+        "id": 83,
+        "jp": "水着ガール",
+        "en": "Swimsuit Girl"
+      },
+      {
+        "index": 84,
+        "id": 84,
+        "jp": "巫女",
+        "en": "Shrine Maiden"
+      },
+      {
+        "index": 85,
+        "id": 85,
+        "jp": "シスター",
+        "en": "Sister"
+      },
+      {
+        "index": 86,
+        "id": 86,
+        "jp": "チャイナ娘",
+        "en": "China Dress Girl"
+      },
+      {
+        "index": 87,
+        "id": 87,
+        "jp": "ネコ耳水着ガール",
+        "en": "Cat-Ear Swimsuit Girl"
+      },
+      {
+        "index": 88,
+        "id": 88,
+        "jp": "コックさん",
+        "en": "Chef"
+      },
+      {
+        "index": 89,
+        "id": 89,
+        "jp": "板前さん",
+        "en": "Sushi Chef"
+      },
+      {
+        "index": 90,
+        "id": 90,
+        "jp": "サンタ娘",
+        "en": "Santa Girl"
+      },
+      {
+        "index": 91,
+        "id": 91,
+        "jp": "サムライ",
+        "en": "Samurai"
+      },
+      {
+        "index": 92,
+        "id": 92,
+        "jp": "タキシードレディ",
+        "en": "Tuxedo Lady"
+      },
+      {
+        "index": 93,
+        "id": 93,
+        "jp": "セクシーレディ",
+        "en": "Sexy Lady"
+      },
+      {
+        "index": 94,
+        "id": 94,
+        "jp": "ウェイトレス",
+        "en": "Waitress"
+      },
+      {
+        "index": 95,
+        "id": 95,
+        "jp": "エージェント",
+        "en": "Agent"
+      },
+      {
+        "index": 96,
+        "id": 96,
+        "jp": "レーサー",
+        "en": "Racer"
+      },
+      {
+        "index": 97,
+        "id": 97,
+        "jp": "サーキットレディ",
+        "en": "Circuit Lady"
+      },
+      {
+        "index": 98,
+        "id": 98,
+        "jp": "セクシーバニー",
+        "en": "Sexy Bunny"
+      },
+      {
+        "index": 99,
+        "id": 99,
+        "jp": "ゴシックガール",
+        "en": "Gothic Girl"
+      },
+      {
+        "index": 100,
+        "id": 100,
+        "jp": "コスプレポリス",
+        "en": "Cosplay Police"
+      },
+      {
+        "index": 101,
+        "id": 101,
+        "jp": "キャビンアテンダント",
+        "en": "Flight Attendant"
+      },
+      {
+        "index": 102,
+        "id": 102,
+        "jp": "お嬢様",
+        "en": "Young Lady"
+      },
+      {
+        "index": 103,
+        "id": 103,
+        "jp": "マスク・ザ・メイド",
+        "en": "Mask the Maid"
+      },
+      {
+        "index": 104,
+        "id": 104,
+        "jp": "おしゃれマスター",
+        "en": "Fashion Master"
+      },
+      {
+        "index": 105,
+        "id": 105,
+        "jp": "格闘王",
+        "en": "Fighting King"
+      },
+      {
+        "index": 106,
+        "id": 106,
+        "jp": "格闘王の弟子",
+        "en": "Fighting King's Disciple"
+      },
+      {
+        "index": 107,
+        "id": 107,
+        "jp": "コック王",
+        "en": "Chef King"
+      },
+      {
+        "index": 108,
+        "id": 108,
+        "jp": "お松",
+        "en": "Omatsu"
+      },
+      {
+        "index": 109,
+        "id": 109,
+        "jp": "お竹",
+        "en": "Otake"
+      },
+      {
+        "index": 110,
+        "id": 110,
+        "jp": "お梅",
+        "en": "Oume"
+      },
+      {
+        "index": 111,
+        "id": 111,
+        "jp": "マネキング",
+        "en": "Manneking"
+      },
+      {
+        "index": 112,
+        "id": 112,
+        "jp": "マネカイザー",
+        "en": "Mannekaiser"
+      },
+      {
+        "index": 113,
+        "id": 113,
+        "jp": "軍人",
+        "en": "Soldier"
+      },
+      {
+        "index": 114,
+        "id": 114,
+        "jp": "ハンター",
+        "en": "Hunter"
+      }
+    ]
+  },
+  "msg_npc_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_npc_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "水着",
+        "en": "Swimsuit"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "体操服",
+        "en": "Gym Uniform"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "セーラー服",
+        "en": "Sailor Uniform"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "婦人警官",
+        "en": "Policewoman"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "チアガール",
+        "en": "Cheerleader"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ナース",
+        "en": "Nurse"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "メイド服",
+        "en": "Maid Outfit"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "バニーガール",
+        "en": "Bunny Girl"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "なのは制服",
+        "en": "Nanoha Uniform"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "マネキン",
+        "en": "Mannequin"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "スタッフ",
+        "en": "Staff"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "???",
+        "en": "???"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "店員",
+        "en": "Clerk"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "セーラー服",
+        "en": "Sailor Uniform"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "セーラー服",
+        "en": "Sailor Uniform"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "セーラー服",
+        "en": "Sailor Uniform"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ニッカポッカ",
+        "en": "Work Pants"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "体操服",
+        "en": "Gym Uniform"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "体操服",
+        "en": "Gym Uniform"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "ジャージ",
+        "en": "Tracksuit"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ジャージ",
+        "en": "Tracksuit"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "ジャージ",
+        "en": "Tracksuit"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "おしゃれマスター",
+        "en": "Fashion Master"
+      }
+    ]
+  }
+}

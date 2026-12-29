@@ -1,0 +1,1604 @@
+[
+  {
+    "id": 600,
+    "jp": "[TALK_R デッドマスター]だったら、逃げちゃダメだよね。\n操られている子たちを\n解放してあげなくちゃ。",
+    "en": "[TALK_R Dead Master]Then we can't run away, can we?\nWe have to free the people\nthey're controlling.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 601,
+    "jp": "[TALK_L まゆり]解放……!\nまゆしぃたちで、助けだすんだね!",
+    "en": "[TALK_L Mayuri]Free them...!\nMayushii and you are going to save them!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 602,
+    "jp": "[TALK_R デッドマスター]そうよ。さっき見た通り、\nショックを与えると精神支配は解けるわ。\nちょっと可哀想だけど、\n心を操られているよりはましでしょ。",
+    "en": "[TALK_R Dead Master]Right. Just like before, a good shock breaks the mind control. I feel a bit bad, but it's better than staying brainwashed.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 603,
+    "jp": "[TALK_L まゆり]うん……。\nそうだね……!",
+    "en": "[TALK_L Mayuri]Yeah...\nYou're right...!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 604,
+    "jp": "[TALK_R デッドマスター]そのついでに、私の探し物の方も\nお願いね。",
+    "en": "[TALK_R Dead Master]And while we're at it, keep helping me\nlook for what I'm after, okay?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 605,
+    "jp": "[TALK_L まゆり]任せてください!\nまゆしぃ、がんばります!",
+    "en": "[TALK_L Mayuri]Leave it to me!\nMayushii will do her best!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 606,
+    "jp": "[COL SYS_CHR]遠坂凛[COL SYS_DEF]が仲間になった!",
+    "en": "[COL SYS_CHR]Rin Tohsaka[COL SYS_DEF] joined the party!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 607,
+    "jp": "[TALK 凛](この子、なんだか妖しい気配がする……。\n　何者なの……?)",
+    "en": "[TALK Rin](Something about this girl gives off a shady vibe...\n Who is she...?)",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 608,
+    "jp": "[TALK 凛]ねえ、ちょっと聞きたいんだけど。\n探し物って、どこにあるのかアテがあるの?",
+    "en": "[TALK Rin]Hey, quick question.\nDo you actually have any idea where\nthis thing you're looking for is?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 609,
+    "jp": "[TALK デッドマスター]ええ。\nこの、もう少し先よ。",
+    "en": "[TALK Dead Master]Yes.\nJust a little further ahead.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 610,
+    "jp": "[TALK まゆり]そうなの!?\nドキドキだよ～♪",
+    "en": "[TALK Mayuri]Really!?\nOoh, how exciting~!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 611,
+    "jp": "[TALK 凛]場所までわかっているのに、\nどうしてまゆりの協力が必要なの?",
+    "en": "[TALK Rin]If you already know where it is,\nwhy did you need Mayuri's help?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 612,
+    "jp": "[TALK デッドマスター]簡単なことよ。\nそれは――――",
+    "en": "[TALK Dead Master]It's simple.\nBecause---",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 613,
+    "jp": "[TALK モンスター]キサマら!\nここから先へは行かせないぞ!",
+    "en": "[TALK Monster]Hey, you lot!\nYou're not going any further!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 614,
+    "jp": "[TALK まゆり]わぁ!?　敵が出たよ!\nみんな、気をつけて!",
+    "en": "[TALK Mayuri]Whoa!? Enemies!\nWatch out, everyone!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 615,
+    "jp": "[TALK 凛]もう!\n話の腰を折ってくれちゃって!",
+    "en": "[TALK Rin]Geez!\nWay to interrupt right at the good part!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 616,
+    "jp": "[TALK モンスター]ヤバイ!　こいつら強いぞ!\nボスに連絡だー!",
+    "en": "[TALK Monster]Uh-oh! These guys are tough!\nAlert the boss!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 617,
+    "jp": "[TALK デッドマスター]ふっ。ボス、か……。\n調子にのっているみたいね。",
+    "en": "[TALK Dead Master]Hmph. \"The boss,\" huh...\nSomeone's getting ahead of themselves.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 618,
+    "jp": "[TALK まゆり]やっつけたし、先に進もう!\nおぉ～♪",
+    "en": "[TALK Mayuri]We beat 'em! Let's keep going!\nYay~!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 619,
+    "jp": "[TALK 凛]じゃなくて!\nさっきの答えを聞かせてもらうわよ。\nどうして[COL SYS_CHR]まゆり[COL SYS_DEF]を連れて行くの?",
+    "en": "[TALK Rin]Hold on!\nYou still haven't answered my question.\nWhy are you bringing [COL SYS_CHR]Mayuri[COL SYS_DEF] along?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 620,
+    "jp": "[TALK デッドマスター]私ひとりでは、どうしようもないことが\nあるから、では納得してもらえないかしら。",
+    "en": "[TALK Dead Master]Would you accept \"because there's something\nI can't handle alone\" as an answer?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 621,
+    "jp": "[TALK まゆり]とっても大きいんだって。\n[COL SYS_CHR]デッドマスター[COL SYS_DEF]ちゃんの探し物。",
+    "en": "[TALK Mayuri]She said it's super big!\nWhatever [COL SYS_CHR]Dead Master[COL SYS_DEF]-chan is looking for!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 622,
+    "jp": "[TALK 凛]そうなの……。\nまあ、いいわ……。",
+    "en": "[TALK Rin]I see...\nWell, fine...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 623,
+    "jp": "[TALK まゆり][COL SYS_CHR]凛[COL SYS_DEF]ちゃんも納得したところで、\n先に進もう!\nおぉ～♪",
+    "en": "[TALK Mayuri]Now that [COL SYS_CHR]Rin[COL SYS_DEF]-chan is satisfied,\nlet's move on!\nYay~!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 624,
+    "jp": "[TALK 凛](さっきの雑魚たち、わたしたちを\n　先に進ませたくなさそうだったわ。)",
+    "en": "[TALK Rin](Those grunts just now really didn't\n want us going any further.)",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 625,
+    "jp": "[TALK 凛](もしかして、[COL SYS_CHR]デッドマスター[COL SYS_DEF]の探し物と\n　関係あるのかしら……?)",
+    "en": "[TALK Rin](Could it have something to do with\n what [COL SYS_CHR]Dead Master[COL SYS_DEF] is looking for...?)",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 626,
+    "jp": "[TALK デッドマスター]着いたわ。ここよ……。\nこの辺りに、探している物があるはず……。",
+    "en": "[TALK Dead Master]We're here. This is the spot...\nWhat I'm looking for should be right around here...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s003.lbn"
+    ]
+  },
+  {
+    "id": 627,
+    "jp": "[TALK まゆり]そうなの!\nどこにあるのかなぁ～?",
+    "en": "[TALK Mayuri]Ooh, really!?\nWhere could it be~?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s003.lbn"
+    ]
+  },
+  {
+    "id": 628,
+    "jp": "[TALK 凛]何、ここ……?",
+    "en": "[TALK Rin]What is this place...?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s003.lbn"
+    ]
+  },
+  {
+    "id": 629,
+    "jp": "[TALK 凛]何かの破片みたいなものが\n沢山散らばっているけど、\n何があったのかしら……?",
+    "en": "[TALK Rin]There are fragments of something\nscattered all over the ground.\nWhat happened here...?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s003.lbn"
+    ]
+  },
+  {
+    "id": 630,
+    "jp": "[TALK 凛]すごく嫌な感じがするわ……。\nもしかしてこの場所、例の光と\n関係しているのかも……。",
+    "en": "[TALK Rin]I have a really bad feeling about this...\nMaybe this place is connected to\nthat mysterious light...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s003.lbn"
+    ]
+  },
+  {
+    "id": 631,
+    "jp": "[TALK ???]この辺りを嗅ぎまわっている奴らがいる\nとは聞いていたが、\nそれがお前らだなァ?",
+    "en": "[TALK ???]Heard there were some pests sniffing around here,\nand sure enough, it's you guys, huh?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s003.lbn"
+    ]
+  },
+  {
+    "id": 632,
+    "jp": "[TALK_R まゆり]トゥットゥルー♪\nあれは[COL SYS_CHR]凛[COL SYS_DEF]ちゃんなのです!\nお～い、[COL SYS_CHR]凛[COL SYS_DEF]ちゃ～ん!",
+    "en": "[TALK_R Mayuri]Tuturu~!\nThat's [COL SYS_CHR]Rin[COL SYS_DEF]-chan!\nHeeey, [COL SYS_CHR]Rin[COL SYS_DEF]-chaaan!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 633,
+    "jp": "[TALK_L 凛][COL SYS_CHR]まゆり[COL SYS_DEF]?\nどうしてこんな場所に?\nまさか、あなたもおかしくなって……!",
+    "en": "[TALK_L Rin][COL SYS_CHR]Mayuri[COL SYS_DEF]?\nWhat are you doing in a place like this?\nDon't tell me you've gone crazy too...!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 634,
+    "jp": "[TALK_R まゆり]あっ!　もしかして[COL SYS_CHR]凛[COL SYS_DEF]ちゃんも、\n[COL SYS_NAM]エゴイスター[COL SYS_DEF]くんに操られちゃってるかも\nしれないのです……!",
+    "en": "[TALK_R Mayuri]Oh! Maybe [COL SYS_CHR]Rin[COL SYS_DEF]-chan is being\ncontrolled by the [COL SYS_NAM]Egoistar[COL SYS_DEF] too...!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 635,
+    "jp": "[TALK_R デッドマスター]あの様子だと……、\n多分、大丈夫だと思うわ。",
+    "en": "[TALK_R Dead Master]From the looks of it...\nI think she's probably fine.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 636,
+    "jp": "[TALK_R まゆり]本当!?\nよかったぁ～!\n[COL SYS_CHR]凛[COL SYS_DEF]ちゃん、トゥットゥルー♪",
+    "en": "[TALK_R Mayuri]Really!?\nThank goodness~!\n[COL SYS_CHR]Rin[COL SYS_DEF]-chan, tuturu~!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 637,
+    "jp": "[TALK_L 凛]トゥットゥルー♪　…って、[COL SYS_CHR]まゆり[COL SYS_DEF]!?\nあなた、大丈夫なのね?\nいきなり襲いかかってこないのね?",
+    "en": "[TALK_L Rin]Tuturu~... Wait, [COL SYS_CHR]Mayuri[COL SYS_DEF]!?\nSo you ARE okay?\nYou're not going to suddenly attack me?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 638,
+    "jp": "[TALK_R まゆり]もちろん!\nでも[COL SYS_CHR]凛[COL SYS_DEF]ちゃん、どうしてこんなところに\nいるの?",
+    "en": "[TALK_R Mayuri]Of course not!\nWait, [COL SYS_CHR]Rin[COL SYS_DEF]-chan, why are you\nin a place like this anyway?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 639,
+    "jp": "[TALK_L 凛]わたしは少し前に見た謎の光の正体を\n調べにきていたのよ。そうしたら、\nいきなり襲われたから、もしかして、\nあの光に関係あるんじゃないかって……。",
+    "en": "[TALK_L Rin]I came to investigate that mysterious light\nwe saw a while ago. Then I got attacked\nout of nowhere, so I figured it might be\nconnected to the light...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 640,
+    "jp": "[TALK_L 凛]アンタこそどうしたのよ、[COL SYS_CHR]まゆり[COL SYS_DEF]。\nそれに、その一緒にいる子は……?",
+    "en": "[TALK_L Rin]What about you, [COL SYS_CHR]Mayuri[COL SYS_DEF]?\nAnd who's the girl with you...?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 641,
+    "jp": "[TALK_R まゆり]この子は[COL SYS_CHR]デッドマスター[COL SYS_DEF]ちゃん。\nまゆしぃは、[COL SYS_CHR]デッドマスター[COL SYS_DEF]ちゃんの\n探し物を手伝って、ここまで来たんだ。",
+    "en": "[TALK_R Mayuri]This is [COL SYS_CHR]Dead Master[COL SYS_DEF]-chan!\nMayushii came here to help [COL SYS_CHR]Dead Master[COL SYS_DEF]-chan\nlook for something!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 642,
+    "jp": "[TALK_L 凛]探し物……?\nなんなの、それ?",
+    "en": "[TALK_L Rin]Look for something...?\nWhat is it?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 643,
+    "jp": "[TALK_R まゆり]とっても大事なものなんだよね。\n[COL SYS_CHR]デッドマスター[COL SYS_DEF]ちゃん。",
+    "en": "[TALK_R Mayuri]She said it's something super important,\nright, [COL SYS_CHR]Dead Master[COL SYS_DEF]-chan?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 644,
+    "jp": "[TALK_L 凛]いや、そういうことじゃなくて……。\n具体的に何を探しているか\n聞きたいんだけど。",
+    "en": "[TALK_L Rin]No, that's not what I meant...\nI'm asking what specifically\nyou're looking for.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 645,
+    "jp": "[TALK_R デッドマスター]ちょっと説明し辛い物なの。\nごめんなさい。",
+    "en": "[TALK_R Dead Master]It's a little hard to explain.\nSorry.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 646,
+    "jp": "[TALK_L 凛]そう……。\nよくわからないけど、こんな危険な場所に\n[COL SYS_CHR]まゆり[COL SYS_DEF]を放ってはおけない。\nわたしも同行する。いいでしょ?",
+    "en": "[TALK_L Rin]I see...\nI don't really get it, but I can't leave\n[COL SYS_CHR]Mayuri[COL SYS_DEF] alone in a dangerous place like this.\nI'm coming with you. That okay?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 647,
+    "jp": "[TALK_R まゆり]一緒に来てくれるの!\nそれは心強いね、[COL SYS_CHR]デッドマスター[COL SYS_DEF]ちゃん。",
+    "en": "[TALK_R Mayuri]You'll come with us?!\nThat's so reassuring, right, [COL SYS_CHR]Dead Master[COL SYS_DEF]-chan?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 648,
+    "jp": "[TALK_R デッドマスター]ええ、助かるわ。\nよろしくね、[COL SYS_CHR]凛[COL SYS_DEF]さん。",
+    "en": "[TALK_R Dead Master]Yes, I'd appreciate the help.\nNice to meet you, [COL SYS_CHR]Rin[COL SYS_DEF]-san.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 649,
+    "jp": "[TALK_L 凛]こちらこそ。\nじゃあ、行きましょう。",
+    "en": "[TALK_L Rin]Likewise.\nAlright, let's go.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 650,
+    "jp": "[TALK_L ???]オレ様の手下を相手に\n好き放題やってくれたようだが\nそれもここまでだぜェッ!",
+    "en": "[TALK_L ???]Sounds like you've been having your way\nwith my underlings, but that ends right here!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 651,
+    "jp": "[TALK_L ???]…って、あれ?\nよく見たらお前じゃねェか!!!",
+    "en": "[TALK_L ???]...Wait, huh?\nLooking closer, ain't that YOU!?!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 652,
+    "jp": "[TALK_R デッドマスター]今まで気がついていなかったとは、\nさすがね……。",
+    "en": "[TALK_R Dead Master]You didn't even notice until now?\nTypical...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 653,
+    "jp": "[TALK_L ???]…ってことは、やっぱりアレを\n探しに来たんだな!\n手下まで集めて、ご苦労なこったぜェ!",
+    "en": "[TALK_L ???]...Which means you really DID come\nlooking for THAT!\nEven rounded up some lackeys, huh? Good for you!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 654,
+    "jp": "[TALK_R 凛]手下って……!\nわたしたちのこと!?",
+    "en": "[TALK_R Rin]Lackeys...!\nAre you talking about us!?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 655,
+    "jp": "[TALK_L ???]だが、残念。\nここにはもう、何もねェ!\nどれだけ探しても無駄だぜ、無駄ァ!",
+    "en": "[TALK_L ???]Too bad, though.\nThere's nothing left here!\nLook all you want, it's useless, USELESS!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 656,
+    "jp": "[TALK_R デッドマスター]どこに隠したの?",
+    "en": "[TALK_R Dead Master]Where did you hide it?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 657,
+    "jp": "[TALK_L ???]はァ?\n隠してなんかいねェよ。\n処分だ処分。\nぶっ潰してやったんだよ!",
+    "en": "[TALK_L ???]Huh?\nI didn't hide it.\nI disposed of it. Disposed!\nSmashed it to smithereens!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 658,
+    "jp": "[TALK_R デッドマスター]そんなこと、できるわけがないわ!\nいいから隠し場所を教えなさい!",
+    "en": "[TALK_R Dead Master]As if you could ever do that!\nQuit stalling and tell me where you hid it!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 659,
+    "jp": "[TALK_L ???]あきらめの悪い奴だなァ……。\nおとなしくオレ様の手下になってりゃあ、\n痛い目みずに済んだのによォ。",
+    "en": "[TALK_L ???]Man, you're stubborn...\nIf you'd just become my underling quietly,\nyou wouldn't have to get hurt.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 660,
+    "jp": "[TALK_R デッドマスター]あのお方が動けないのをいいことに、\nボス面をしたいのはわかったわ。\nでも、そんなこと、私がさせない。\n絶対にね……!",
+    "en": "[TALK_R Dead Master]I get that you want to play boss\nwhile that person can't move.\nBut I won't let you have your way.\nNever...!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 661,
+    "jp": "[TALK_R 凛]あのお方……?\n誰のことなの?",
+    "en": "[TALK_R Rin]\"That person\"...?\nWho are you talking about?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 662,
+    "jp": "[TALK_R デッドマスター]だから、あなたの手下になるつもりも、\n痛い目をみるつもりもないわ!",
+    "en": "[TALK_R Dead Master]So I have no intention of becoming\nyour underling, or of getting hurt!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 663,
+    "jp": "[TALK_L ???]だったらここでぶっ倒して、\nチカラずくでシモベにしてやるよォ!\n野郎ども、やっちまえ!!!",
+    "en": "[TALK_L ???]Then I'll beat you down right here\nand make you my servant by force!\nGet 'em, boys!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 664,
+    "jp": "[TALK_L モンスター]へい、ボス!",
+    "en": "[TALK_L Monster]Aye, Boss!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 665,
+    "jp": "[TALK_R 凛]ちょっと!?\nなんなのよ、この展開!",
+    "en": "[TALK_R Rin]Hey!?\nWhat the heck is going on here!?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 666,
+    "jp": "[TALK_R まゆり]まゆしぃにもわかりませ～ん!",
+    "en": "[TALK_R Mayuri]Mayushii has no idea either~!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 667,
+    "jp": "[TALK_L ???]な、なかなかやるな……!\nだが、諦めろォ!\nアレはもう処分したんだ!\n絶対に見つからねェ!!!",
+    "en": "[TALK_L ???]N-Not bad...!\nStill, give it up!\nI already got rid of it!\nYou'll NEVER find it!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 668,
+    "jp": "[TALK_R デッドマスター]待て!\nアレの隠し場所を教えなさい!",
+    "en": "[TALK_R Dead Master]Wait!\nTell me where you hid it!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 669,
+    "jp": "[TALK_L 凛]アンタこそ待ちなさいよ!\nどういうことなのか、\nちゃんと説明しなさいって!",
+    "en": "[TALK_L Rin]No, YOU wait!\nStart explaining what the heck\nis going on here!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 670,
+    "jp": "[TALK_L 凛]アレって何よ?　あのお方って誰よ?\nあのボスって呼ばれてたのとも\n知り合いみたいな雰囲気だったし。",
+    "en": "[TALK_L Rin]What's \"it\"? Who's \"that person\"?\nYou acted like you even knew that guy\nthey were calling Boss!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 671,
+    "jp": "[TALK_R デッドマスター]今はあいつを追う方が先よ!\nきっとあいつの向かった先に、\n私の探している物があるんだから!",
+    "en": "[TALK_R Dead Master]Chasing him comes first!\nWhat I'm looking for is definitely\nwherever he's headed!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 672,
+    "jp": "[TALK_L 凛]勿体つけちゃって!\nなんなのよ、それ!",
+    "en": "[TALK_L Rin]Quit being so secretive!\nWhat is it?!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 673,
+    "jp": "[TALK_R まゆり]ダメだよ、ふたりとも!\nケンカはやめようよ!",
+    "en": "[TALK_R Mayuri]No, you two!\nPlease stop fighting!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 674,
+    "jp": "[TALK_L 凛]ケンカって……。\nあなたは気にならないの?\n[COL SYS_CHR]デッドマスター[COL SYS_DEF]が[COL SYS_NAM]エゴイスター[COL SYS_DEF]って連中と\nどんな関係なのか。",
+    "en": "[TALK_L Rin]Fighting...?\nAren't you curious at all?\nAbout what connection [COL SYS_CHR]Dead Master[COL SYS_DEF] has\nwith these [COL SYS_NAM]Egoistar[COL SYS_DEF] guys?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 675,
+    "jp": "[TALK_R まゆり]それは、気になるけど……。",
+    "en": "[TALK_R Mayuri]Well, I am curious, but...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 676,
+    "jp": "[TALK_R まゆり]でも、[COL SYS_CHR]デッドマスター[COL SYS_DEF]ちゃんにとって\nとても大切な物を探してるんだし、\n今はあのボスを追いかけようよ!",
+    "en": "[TALK_R Mayuri]Still, we're looking for something really\nimportant to [COL SYS_CHR]Dead Master[COL SYS_DEF]-chan,\nso let's chase that boss for now!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 677,
+    "jp": "[TALK_L 凛][COL SYS_CHR]まゆり[COL SYS_DEF]……",
+    "en": "[TALK_L Rin][COL SYS_CHR]Mayuri[COL SYS_DEF]...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 678,
+    "jp": "[TALK_R デッドマスター]ありがとう、[COL SYS_CHR]まゆり[COL SYS_DEF]。\nこれだけは言えるわ。",
+    "en": "[TALK_R Dead Master]Thank you, [COL SYS_CHR]Mayuri[COL SYS_DEF].\nI can tell you one thing for sure.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 679,
+    "jp": "[TALK_R デッドマスター]私は、あいつの仲間じゃない。\nそれどころか、大嫌いよ。",
+    "en": "[TALK_R Dead Master]I am NOT his ally.\nIn fact, I despise him.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 680,
+    "jp": "[TALK_L 凛]それは……。\nまあ、そんな感じに見えたけど……",
+    "en": "[TALK_L Rin]Well...\nIt certainly looked that way...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 681,
+    "jp": "[TALK_R デッドマスター]だから、あいつの勝手にはさせない。\n絶対に!",
+    "en": "[TALK_R Dead Master]So I won't let him do as he pleases.\nNever!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 682,
+    "jp": "[TALK_R まゆり]わかったよ、[COL SYS_CHR]デッドマスター[COL SYS_DEF]ちゃん。\nさあ、みんなであいつらを追いかけよう!\nね、[COL SYS_CHR]凛[COL SYS_DEF]ちゃん。",
+    "en": "[TALK_R Mayuri]Got it, [COL SYS_CHR]Dead Master[COL SYS_DEF]-chan!\nCome on, let's chase them together!\nRight, [COL SYS_CHR]Rin[COL SYS_DEF]-chan?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 683,
+    "jp": "[TALK_L 凛]もう……!\n後でちゃんと説明してもらいますからね!",
+    "en": "[TALK_L Rin]Geez...!\nYou'd better explain everything properly later!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 684,
+    "jp": "[TALK まゆり]勘違い?　何のことかなぁ?",
+    "en": "[TALK Mayuri]Wrong idea? About what~?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 685,
+    "jp": "[TALK レミリア]高貴なる私が、この辺りで目撃された\n謎の光に興味を持って、調べに来た\nと思ってるでしょう?",
+    "en": "[TALK Remilia]You think the noble me was intrigued by\nthe mysterious light spotted around here\nand came to investigate, don't you?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 686,
+    "jp": "[TALK 凛]全然思ってなかったけど。",
+    "en": "[TALK Rin]Not even slightly.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 687,
+    "jp": "[TALK デッドマスター]どうしてそうなるの?",
+    "en": "[TALK Dead Master]How did you reach that conclusion?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 688,
+    "jp": "[TALK レミリア]多少はできるようね。\nでも、勘違いしないで。\n私は単にここで遊んでいただけ。他意はないわ。",
+    "en": "[TALK Remilia]Not bad at all.\nStill, don't misunderstand.\nI was merely playing here. Nothing more.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 689,
+    "jp": "[TALK まゆり]そうなんですか?",
+    "en": "[TALK Mayuri]Oh, is that so?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 690,
+    "jp": "[TALK レミリア]そうよ。じゃあね。",
+    "en": "[TALK Remilia]Indeed. Farewell.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 691,
+    "jp": "[TALK 凛]い、行っちゃったわ……。\n何だったのかしら。",
+    "en": "[TALK Rin]Sh-She left...\nWhat was her deal?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 692,
+    "jp": "[TALK デッドマスター]精神支配されてるようじゃなかったし、\n特に意味はないんじゃない?",
+    "en": "[TALK Dead Master]She didn't seem to be under mind control,\nso probably nothing important.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 693,
+    "jp": "[TALK まゆり]あ!　見つけたのです!",
+    "en": "[TALK Mayuri]Oh! Found him!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 694,
+    "jp": "[TALK ???]しつこいな、お前ら!\nアレは処分したって言ったろ!\n手下になる気がないんなら帰れ!",
+    "en": "[TALK ???]Man, you guys are persistent!\nI told you I got rid of it!\nIf you don't wanna be my lackeys, beat it!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 695,
+    "jp": "[TALK 凛]いや……。\nあからさまに怪しい場所があるんだけど。",
+    "en": "[TALK Rin]Uh...\nThere's a super blatantly suspicious spot right there.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 696,
+    "jp": "[TALK デッドマスター]そこに埋めたのね!\n今すぐ掘り出しなさい!",
+    "en": "[TALK Dead Master]So you buried it there!\nDig it up right now!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 697,
+    "jp": "[TALK ???]な……、何を言ってるのか\nサッパリわからねェなァ!",
+    "en": "[TALK ???]Wh... What are you talking about?\nI have nooo idea!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 698,
+    "jp": "[TALK まゆり]えーっとぉ……。",
+    "en": "[TALK Mayuri]Um...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 699,
+    "jp": "[TALK まゆり][COL SYS_CHR]デッドマスター[COL SYS_DEF]ちゃんの大切な物が、\nそこに埋まっていると思うので、\n今すぐ掘り出して欲しいのです!",
+    "en": "[TALK Mayuri]We think [COL SYS_CHR]Dead Master[COL SYS_DEF]-chan's precious\nthing is buried right there,\nso please dig it up right now!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 700,
+    "jp": "[TALK ???]それはわかってるよ!\nでも知らばっくれてるンだよ!",
+    "en": "[TALK ???]I know that!\nI'm playing dumb on purpose here!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 701,
+    "jp": "[TALK 凛]知らばっくれてるって、\n自分で言っちゃってるわよ……。",
+    "en": "[TALK Rin]You just admitted you're playing dumb...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 702,
+    "jp": "[TALK ???]ちっくしょう!　ハメやがったな!\nもう許さねェ!!!\n全員ブチのめしてやる!!!",
+    "en": "[TALK ???]Damn it! You tricked me!\nThat's it, no more Mr. Nice Guy!!!\nI'll crush every last one of you!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 703,
+    "jp": "[TALK 凛]なんなのよ、もう……",
+    "en": "[TALK Rin]What is with this guy...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 704,
+    "jp": "[TALK ???]オレ様の邪魔をする奴がどうなるか、\nバカなお前らの体にキッチリと叩き込んでやるぜェ!\nつまり―――",
+    "en": "[TALK ???]I'll drill into your thick skulls what happens\nto anyone who gets in my way!\nIn other words---",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 705,
+    "jp": "[TALK ???]全員泣かすッ!!!",
+    "en": "[TALK ???]I'LL MAKE YOU ALL CRY!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 706,
+    "jp": "[TALK デッドマスター]お黙りなさい!\n泣くのはあなたよ!!!",
+    "en": "[TALK Dead Master]Silence!\nYou're the one who'll be crying!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 707,
+    "jp": "[TALK 原始人]あれ……?\nわたし、ここで何を……?",
+    "en": "[TALK Cavegirl]Huh...?\nWhat was I doing here...?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 708,
+    "jp": "[TALK 凛]細かいことは気にしないで、\n早く帰った方がいいわ。\n何が起きるかわからないから。",
+    "en": "[TALK Rin]Don't worry about the details,\njust hurry up and go home.\nNo telling what's about to happen.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 709,
+    "jp": "[TALK 原始人]え!?\nは、はい……!",
+    "en": "[TALK Cavegirl]Huh!?\nO-Okay...!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 710,
+    "jp": "[TALK デッドマスター]さあ、掘り出してもらうわよ……!",
+    "en": "[TALK Dead Master]Now, dig it up...!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 711,
+    "jp": "[TALK ???]マジか……?\nせっかく完璧に埋めたってのに……。\nいいじゃねェかよ。どーせアレは―――",
+    "en": "[TALK ???]Seriously...?\nAfter I buried it so neatly...\nCome on, give it a rest. It's not like you can---",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 712,
+    "jp": "[TALK デッドマスター]掘り出すつもりがないのなら、\nあなたに用はないわ。\nここで、消すわよ。",
+    "en": "[TALK Dead Master]If you refuse to dig it up,\nthen I have no further use for you.\nI'll erase you right here.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 713,
+    "jp": "[TALK まゆり]消すって……!\nダメだよ、そんな怖いこと言っちゃ……!",
+    "en": "[TALK Mayuri]Erase him...!\nDon't say such scary things...!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 714,
+    "jp": "[TALK デッドマスター]あなたの出番はもう少し先よ。\n悪いけど、今はクチを挟まないで。",
+    "en": "[TALK Dead Master]Your turn is coming up shortly.\nSorry, but stay out of this for now.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 715,
+    "jp": "[TALK まゆり][COL SYS_CHR]デッドマスター[COL SYS_DEF]ちゃん……",
+    "en": "[TALK Mayuri][COL SYS_CHR]Dead Master[COL SYS_DEF]-chan...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 716,
+    "jp": "[TALK デッドマスター]さあ、どっちがいいか、\n早く決めなさい……。",
+    "en": "[TALK Dead Master]Well? Make your choice,\nand make it quick...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 717,
+    "jp": "[TALK ???]わ、わかったよ……。\n掘り出してやるよ!\nちょっと待ってろ!",
+    "en": "[TALK ???]F-Fine, I get it...\nI'll dig it up!\nJust hold on!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 718,
+    "jp": "[TALK 凛]一体、何が出てくるっていうの……?",
+    "en": "[TALK Rin]What on earth is about to come out...?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 719,
+    "jp": "[TALK ???]ホラよ!　お待ちかねのモンだぜ!\nこれで満足かよ!",
+    "en": "[TALK ???]Here you go! Just what you wanted!\nHappy now?!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 720,
+    "jp": "[TALK デッドマスター]ああ……!\nなんと御労しい……!",
+    "en": "[TALK Dead Master]Oh...!\nHow pitiful a state...!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 721,
+    "jp": "[TALK 凛][COL SYS_NAM]カプセル[COL SYS_DEF]?\nなんなの、あれ……?",
+    "en": "[TALK Rin]A [COL SYS_NAM]capsule[COL SYS_DEF]?\nWhat is that thing...?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 722,
+    "jp": "[TALK デッドマスター]手を出せないことはわかっていたわ……。\nこれを壊すことは、解放することと同じ。\nあなたの望むことではないわ。",
+    "en": "[TALK Dead Master]I knew you couldn't actually destroy it...\nBreaking this would be the same as freeing it,\nand that's the last thing you wanted.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 723,
+    "jp": "[TALK デッドマスター]だからって、あんな風に埋めただなんて、\nあのお方がお知りになったら\nあなた、どうなるでしょうね?",
+    "en": "[TALK Dead Master]Still, burying it like that...\nWhat do you think will happen to you\nwhen that person finds out?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 724,
+    "jp": "[TALK ???]くっ……!　うるせェ……!\n脅したって無駄だぜ!\nお前にだって、どうにもできねェんだろ?",
+    "en": "[TALK ???]Guh...! Shut up...!\nThreats won't work on me!\nNot like YOU can do anything about it either, right?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 725,
+    "jp": "[TALK ???]そんなガラクタ、お前にくれてやらァ!",
+    "en": "[TALK ???]You can have that piece of junk!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 726,
+    "jp": "[TALK デッドマスター]最初から素直に渡せば、\nこんな苦労はしなかったのに……。",
+    "en": "[TALK Dead Master]If you had just handed it over nicely,\nwe wouldn't have gone through all this trouble...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 727,
+    "jp": "[TALK デッドマスター]でも、おかげで、思わぬ協力者が\n見つかったから、よしとするわ。",
+    "en": "[TALK Dead Master]Still, it brought me an unexpected helper,\nso I suppose it all worked out.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 728,
+    "jp": "[TALK デッドマスター]さあ、[COL SYS_CHR]まゆり[COL SYS_DEF]。\nあなたの出番よ。",
+    "en": "[TALK Dead Master]Now, [COL SYS_CHR]Mayuri[COL SYS_DEF].\nIt's your turn.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 729,
+    "jp": "[TALK まゆり]え……?\nまゆしぃ、何をすればいいの?",
+    "en": "[TALK Mayuri]Huh...?\nWhat should Mayushii do?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 730,
+    "jp": "[TALK デッドマスター]これを、開けてちょうだい。",
+    "en": "[TALK Dead Master]Open this for me, please.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 731,
+    "jp": "[TALK まゆり]開けるって……。\nシールみたいのがペタペタ貼ってあるよ。\n破っちゃっていいのかな?",
+    "en": "[TALK Mayuri]Open it...?\nIt's covered in sticker-like seals.\nIs it okay to rip them off?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 732,
+    "jp": "[TALK デッドマスター]ええ。\n思いっきりやってちょうだい。",
+    "en": "[TALK Dead Master]Yes.\nGo ahead and tear them right off.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 733,
+    "jp": "[TALK ???]バカが!　そいつに触れれば、\n精神支配も解かれちまうんだぜェ!",
+    "en": "[TALK ???]Ha, you idiot! Touching that thing\nbreaks your mind control!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 734,
+    "jp": "[TALK ???]封印を破る前に正気に戻られちまって、\nお前の計画もオシマイだァ!!!",
+    "en": "[TALK ???]She'll snap out of it before she breaks\nthe seal, and your plan's toast!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 735,
+    "jp": "[TALK 凛]封印?　計画?\n雲行きが怪しくなってきたわよ!\n[COL SYS_CHR]まゆり[COL SYS_DEF]、そのカプセル、わたしに見せて!",
+    "en": "[TALK Rin]Seal? Plan?\nThis is sounding really bad!\n[COL SYS_CHR]Mayuri[COL SYS_DEF], let me see that capsule!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 736,
+    "jp": "[TALK まゆり]まゆしぃ、いっきま～す♪\nえぇ～い!!!",
+    "en": "[TALK Mayuri]Here goes Mayushii~!\nHyaaah!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 737,
+    "jp": "[TALK 凛]ちょっと!\nなに思いっきり破いてるのよ!",
+    "en": "[TALK Rin]Hey!\nWhy'd you rip it right open?!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 738,
+    "jp": "[TALK まゆり]ええ～?\nでも、そう頼まれたし……",
+    "en": "[TALK Mayuri]Whaaat~?\nBut she asked me to...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 739,
+    "jp": "[TALK ???]まさか!?\nこいつら、精神支配を受けてなかったのか?",
+    "en": "[TALK ???]No way!?\nThey WEREN'T under mind control!?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 740,
+    "jp": "[TALK デッドマスター]本当……。\nバカが多くて助かったわ。",
+    "en": "[TALK Dead Master]Honestly...\nI'm so glad there are so many fools around.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 741,
+    "jp": "[TALK まゆり]え……!?\nええ……!!?\nどうなってるの～!!!?",
+    "en": "[TALK Mayuri]Huh...!?\nWhaaaat!!?\nWhat's happening~!!!?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 742,
+    "jp": "[TALK 凛]離れて、[COL SYS_CHR]まゆり[COL SYS_DEF]!!!!!",
+    "en": "[TALK Rin]Get back, [COL SYS_CHR]Mayuri[COL SYS_DEF]!!!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 743,
+    "jp": "[TALK ???]う……、おお……。\n久しぶりの、外だな……。\nなのに、なんだ……。この空気は……。",
+    "en": "[TALK ???]Ugh... ooh...\nIt's been a while since I've been outside...\nYet what is... this air...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 744,
+    "jp": "[TALK まゆり]だ、誰か出てきました!\nまゆしぃ、ビックリです!",
+    "en": "[TALK Mayuri]S-Someone came out!\nMayushii is stunned!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 745,
+    "jp": "[TALK ???]なんてこった……!\nマジで復活しちまいやがった……!\nいや……!　復活なされてしまった……!",
+    "en": "[TALK ???]Oh crap...!\nHe actually revived...!\nNo...! He has graciously revived...!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 746,
+    "jp": "[TALK ???]喜びや希望に溢れておる……。\nなんと胸くそ悪い空気だ……。\nこれでは、息もできん……。",
+    "en": "[TALK ???]Overflowing with joy and hope...\nWhat sickeningly foul air...\nI can barely even breathe...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 747,
+    "jp": "[TALK ???]お前たち……。\n何をやっておるのだ……!",
+    "en": "[TALK ???]You fools...\nWhat have you been doing...!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 748,
+    "jp": "[TALK ???]ひええッ!!!\nも、申し訳ございません～ッ!!!",
+    "en": "[TALK ???]Eeeek!!!\nW-We are terribly sorry~!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 749,
+    "jp": "[TALK まゆり]あのボスより、中から出てきた人の方が\n偉いみたい。",
+    "en": "[TALK Mayuri]Looks like the guy who came out\nis way higher up than that boss.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 750,
+    "jp": "[TALK 凛]な、何者なの、アイツ……!\n圧倒的なチカラを感じるわ……!\nかなりヤバイ存在よ……!",
+    "en": "[TALK Rin]Wh-Who is that...!\nI can feel an overwhelming power from him...!\nThis guy is seriously dangerous...!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 751,
+    "jp": "[TALK デッドマスター]お助けするのが遅れてしまい、\n誠に申し訳ございませんでした。",
+    "en": "[TALK Dead Master]Please forgive me for taking so long\nto come to your rescue.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 752,
+    "jp": "[TALK デッドマスター]我が唯一にして絶対の主人、\n[COL SYS_NAM]ネガクライ[COL SYS_DEF]様……!",
+    "en": "[TALK Dead Master]My one and only absolute master,\nLord [COL SYS_NAM]Negacrai[COL SYS_DEF]...!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 753,
+    "jp": "[TALK 凛][COL SYS_NAM]ネガクライ[COL SYS_DEF]……?　アイツの名前……!\n[COL SYS_CHR]デッドマスター[COL SYS_DEF]は、アイツをカプセルから\n助けだそうとしていたってこと……!?",
+    "en": "[TALK Rin][COL SYS_NAM]Negacrai[COL SYS_DEF]...? That's his name...!\nSo [COL SYS_CHR]Dead Master[COL SYS_DEF] was trying to\nfree him from that capsule all along...!?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 754,
+    "jp": "[TALK ネガクライ]誰かと思えば、お前だったか。\n何だ?　また新しい体を手に入れたのか。",
+    "en": "[TALK Negacrai]Oh, it's you.\nWhat's this? Got yourself a new body again?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 755,
+    "jp": "[TALK デッドマスター]はい。\nなかなかに使いやすい体です。\nしばらくは利用させてもらおうかと。",
+    "en": "[TALK Dead Master]Yes.\nIt's quite a convenient body.\nI think I'll make use of it for a while.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 756,
+    "jp": "[TALK まゆり]体を利用……?\n何を言っているのか、まゆしぃ\nさっぱりだよぉ～…!",
+    "en": "[TALK Mayuri]Make use of a body...?\nMayushii has no idea what they're\ntalking about~...!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 757,
+    "jp": "[TALK デッドマスター][COL SYS_NAM]エゴイスター[COL SYS_DEF]の能力は\n精神支配だけじゃないの。\nこうやって、体を乗っ取ることもできるの。",
+    "en": "[TALK Dead Master]Mind control isn't the only power\n[COL SYS_NAM]Egoistar[COL SYS_DEF] possess.\nWe can also take over bodies like this.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 758,
+    "jp": "[TALK 凛]体を、乗っ取る!?",
+    "en": "[TALK Rin]Take over... bodies!?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 759,
+    "jp": "[TALK デッドマスター]相手の意識がないときにしか、\n乗っ取ることはできないんだけどね。",
+    "en": "[TALK Dead Master]Though we can only hijack them\nwhile the host is unconscious.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 760,
+    "jp": "[TALK 凛]あなた……!\nわたしたちを騙したのね!",
+    "en": "[TALK Rin]You...!\nYou tricked us!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 761,
+    "jp": "[TALK デッドマスター]いいわ、その顔。\nとても悔しいのね。\n私も騙した甲斐があったってものよ。",
+    "en": "[TALK Dead Master]Oh, I love that look on your face.\nSo bitter and frustrated.\nMakes tricking you totally worth it.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 762,
+    "jp": "[TALK デッドマスター]そしてありがとう、[COL SYS_CHR]まゆり[COL SYS_DEF]、[COL SYS_CHR]凛[COL SYS_DEF]。\nあなたたちのおかげで、\n[COL SYS_NAM]ネガクライ[COL SYS_DEF]様の封印を解くことができた。",
+    "en": "[TALK Dead Master]And thank you, [COL SYS_CHR]Mayuri[COL SYS_DEF], [COL SYS_CHR]Rin[COL SYS_DEF].\nThanks to you two, I was able to\nbreak Lord [COL SYS_NAM]Negacrai[COL SYS_DEF]'s seal.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 763,
+    "jp": "[TALK デッドマスター]心から感謝するわ。",
+    "en": "[TALK Dead Master]You have my heartfelt gratitude.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 764,
+    "jp": "[TALK まゆり]そんな……!\nそんなことって……!",
+    "en": "[TALK Mayuri]No way...!\nHow could you...!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 765,
+    "jp": "[TALK ネガクライ]おお……!\n心地良い気を放つではないか。",
+    "en": "[TALK Negacrai]Ooh...!\nWhat a delightfully pleasant aura!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 766,
+    "jp": "[TALK ネガクライ]この世界の獲物も、\nなかなかと楽しませてくれそうだ……。",
+    "en": "[TALK Negacrai]The prey in this world looks like\nit will entertain me quite nicely...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 767,
+    "jp": "[TALK ネガクライ]早く、この世界を満たしてやらねば……。\n悲しみと絶望で……!",
+    "en": "[TALK Negacrai]We must fill this world at once...\nwith sorrow and despair...!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 768,
+    "jp": "[TALK デッドマスター]ははっ!　御意のままに。\n[COL SYS_NAM]ネガクライ[COL SYS_DEF]様!",
+    "en": "[TALK Dead Master]Yes! As you command,\nLord [COL SYS_NAM]Negacrai[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 769,
+    "jp": "[TALK ネガクライ]ゆくぞ、者共!\n我が笑顔のために!",
+    "en": "[TALK Negacrai]Let us go, my minions!\nFor the sake of my smile!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 770,
+    "jp": "[TALK デッドマスター&???]全ては[COL SYS_NAM]ネガクライ[COL SYS_DEF]様の笑顔のために!",
+    "en": "[TALK Dead Master & ???]All for the sake of Lord [COL SYS_NAM]Negacrai[COL SYS_DEF]'s smile!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 771,
+    "jp": "[TALK 凛]な、何が……?\nこれから何が起きようとしてるの……!?",
+    "en": "[TALK Rin]Wh-What...?\nWhat's about to happen now...!?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 772,
+    "jp": "[TALK メイド]おかえりなさいませ。\n新しいお部屋を使えるようになりましたので、\nお知らせします。",
+    "en": "[TALK Maid]Welcome back.\nI am pleased to inform you that\na new room is now available for use.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 773,
+    "jp": "[TALK メイド]使えるようになったお部屋は、\n[COL SYS_NAM]ゲストルーム[COL SYS_DEF]になります。\nお客様がいらした際にご利用できます。",
+    "en": "[TALK Maid]The newly available room is\nthe [COL SYS_NAM]Guest Room[COL SYS_DEF].\nYou may use it whenever visitors arrive.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 774,
+    "jp": "“[COL SYS_NAM]コミュニケーション[COL SYS_DEF]”について",
+    "en": "About \"[COL SYS_NAM]Communication[COL SYS_DEF]\"",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 775,
+    "jp": "[COL SYS_NAM]トップメニュー[COL SYS_DEF]から、[COL SYS_NAM]コミュニケーション[COL SYS_DEF]を\n選択できるようになりました。",
+    "en": "You can now select [COL SYS_NAM]Communication[COL SYS_DEF]\nfrom the [COL SYS_NAM]Top Menu[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 776,
+    "jp": "ねんどろいどを[COL SYS_NAM]ゲストルーム[COL SYS_DEF]に呼んで、\n話しかけたり、ミニゲームで遊ぶ事ができます。",
+    "en": "You can invite Nendoroids to the [COL SYS_NAM]Guest Room[COL SYS_DEF]\nto chat with them or play minigames.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 777,
+    "jp": "[COL SYS_NAM]コミュニケーション[COL SYS_DEF]の結果によって、\nねんどろいどの[COL SYS_NAM]ゴキゲン度[COL SYS_DEF]が増減します。",
+    "en": "Depending on the results of [COL SYS_NAM]Communication[COL SYS_DEF],\na Nendoroid's [COL SYS_NAM]Mood Level[COL SYS_DEF] will rise or fall.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 778,
+    "jp": "[COL SYS_NAM]ゴキゲン度[COL SYS_DEF]によって、\nねんどろいどのリアクションが変わったり、\n遊べるミニゲームの数が増えたりします。",
+    "en": "Depending on their [COL SYS_NAM]Mood Level[COL SYS_DEF],\ntheir reactions will change and\nmore minigames will become available.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 779,
+    "jp": "[TALK メイド]お客様がいらした際は、\n私からご連絡いたします。",
+    "en": "[TALK Maid]Whenever a guest arrives,\nI will notify you right away.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 780,
+    "jp": "[TALK メイド]では、次の冒険に備えて、\nごゆっくりお休みくださいませ。",
+    "en": "[TALK Maid]Now then, please get plenty of rest\nbefore your next adventure.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 781,
+    "jp": "[TALK シスター]ここは[COL SYS_NAM]神殿[COL SYS_DEF]です。\nあなたもお祈りに来たのですか?",
+    "en": "[TALK Sister]This is the [COL SYS_NAM]Shrine[COL SYS_DEF].\nHave you come to pray as well?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn",
+      "pkdata/script/main_scenario/ch04_nendoworld_main10.kpd::ch04_nendoworld_main10/st05_s000.lbn",
+      "pkdata/script/main_scenario/ch04_nendoworld_main11.kpd::ch04_nendoworld_main11/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 782,
+    "jp": "[TALK]　　　　　　　　　　　[COL SYS_NAM]神殿[COL SYS_DEF]",
+    "en": "[TALK]                  [COL SYS_NAM]Shrine[COL SYS_DEF]",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 783,
+    "jp": "ここは、[COL SYS_NAM]ねんどろわーるど[COL SYS_DEF]を見守っている\n神様を祀っている場所なのだ",
+    "en": "This is the sacred place enshrining the god\nwho watches over [COL SYS_NAM]Nendoro World[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 784,
+    "jp": "[TALK ぐま子]このお花、とってもキレイぐま。\nぐま子が育てたぐまよ。",
+    "en": "[TALK Gumako]This flower is super pretty, guma.\nGumako grew it herself, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 785,
+    "jp": "[TALK ぐま子]神様にあげるから、ニコニコの笑顔パワーで\n世界を照らして欲しいぐま!",
+    "en": "[TALK Gumako]I'm giving it to you, God, so please shine\nyour bright smiling power all over the world, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 786,
+    "jp": "[TALK ぐま子]よろしくおねがいしますぐま～!",
+    "en": "[TALK Gumako]Pretty please, guma~!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 787,
+    "jp": "[TALK 紅莉栖]神様にお供え物?　いい心がけね。\nそれで、この世界を支える笑顔のチカラが\n安定すれば、言うことないんだけど。",
+    "en": "[TALK Kurisu]An offering to the god? How admirable.\nIf that stabilizes the power of smiles\nsupporting this world, I'd have no complaints.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 788,
+    "jp": "[TALK ぐま子]笑顔のチカラ……?",
+    "en": "[TALK Gumako]The power of smiles...?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 789,
+    "jp": "[TALK ぐま子]そういえば[COL SYS_CHR]ブラック★ロックシューター[COL SYS_DEF]ちゃんも\n笑顔のチカラが減っているとか\n言っていたぐまね……。",
+    "en": "[TALK Gumako]Come to think of it, [COL SYS_CHR]Black★Rock Shooter[COL SYS_DEF]-chan\nalso said the power of smiles was\ngetting weaker, guma...",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 790,
+    "jp": "[TALK ぐま子]どうしてそんなことが起きているぐまか?",
+    "en": "[TALK Gumako]Why is that happening, guma?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 791,
+    "jp": "[TALK 紅莉栖]理由はわからないわ。\nだから、こうやって調べているのよ。\nこの[COL SYS_CHR]牧瀬紅莉栖[COL SYS_DEF]がね。",
+    "en": "[TALK Kurisu]I don't know the reason.\nThat's why I, [COL SYS_CHR]Kurisu Makise[COL SYS_DEF],\nam investigating it right now.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 792,
+    "jp": "[TALK ぐま子][COL SYS_CHR]紅莉栖[COL SYS_DEF]ちゃん偉いぐま!\nぐま子にもお手伝いできないぐまか?",
+    "en": "[TALK Gumako][COL SYS_CHR]Kurisu[COL SYS_DEF]-chan is so smart, guma!\nCan Gumako help too, guma?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 793,
+    "jp": "[TALK 紅莉栖]ありがとう。じゃあ、調査は私に任せて、\n少しでも笑顔のチカラが安定するよう、\n楽しいことでもしていてちょうだい。",
+    "en": "[TALK Kurisu]Thanks. Then leave the investigation to me,\nand go do something fun to help keep\nthe power of smiles stable, even a little.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 794,
+    "jp": "[TALK ぐま子]わかったぐま!\n学園に帰って、みんなに相談するぐま!\n学園祭なんて楽しそうぐまね～♪",
+    "en": "[TALK Gumako]Got it, guma!\nI'll go back to the academy and talk to everyone, guma!\nA school festival sounds super fun, guma~!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 795,
+    "jp": "[TALK 紅莉栖]そうね。なかなかいい案だと思うわ。\n学園祭が開かれるなら、私も遊びに\n行かせてもらうわよ。",
+    "en": "[TALK Kurisu]Yeah, that's actually a pretty good idea.\nIf you hold a school festival,\nI'll drop by to check it out too.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 796,
+    "jp": "[TALK ぐま子]大歓迎ぐま!\nみんなが笑顔になれるように、\nぐま子たちも頑張るぐま!　じゃあね、ぐま～!",
+    "en": "[TALK Gumako]You're super welcome, guma!\nGumako and everyone will work hard to make\neveryone smile, guma! See ya, guma~!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 797,
+    "jp": "[TALK 紅莉栖]楽しい出し物を期待してるわよ。",
+    "en": "[TALK Kurisu]I'll be looking forward to some fun attractions.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 798,
+    "jp": "[TALK セイバー]いいですね、学園祭!\n楽しそうです、出店などが。\n特に美味しい食べ物が。",
+    "en": "[TALK Saber]A school festival sounds wonderful!\nThe food stalls especially sound delightful.\nParticularly the delicious food.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 799,
+    "jp": "[TALK 紅莉栖]ええ、楽しいと思うわ。\n食べ物限定じゃなくても。",
+    "en": "[TALK Kurisu]Yes, I'm sure it'll be fun.\nEven beyond just the food.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  }
+]

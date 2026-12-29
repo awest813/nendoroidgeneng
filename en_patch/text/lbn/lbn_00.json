@@ -1,0 +1,1658 @@
+[
+  {
+    "id": 0,
+    "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+    "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n",
+    "files": [
+      "battle/script/battle0000.lbn",
+      "battle/script/battle1000.lbn",
+      "battle/script/battle1001.lbn"
+    ]
+  },
+  {
+    "id": 1,
+    "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+    "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n...However, you can't carry any more of this item.",
+    "files": [
+      "battle/script/battle0000.lbn",
+      "battle/script/battle1000.lbn",
+      "battle/script/battle1001.lbn"
+    ]
+  },
+  {
+    "id": 2,
+    "jp": "マップの外に出ますがよろしいですか？",
+    "en": "Leave the map?",
+    "files": [
+      "battle/script/battle0000.lbn",
+      "battle/script/battle1000.lbn",
+      "battle/script/battle1001.lbn"
+    ]
+  },
+  {
+    "id": 3,
+    "jp": "はい",
+    "en": "Yes",
+    "files": [
+      "battle/script/battle0000.lbn",
+      "battle/script/battle1000.lbn",
+      "battle/script/battle1001.lbn"
+    ]
+  },
+  {
+    "id": 4,
+    "jp": "いいえ",
+    "en": "No",
+    "files": [
+      "battle/script/battle0000.lbn",
+      "battle/script/battle1000.lbn",
+      "battle/script/battle1001.lbn"
+    ]
+  },
+  {
+    "id": 5,
+    "jp": "[TALK ]戦闘をやり直します。",
+    "en": "[TALK ]Restarting the battle.",
+    "files": [
+      "battle/script/battle0000.lbn",
+      "battle/script/battle1000.lbn",
+      "battle/script/battle1001.lbn"
+    ]
+  },
+  {
+    "id": 6,
+    "jp": "[TALK メイド]さて……。\n私は普段、そこの[COL SYS_NAM]カウンター[COL SYS_DEF]におりますので、\n御用の際はいつでもお申しつけ下さい。",
+    "en": "[TALK Maid]Now then...\nI am usually stationed at the [COL SYS_NAM]counter[COL SYS_DEF] over there,\nso please call on me whenever you need anything.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 7,
+    "jp": "[TALK メイド]炊事洗濯はもちろんのこと、\n皆様の冒険([COL SYS_NAM]ミッション[COL SYS_DEF])のお手伝いも\nさせていただきます。",
+    "en": "[TALK Maid]In addition to cooking and laundry,\nI will also be glad to assist you with your\nadventures ([COL SYS_NAM]Missions[COL SYS_DEF]).",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 8,
+    "jp": "[COL SYS_NAM]“ミッション”[COL SYS_DEF]について",
+    "en": "About [COL SYS_NAM]\"Missions\"[COL SYS_DEF]",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 9,
+    "jp": "メイドさんに話しかけることで、\n新たな冒険(ミッション)のプランを\n選択することができます。",
+    "en": "By speaking to the Maid,\nyou can choose a plan for\na new adventure (Mission).",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 10,
+    "jp": "ミッションをクリアしていくことで\n次のストーリーが開放されたり、",
+    "en": "Clearing Missions can unlock\nthe next part of the story,",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 11,
+    "jp": "ねんどろいどの[COL SYS_NAM]レベルアップ[COL SYS_DEF]や\nアイテムなどの[COL SYS_NAM]ごほうび[COL SYS_DEF]を\nもらえたりする場合があります。",
+    "en": "and may also grant [COL SYS_NAM]rewards[COL SYS_DEF]\nsuch as Nendoroid [COL SYS_NAM]level-ups[COL SYS_DEF]\nor useful items.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 12,
+    "jp": "また、今選択しているミッションを\n途中でやめたい([COL SYS_NAM]リタイア[COL SYS_DEF]したい)場合も、\nメイドさんに話しかけてください。",
+    "en": "If you ever wish to stop your current\nMission midway ([COL SYS_NAM]Retire[COL SYS_DEF]),\nplease speak to the Maid as well.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 13,
+    "jp": "[TALK メイド]そして、あちらの[COL SYS_NAM]本[COL SYS_DEF]に皆様の\n冒険の記録を残す([COL SYS_NAM]セーブ[COL SYS_DEF])ことができます。",
+    "en": "[TALK Maid]Also, you can record your adventures ([COL SYS_NAM]Save[COL SYS_DEF])\nin that [COL SYS_NAM]book[COL SYS_DEF] over there.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 14,
+    "jp": "[TALK メイド]記録はこまめに残すことを\nオススメいたします。",
+    "en": "[TALK Maid]I recommend recording your\nprogress frequently.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 15,
+    "jp": "[TALK メイド]それから、あのお部屋について\nご説明させていただきます。\nこちらへどうぞ。",
+    "en": "[TALK Maid]Next, allow me to explain\nthat room over there.\nRight this way, please.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 16,
+    "jp": "[TALK メイド]こちらの[COL SYS_NAM]クローゼット[COL SYS_DEF]を開くことで\n皆様が冒険中に集めた衣装を\n自由に着替えることができます。",
+    "en": "[TALK Maid]By opening this [COL SYS_NAM]closet[COL SYS_DEF],\nyou can freely change into any outfits\nyou collect during your adventures.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 17,
+    "jp": "[COL SYS_NAM]“装備変更”[COL SYS_DEF]について",
+    "en": "About [COL SYS_NAM]\"Changing Equipment\"[COL SYS_DEF]",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 18,
+    "jp": "[COL SYS_NAM]クローゼット[COL SYS_DEF]を調べることで、\n持っている[COL SYS_NAM]武器[COL SYS_DEF]や[COL SYS_NAM]衣装[COL SYS_DEF]を\n付け替えることができます。",
+    "en": "Examine the [COL SYS_NAM]closet[COL SYS_DEF] to swap\nout the [COL SYS_NAM]weapons[COL SYS_DEF] and [COL SYS_NAM]outfits[COL SYS_DEF]\nyou currently own.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 19,
+    "jp": "[COL SYS_NAM]衣装[COL SYS_DEF]によっては特殊なチカラを\n秘めたものがあります。\nいろいろと付け替えてみましょう。",
+    "en": "Some [COL SYS_NAM]outfits[COL SYS_DEF] hold special\nhidden powers.\nTry mixing and matching them!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 20,
+    "jp": "[TALK メイド]最後でございますが、\nあちらをご覧ください。",
+    "en": "[TALK Maid]And finally,\nplease take a look over there.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 21,
+    "jp": "[TALK メイド]あの[COL SYS_NAM]エレベーター[COL SYS_DEF]は\n現在使用することができません。",
+    "en": "[TALK Maid]That [COL SYS_NAM]elevator[COL SYS_DEF] is\ncurrently out of order.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 22,
+    "jp": "[TALK メイド]修理の相談は済ませておりますので、\n近いうちに使用できるように\nなるはずでございます。",
+    "en": "[TALK Maid]I have already arranged for repairs,\nso it should be up and running\nagain before long.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 23,
+    "jp": "[TALK メイド]そうですね…この館を利用される方、\nつまりお仲間の方がある程度\n集まる頃には修理が終わると思われます。",
+    "en": "[TALK Maid]Let's see... Once enough guests--\nthat is, your companions--have gathered\nin this mansion, the repairs should be finished.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 24,
+    "jp": "[TALK メイド]今しばらくお待ちくださいませ。",
+    "en": "[TALK Maid]Please wait just a little longer.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 25,
+    "jp": "[TALK メイド]以上でこの館の簡単な説明を\n終わりとさせていただきます。",
+    "en": "[TALK Maid]That concludes my brief tour\nof the mansion.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 26,
+    "jp": "[TALK メイド]これからもこの館より\n皆様のご無事をお祈りしております。",
+    "en": "[TALK Maid]From here in this mansion,\nI will always pray for your safe return.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 27,
+    "jp": "開かない…。\nカギがかかっているみたいだ。",
+    "en": "It won't open...\nLooks like it's locked.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 28,
+    "jp": "エントランスに戻りますか?",
+    "en": "Return to the entrance?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 29,
+    "jp": "地下空洞の奥に進みますか?",
+    "en": "Proceed deeper into the underground cavern?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 30,
+    "jp": "[TALK 生徒]こんにちは!\n[COL SYS_NAM]ねんどろ学園[COL SYS_DEF]にようこそ!",
+    "en": "[TALK Student]Hello!\nWelcome to [COL SYS_NAM]Nendoro Academy[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 31,
+    "jp": "[TALK 生徒]今日はお客さんが多いなぁ",
+    "en": "[TALK Student]We sure have a lot of visitors today.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 32,
+    "jp": "[TALK 生徒]あなたの衣装、素敵ですね!\nわたしもそんな服きてみたいなー。",
+    "en": "[TALK Student]Your outfit is so lovely!\nI'd love to wear clothes like that too.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 33,
+    "jp": "[TALK 生徒]今回のテスト…だめだった…。\n自信あったのにー。",
+    "en": "[TALK Student]I totally bombed that test...\nAnd I was so confident, too...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 34,
+    "jp": "[TALK 生徒]剣道の先生が、\n「強い攻撃を出すにはとにかく[COL SYS_NAM]力[COL SYS_DEF]が必要だ!!!」\nって言ってたよ。　ほんとかなー?",
+    "en": "[TALK Student]Our kendo teacher said,\n\"To land strong attacks, you need [COL SYS_NAM]Strength[COL SYS_DEF] above all else!!!\"\nWonder if that's really true?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 35,
+    "jp": "[TALK]ここは、[COL SYS_NAM]ねんどろわーるど[COL SYS_DEF]\nねんどろいどたちが自由に生きる\n不思議で楽しく可愛い世界",
+    "en": "[TALK]This is [COL SYS_NAM]Nendoro World[COL SYS_DEF],\na wondrous, fun, and adorable world\nwhere Nendoroids live freely.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 36,
+    "jp": "[TALK]しかし、その平和な世界に、\n小さな異変が起こっていた……",
+    "en": "[TALK]However, a small disturbance was beginning\nto stir in this peaceful world...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 37,
+    "jp": "[TALK]　　　　　　　[COL SYS_NAM]ねんどろ学園～花壇～[COL SYS_DEF]",
+    "en": "[TALK]         [COL SYS_NAM]Nendoro Academy - Flowerbed[COL SYS_DEF]",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 38,
+    "jp": "[TALK ぐま子]ぐ……、ぐ……!",
+    "en": "[TALK Gumako]Gu... Gu...!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 39,
+    "jp": "[TALK ぐま子]ぐまーーーーーーーーーーー!!!!!",
+    "en": "[TALK Gumako]GUMA----------!!!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 40,
+    "jp": "[TALK ブラック★ロックシューター]ど、どうしたの!?\n何があったの?",
+    "en": "[TALK Black★Rock Shooter]Wh-What's wrong!?\nWhat happened?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 41,
+    "jp": "[TALK ぐま子]あ。[COL SYS_CHR]ブラック★ロックシューター[COL SYS_DEF]ちゃん!\n見てぐまよ、このお花。\n可愛いぐま～?",
+    "en": "[TALK Gumako]Oh! [COL SYS_CHR]Black★Rock Shooter[COL SYS_DEF]-chan!\nLook at this flower, guma!\nIsn't it cute, guma~?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 42,
+    "jp": "[TALK ブラック★ロックシューター]え、うん。可愛いけど……。\nそれがどうしたの?\nさっきの叫び声と何か関係が?",
+    "en": "[TALK Black★Rock Shooter]Uh, yeah, it's cute, but...\nWhat about it?\nDoes that have anything to do with your scream?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 43,
+    "jp": "[TALK ぐま子]この子、[COL SYS_CHR]ぐま子[COL SYS_DEF]が育てたぐまよ。\nあんまり可愛く咲いたから、見てたら嬉しく\nなっちゃって、叫ばずにはいられなかったぐまよ……",
+    "en": "[TALK Gumako][COL SYS_CHR]Gumako[COL SYS_DEF] grew this little one herself, guma!\nIt bloomed so cutely that looking at it made me\nso happy I just had to scream, guma...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 44,
+    "jp": "[TALK ぐま子]ああ、可愛い……!\n可愛いぐまーーーーーーーー!!!!!",
+    "en": "[TALK Gumako]Ahh, so cute...!\nSO CUTE, GUMA--------!!!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 45,
+    "jp": "[TALK ブラック★ロックシューター]そ、そうなんだ。\nなんというか、よかったね。",
+    "en": "[TALK Black★Rock Shooter]I-I see.\nWell... I'm glad to hear that, I guess.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 46,
+    "jp": "[TALK ぐま子]だから、神様にも見てもらおうと思って、\nこれから[COL SYS_NAM]神殿[COL SYS_DEF]に行くぐまよ。この花を見れば、\n神様だってきっと笑顔になるはずぐま!",
+    "en": "[TALK Gumako]So I'm heading to the [COL SYS_NAM]Shrine[COL SYS_DEF] to show it\nto the god too, guma! Seeing this flower\nis sure to make even a god smile, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 47,
+    "jp": "[TALK ブラック★ロックシューター]神様……。そうか……。\n最近、おかしな噂を耳にするのも、笑顔の\nチカラが減っているせいかもしれないからな……。",
+    "en": "[TALK Black★Rock Shooter]A god... Right...\nMaybe those strange rumors going around lately\nare because the power of smiles is fading...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 48,
+    "jp": "[TALK ブラック★ロックシューター]神様を笑顔にすることで、\n学園の異変を止められるかもしれない。\nキミはそう思ったんだね。偉いよ。",
+    "en": "[TALK Black★Rock Shooter]You thought making the god smile might stop\nthe strange happenings at the academy.\nThat's really admirable of you.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 49,
+    "jp": "[TALK ぐま子]え?　よくわからないけど、\nぐま子はエライぐま!\n嬉しいぐまー!",
+    "en": "[TALK Gumako]Huh? I don't really get it,\nbut Gumako is admirable, guma!\nI'm so happy, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 50,
+    "jp": "[TALK ブラック★ロックシューター]引き止めて悪かったね。\nその花を、早く[COL SYS_NAM]神殿[COL SYS_DEF]に供えに行くといい。わたしも\nキミを見習って学園のために頑張ることにするよ",
+    "en": "[TALK Black★Rock Shooter]Sorry for holding you up.\nGo offer that flower at the [COL SYS_NAM]Shrine[COL SYS_DEF].\nI'll follow your example and do my best for the academy too.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 51,
+    "jp": "[TALK ぐま子]うん!　よくわからないけど頑張るぐま!\nぐま子も張り切って行ってくるぐまよ!\nじゃあぐまねー!",
+    "en": "[TALK Gumako]Yeah! I don't totally get it, but I'll do my best, guma!\nGumako's gonna give it her all, guma!\nSee ya, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 52,
+    "jp": "[TALK ブラック★ロックシューター]とは言ったものの……。\nこれから何をしよう?",
+    "en": "[TALK Black★Rock Shooter]Well, I said that, but...\nWhat should I actually do now?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 53,
+    "jp": "[COL SYS_CHR]ブラック★ロックシューター[COL SYS_DEF]の言う『おかしな噂』とは、\n[COL SYS_NAM]ねんどろ学園[COL SYS_DEF]で怪奇現象が発生しているという噂である",
+    "en": "The \"strange rumors\" [COL SYS_CHR]Black★Rock Shooter[COL SYS_DEF] mentioned\nare rumors of eerie phenomena occurring at [COL SYS_NAM]Nendoro Academy[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 54,
+    "jp": "[COL SYS_CHR]ぐま子[COL SYS_DEF]が[COL SYS_NAM]神殿[COL SYS_DEF]に花を供えようとしているのは\nその怪奇現象をとめるためだと思い込んだ",
+    "en": "Convinced that [COL SYS_CHR]Gumako[COL SYS_DEF] was offering flowers\nat the [COL SYS_NAM]Shrine[COL SYS_DEF] to stop those strange events,",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 55,
+    "jp": "[COL SYS_CHR]ブラック★ロックシューター[COL SYS_DEF]は、\n自分も学園のために何かをしたくなったのだ",
+    "en": "[COL SYS_CHR]Black★Rock Shooter[COL SYS_DEF] decided\nshe wanted to do something for the academy too.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 56,
+    "jp": "[TALK ブラック★ロックシューター]とりあえず、学園に起きている怪奇現象の\n情報を集めることにしよう。\n考えるのは、それからだ。",
+    "en": "[TALK Black★Rock Shooter]First, let's gather some info on the\nstrange happenings at the academy.\nI'll figure out what to do from there.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 57,
+    "jp": "こうして、ねんどろいど達の冒険が始まる!",
+    "en": "And so, the Nendoroids' adventure begins!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 58,
+    "jp": "\n　　　　　　　  [COL SYS_NAM]ねんどろ学園[COL SYS_DEF]",
+    "en": "\n             [COL SYS_NAM]Nendoro Academy[COL SYS_DEF]",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 59,
+    "jp": "落書きと怪しい人影。\n[COL SYS_CHR]ブラック★ロックシューター[COL SYS_DEF]は[COL SYS_NAM]ねんどろ学園[COL SYS_DEF]の\n謎を突き止めるために調査を開始したのだった。",
+    "en": "Mysterious graffiti and a shady figure.\n[COL SYS_CHR]Black★Rock Shooter[COL SYS_DEF] begins investigating\nto uncover the mystery of [COL SYS_NAM]Nendoro Academy[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 60,
+    "jp": "はじめてのミッションを完了しました。",
+    "en": "You completed your first Mission!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 61,
+    "jp": "[TALK 生徒]職員室にだれか入っていったけど…。\n何の用事で入ったんだろ…?",
+    "en": "[TALK Student]Someone went into the faculty room...\nI wonder what business they had in there?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 62,
+    "jp": "[TALK 生徒]なにか落書きしよっかなー♪\n何描こうかなー♪",
+    "en": "[TALK Student]Maybe I'll doodle something~!\nWhat should I draw~?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s001.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s001.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 63,
+    "jp": "[TALK 生徒]せんせーい。\n黒板に落書きしている人がいまーす。",
+    "en": "[TALK Student]Teeeacherrr!\nSomeone's drawing graffiti on the blackboard!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s001.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s001.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 64,
+    "jp": "[TALK 生徒]あれ?先生じゃなかった。\nごめんね。",
+    "en": "[TALK Student]Huh? You're not a teacher.\nOops, sorry!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s001.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s001.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 65,
+    "jp": "[TALK ブラック★ロックシューター]誰!?\n誰かいるの……?",
+    "en": "[TALK Black★Rock Shooter]Who's there!?\nIs someone there...?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 66,
+    "jp": "[TALK ブラック★ロックシューター]あ!　ちょっと……!",
+    "en": "[TALK Black★Rock Shooter]Hey! Wait a second...!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 67,
+    "jp": "[TALK ブラック★ロックシューター]なんだか、あからさまに怪しいなぁ。\nこの落書きと関係あるのかもしれない。\n後を追ってみよう。",
+    "en": "[TALK Black★Rock Shooter]That looked blatantly suspicious.\nMaybe they're connected to this graffiti.\nLet's follow them.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 68,
+    "jp": "謎の落書きだ。\n見てると悲しい気持ちになってくる…。",
+    "en": "Mysterious graffiti.\nLooking at it makes you feel sad...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 69,
+    "jp": "[TALK 生徒]ふわぁ…。気持ちよく寝てたのに…。\nなんだか騒がしいですね。",
+    "en": "[TALK Student]Yawn... I was having such a nice nap...\nWhy is it so noisy out here?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s002.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/st00_s002.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s002.lbn"
+    ]
+  },
+  {
+    "id": 70,
+    "jp": "[TALK_R ぐま子]このゲームはフィクションぐま。\n実在の人物や団体とは関係ないぐま。\n登場キャラも全員ねんどろいどで、\n原作の設定とかとは全く関係ないぐまよ!",
+    "en": "[TALK_R Gumako]This game is a work of fiction, guma. It has no relation to real people or groups, and since everyone is a Nendoroid, it's separate from their original lore, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 71,
+    "jp": "[TALK_R ぐま子]そこんとこ、ヨロシクぐま!",
+    "en": "[TALK_R Gumako]Keep that in mind, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 72,
+    "jp": "[TALK_R ブラック★ロックシューター]なんだろう、この落書き……?\n見てると悲しい気持ちになるけど……。\n誰がこんな落書きを……?",
+    "en": "[TALK_R Black★Rock Shooter]What is this graffiti...?\nLooking at it makes me feel gloomy...\nWho would draw something like this...?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 73,
+    "jp": "[TALK_R ブラック★ロックシューター]あれ……?\nこの落書き、消えないぞ……?\n何で描いてあるんだ……?",
+    "en": "[TALK_R Black★Rock Shooter]Huh...?\nIt won't wipe off...?\nWhat is this even drawn with...?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 74,
+    "jp": "[TALK_R ブラック★ロックシューター]えっと……、邪魔だった……?\n怪しい人を探してるんだけど、\n見なかったかな……?",
+    "en": "[TALK_R Black★Rock Shooter]Um... am I in the way...?\nI'm looking for a suspicious person.\nHave you seen anyone like that...?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 75,
+    "jp": "[TALK_L 生徒]怪しい人?　何それ?\nわたしたちのことを言ってるの?",
+    "en": "[TALK_L Student]Suspicious person? What's that supposed to mean?\nAre you talking about us?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 76,
+    "jp": "[TALK_R ブラック★ロックシューター]え?　いや……。\n全然そんなつもりはないんだけど……",
+    "en": "[TALK_R Black★Rock Shooter]Huh? No...\nI didn't mean it like that at all...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 77,
+    "jp": "[TALK_L 生徒]ウソ!　誤魔化す気!?\nムカつくー!\n許せないんですけどー!",
+    "en": "[TALK_L Student]Liar! Trying to play dumb!?\nUgh, you're pissing me off!\nUnforgivable!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 78,
+    "jp": "[TALK_R ブラック★ロックシューター]お、落ち着いて!　誤解だから!\nわたしが探しているのは、\nあなたたちじゃなくて……!",
+    "en": "[TALK_R Black★Rock Shooter]C-Calm down! It's a misunderstanding!\nI'm not looking for you guys,\nI meant someone else...!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 79,
+    "jp": "[TALK_L 生徒]うるさいなー!\nやっつけちゃうんだから!",
+    "en": "[TALK_L Student]Shut up!\nI'm gonna beat you up!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 80,
+    "jp": "[TALK_R ブラック★ロックシューター]ちょ、ちょっとー!!!?",
+    "en": "[TALK_R Black★Rock Shooter]W-Wait a second!!!?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 81,
+    "jp": "[TALK_R ブラック★ロックシューター]やった!　勝った!\n…って、しまった!!!\nついやり返しちゃった!\nゴメン、大丈夫?",
+    "en": "[TALK_R Black★Rock Shooter]Yes! I won!\n...Wait, oh no!!!\nI fought back without thinking!\nSorry, are you okay?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 82,
+    "jp": "[TALK_L 生徒]うぅ……、あいたた……。\nあれ?　わたし、何をしていたんだろう?",
+    "en": "[TALK_L Student]Ugh... oww...\nHuh? What was I just doing?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 83,
+    "jp": "[TALK_R ブラック★ロックシューター]何って……?\n突然私に襲いかかってきたんだ。\n覚えてないの?",
+    "en": "[TALK_R Black★Rock Shooter]What were you doing...?\nYou suddenly attacked me.\nDon't you remember?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 84,
+    "jp": "[TALK_L 生徒]わたしが……?\nそういわれると、ついさっきまで\nすごくムシャクシャしてた気が……。\nどうしてだろう?",
+    "en": "[TALK_L Student]I did...?\nNow that you mention it, up until a second ago\nI felt super irritated for some reason...\nWhy was that?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 85,
+    "jp": "[TALK_R ブラック★ロックシューター]それは……。\nわたしにはわからないけど。",
+    "en": "[TALK_R Black★Rock Shooter]Well...\nI'm not really sure myself.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 86,
+    "jp": "[TALK_L 生徒]そ、そうよね……。ごめんなさい……。\n少し気分が悪いから、わたしはこれで……。",
+    "en": "[TALK_L Student]R-Right... I'm so sorry...\nI'm feeling a little sick, so I'll be going now...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 87,
+    "jp": "[TALK_R ブラック★ロックシューター]一体なんだったんだろう?\nさっぱりわからない……。\n今日のところは、わたしも帰ろうかな……",
+    "en": "[TALK_R Black★Rock Shooter]What on earth was that all about?\nI don't get it at all...\nMaybe I should just call it a day and head home...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 88,
+    "jp": "[TALK_R ブラック★ロックシューター]…じゃなかった!\n怪しい人影を追っていたんだ!\n危うく忘れちゃうところだった……。\nもう少し調べてみよう。",
+    "en": "[TALK_R Black★Rock Shooter]...No, wait!\nI was chasing that suspicious figure!\nI almost forgot...\nLet's look around a little more.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 89,
+    "jp": "[TALK_L メイド]おかえりなさいませ、\n[COL SYS_CHR]ブラック★ロックシューター[COL SYS_DEF]様。",
+    "en": "[TALK_L Maid]Welcome home,\nLady [COL SYS_CHR]Black★Rock Shooter[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 90,
+    "jp": "[TALK_L メイド]?",
+    "en": "[TALK_L Maid]?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 91,
+    "jp": "[TALK_L メイド]どうか…、なさいましたか?",
+    "en": "[TALK_L Maid]Is something... the matter?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 92,
+    "jp": "[TALK_L メイド]えっ?　ここがどこかおわかりにならない…",
+    "en": "[TALK_L Maid]Pardon? You don't recognize where you are...?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 93,
+    "jp": "[TALK_L メイド]ご冗談はおやめになってください。\n先ほどもここからお出かけに…",
+    "en": "[TALK_L Maid]Please, do not jest.\nYou just departed from here a little while ago...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 94,
+    "jp": "[TALK_L メイド]……。\nそうですか…。",
+    "en": "[TALK_L Maid]...\nI see...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 95,
+    "jp": "[TALK_L メイド]…わかりました。\nすぐに思い出されるとは思いますが\n改めてご説明させていただきます。",
+    "en": "[TALK_L Maid]...Very well.\nI am sure your memories will return shortly,\nbut allow me to explain once more.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 96,
+    "jp": "[TALK_L メイド]ここはねんどろいどの笑顔が集う館\n[COL SYS_NAM]『ねんどろの館』[COL SYS_DEF]でございます。",
+    "en": "[TALK_L Maid]This is the mansion where Nendoroid smiles gather--\n[COL SYS_NAM]\"Nendoro Mansion\"[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 97,
+    "jp": "[TALK_L メイド]私は、この館にて“皆様”の身の回りの\nお世話をさせていただく、\nメイドでございます。",
+    "en": "[TALK_L Maid]I am the Maid who looks after\n\"everyone\" staying in this mansion.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 98,
+    "jp": "[TALK_L メイド]……?\n“皆様”とは誰か、でございますか?",
+    "en": "[TALK_L Maid]...?\nWho do I mean by \"everyone,\" you ask?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 99,
+    "jp": "[TALK_L メイド]それはこの館に呼ばれ、共に行動する\n心優しいすべての方々でございます。",
+    "en": "[TALK_L Maid]All the kind-hearted souls who are called\nto this mansion to journey together.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 100,
+    "jp": "[TALK_L メイド]いずれ時が来れば他の方々も\nこの館にいらっしゃると思います。\nここは、そういう場所でございますから…。\n",
+    "en": "[TALK_L Maid]When the time comes, I believe others\nwill arrive at this mansion as well.\nAfter all, that is the kind of place this is...\n",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main00.kpd::ch00_gakkou_main00/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 101,
+    "jp": "[TALK 生徒たち]きゃ～～～～～～～～～～～～っ!!!!!",
+    "en": "[TALK Students]KYAAAAAAAAAAAA!!!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 102,
+    "jp": "[TALK ブラック★ロックシューター]え!?\n何、今の悲鳴?",
+    "en": "[TALK Black★Rock Shooter]Huh!?\nWhat was that scream?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 103,
+    "jp": "[TALK 生徒]ここにいると危ないよ!\n襲われないうちに、\n早く逃げた方がいいわ!",
+    "en": "[TALK Student]It's dangerous here!\nYou'd better run before\nyou get attacked!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 104,
+    "jp": "[TALK ブラック★ロックシューター]襲われるって、何があったの?",
+    "en": "[TALK Black★Rock Shooter]Attacked? What happened?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 105,
+    "jp": "[TALK 生徒]突然暴れだした人がいるの!\n誰彼構わず襲いかかってきて、\nすごく怖いのよ!",
+    "en": "[TALK Student]Someone suddenly went on a rampage!\nThey're attacking everyone in sight!\nIt's terrifying!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 106,
+    "jp": "[TALK 生徒]しかも人だけじゃなく\n見たこともない生き物も暴れているの!",
+    "en": "[TALK Student]And it's not just people--\ncreatures I've never seen before are running wild too!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 107,
+    "jp": "[TALK 生徒]巻き込まれたら大変よ!\nさあ、逃げましょ!　早く!",
+    "en": "[TALK Student]You don't want to get caught up in this!\nCome on, let's run! Hurry!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 108,
+    "jp": "[TALK ブラック★ロックシューター]突然襲いかかってきたって、\nさっきの人たちみたいだな……。",
+    "en": "[TALK Black★Rock Shooter]Suddenly attacking people...\nJust like those students earlier...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 109,
+    "jp": "[TALK ブラック★ロックシューター]もしかして、これも学園の怪奇現象に\n何か関係があるのかも……。",
+    "en": "[TALK Black★Rock Shooter]Maybe this is connected to the\nacademy's strange happenings too...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 110,
+    "jp": "[TALK ブラック★ロックシューター]さっきの人と同じなら、\nやっつければ正気に戻るはず……。",
+    "en": "[TALK Black★Rock Shooter]If it's the same as before,\ndefeating them should bring them back to their senses...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 111,
+    "jp": "[TALK ブラック★ロックシューター]よーし……。\n怪しい人を探すついでに、\n暴れだした人のことも調べてみよう!",
+    "en": "[TALK Black★Rock Shooter]All right...\nWhile I look for that shady figure,\nI'll check out the rampaging students too!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 112,
+    "jp": "[TALK 生徒]なんだろう?　この落書き…?\n誰が描いたんだろう?",
+    "en": "[TALK Student]What is this graffiti...?\nWho drew it?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 113,
+    "jp": "[TALK 生徒]あれ?　先生じゃなかった。\nごめんね。",
+    "en": "[TALK Student]Huh? You're not a teacher.\nOops, sorry!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s001.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 114,
+    "jp": "[TALK 生徒]今日はなにしようかなー。\n勉強もいいけど、運動もしたいなー。",
+    "en": "[TALK Student]What should I do today?\nStudying is fine, but I feel like getting some exercise too.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s004.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+      "pkdata/script/main_scenario/ch04_nendoworld_main00.kpd::ch04_nendoworld_main00/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 115,
+    "jp": "[TALK 生徒]なにかおもしろい事おこらないかなー。\nたとえば、怪しい事件とか…!",
+    "en": "[TALK Student]I wish something exciting would happen...\nLike a mysterious incident or something!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s004.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+      "pkdata/script/main_scenario/ch04_nendoworld_main00.kpd::ch04_nendoworld_main00/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 116,
+    "jp": "[TALK 生徒]気持ちが高ぶると、身体にそれが表れるよね!\nなんかこう…。力があふれてくる感じ!!!",
+    "en": "[TALK Student]When you get really pumped up, it shows in your body, right?\nLike... power just overflowing from inside!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s004.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s004.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 117,
+    "jp": "[TALK 生徒]え?　言ってる意味がわかんない?\n要するに、気持ちで強くなれるってことだよ!",
+    "en": "[TALK Student]Huh? You don't know what I mean?\nBasically, your spirit can make you stronger!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s004.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s004.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 118,
+    "jp": "[TALK 生徒]よいこは定規を振りまわしたらいけないんだよ?\nなんだか…そんな人がいるけど…。\n危ないんだからねっ!",
+    "en": "[TALK Student]Good kids shouldn't swing rulers around, okay?\nThough... someone here is doing just that...\nIt's super dangerous!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s004.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s004.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 119,
+    "jp": "[TALK 生徒][COL SYS_NAM]魅力[COL SYS_DEF]が高ければ高いほど、\n[COL SYS_NAM]パフォーマンス技[COL SYS_DEF]の威力が強くなるんだってー。\n[COL SYS_NAM]ぱふぉーまー[COL SYS_DEF]にとって、すごく大事な能力だね!!",
+    "en": "[TALK Student]I heard the higher your [COL SYS_NAM]Charm[COL SYS_DEF] is,\nthe stronger your [COL SYS_NAM]Performance skills[COL SYS_DEF] become!\nThat's a super important stat for a [COL SYS_NAM]Performer[COL SYS_DEF]!!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s004.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s004.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 120,
+    "jp": "[TALK 生徒]なんだか、怖い雰囲気の人が、\nこの教室の中に入っていったけど…。",
+    "en": "[TALK Student]Someone with a really scary aura\njust went into this classroom...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 121,
+    "jp": "[TALK 生徒]目を合わせたら、なにかされそうな雰囲気だったよぉ。\n怖いなぁ。",
+    "en": "[TALK Student]I felt like something awful would happen if we made eye contact.\nSo scary...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 122,
+    "jp": "[TALK ハルヒ]なんなのよ、もう!\nあ～～～、ムシャクシャしてきた!!",
+    "en": "[TALK Haruhi]What is with this!?\nUghhh, I'm getting so ticked off!!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s005.lbn"
+    ]
+  },
+  {
+    "id": 123,
+    "jp": "[TALK ブラック★ロックシューター]あそこにも暴れている生徒が!\n何とかしないと!",
+    "en": "[TALK Black★Rock Shooter]There's another rampaging student over there!\nI have to do something!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s005.lbn"
+    ]
+  },
+  {
+    "id": 124,
+    "jp": "[COL SYS_CHR]ハルヒ[COL SYS_DEF]が仲間になった!",
+    "en": "[COL SYS_CHR]Haruhi[COL SYS_DEF] joined the party!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s005.lbn"
+    ]
+  },
+  {
+    "id": 125,
+    "jp": "[TALK 生徒]今日の運勢は最悪って\nわたしの第六感がささやいてるわ…！",
+    "en": "[TALK Student]My sixth sense is whispering to me\nthat my luck today is the absolute worst...!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s006.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+      "pkdata/script/main_scenario/ch04_nendoworld_main00.kpd::ch04_nendoworld_main00/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 126,
+    "jp": "[TALK 生徒]この子、さっき階段でコケちゃったんだって。\n運が悪いというより、ドジなだけじゃ…。",
+    "en": "[TALK Student]She tripped on the stairs just a minute ago.\nThat sounds more like being clumsy than unlucky...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s006.lbn",
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+      "pkdata/script/main_scenario/ch04_nendoworld_main00.kpd::ch04_nendoworld_main00/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 127,
+    "jp": "[TALK ブラック★ロックシューター]あれ……?\nあの人、何をやっているんだろう?",
+    "en": "[TALK Black★Rock Shooter]Huh...?\nWhat is that person doing?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 128,
+    "jp": "[TALK ハルヒ]何じゃないわよ!\nほら、よく見て!",
+    "en": "[TALK Haruhi]\"What\"? Open your eyes!\nLook closely!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 129,
+    "jp": "[TALK ブラック★ロックシューター]あ!!!\n落書きしてる!\n犯人はあの人だったのか!?",
+    "en": "[TALK Black★Rock Shooter]Ah!!!\nShe's drawing graffiti!\nWas she the culprit all along!?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 130,
+    "jp": "[TALK アルフ]あれ……?\n消えない……!",
+    "en": "[TALK Arf]Huh...?\nIt won't come off...!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 131,
+    "jp": "[TALK ハルヒ]消えないって……。\nチカラが足りないんじゃないの?\n油性ペンだって気合いで消せるじゃない!",
+    "en": "[TALK Haruhi]Won't come off...?\nYou're just not scrubbing hard enough!\nEven permanent marker comes off with enough guts!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 132,
+    "jp": "[TALK アルフ]やってるよ!\nでも、ダメだ。\n全然消えやしないよ……!",
+    "en": "[TALK Arf]I'm trying!\nNo good, though.\nIt's not budging at all...!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 133,
+    "jp": "[TALK ブラック★ロックシューター]描いた本人にも消せないなんて……。\nこの落書き自体に、何か\n仕掛けがあるのかも……",
+    "en": "[TALK Black★Rock Shooter]Even the person who drew it can't erase it...\nMaybe there's some kind of trick\nto the graffiti itself...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 134,
+    "jp": "[TALK ハルヒ]落書き自体にって……。\nそもそも何なの、この落書き?",
+    "en": "[TALK Haruhi]To the graffiti itself...?\nWait, what even is this doodle anyway?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 135,
+    "jp": "[TALK アルフ]わからない……。たしか、見たことない生き物を見て、\nそいつに話しかけた後、なんだか無性に\nあの絵が描きたくなったんだよ……",
+    "en": "[TALK Arf]I don't know... I saw a strange creature I'd never met, and after talking to it, I got a sudden urge to draw that picture...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 136,
+    "jp": "[TALK ブラック★ロックシューター]見たことのない生き物……?\nもしかして、わたしが目撃した\n怪しい影と同じかも……",
+    "en": "[TALK Black★Rock Shooter]A creature you've never seen before...?\nMaybe it's the same suspicious shadow\nI spotted earlier...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 137,
+    "jp": "[TALK ハルヒ]それって……、その生き物が人を操って、\nそこら中に変な落書きをさせてるってこと?",
+    "en": "[TALK Haruhi]Wait... so that creature is mind-controlling people\ninto drawing weird graffiti all over the place?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 138,
+    "jp": "[TALK ハルヒ]うん!　いいわね!\n面白くなってきたわ～～～!",
+    "en": "[TALK Haruhi]Yes! I love it!\nNow things are getting interesting~!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 139,
+    "jp": "[TALK アルフ]面白くなんかないよ!　あたしが落書きをしたのが、\n本当にあの生き物の仕業だったら、\n野放しにはできないよ!",
+    "en": "[TALK Arf]This isn't funny! If that creature really\nmade me draw graffiti,\nwe can't just let it run loose!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 140,
+    "jp": "[TALK ブラック★ロックシューター]そうね。\n一刻も早く捕まえなきゃ。",
+    "en": "[TALK Black★Rock Shooter]You're right.\nWe need to catch it as soon as possible.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 141,
+    "jp": "[TALK アルフ]一緒に捕まえてくれるっていうのかい?\nありがとう!\nあたしは[COL SYS_CHR]アルフ[COL SYS_DEF]。よろしくね。",
+    "en": "[TALK Arf]You'll help me catch it?\nThanks!\nI'm [COL SYS_CHR]Arf[COL SYS_DEF]. Nice to meet you.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 142,
+    "jp": "[TALK ブラック★ロックシューター]わたしは[COL SYS_CHR]ブラック★ロックシューター[COL SYS_DEF]。\nこちらこそよろしく。",
+    "en": "[TALK Black★Rock Shooter]I'm [COL SYS_CHR]Black★Rock Shooter[COL SYS_DEF].\nNice to meet you too.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 143,
+    "jp": "[TALK ブラック★ロックシューター]もともと、学園に起きている\n怪奇現象の謎を探っていたところだから\n気にしないで。",
+    "en": "[TALK Black★Rock Shooter]I was already investigating the strange\nhappenings at the academy anyway,\nso don't worry about it.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 144,
+    "jp": "[TALK ハルヒ]そうよ!\nおかしな消えない落書きの謎も、\nこのあたしが解き明かしてみせるわ!",
+    "en": "[TALK Haruhi]That's right!\nI'll personally unravel the mystery\nof this weird un-erasable graffiti!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 145,
+    "jp": "[TALK アルフ]頼もしいね!\nじゃあ、行こうか!",
+    "en": "[TALK Arf]Now that's reassuring!\nAll right, let's go!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn"
+    ]
+  },
+  {
+    "id": 146,
+    "jp": "[COL SYS_CHR]アルフ[COL SYS_DEF]が仲間になった!",
+    "en": "[COL SYS_CHR]Arf[COL SYS_DEF] joined the party!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/st00_s007.lbn",
+      "pkdata/script/main_scenario/ch04_nendoworld_main00.kpd::ch04_nendoworld_main00/st00_s002.lbn"
+    ]
+  },
+  {
+    "id": 147,
+    "jp": "[TALK_L ハルヒ]これ以上暴れるつもりなら、\nこっちにだって考えがあるわよ!",
+    "en": "[TALK_L Haruhi]If you're going to keep rampaging,\nI've got a few ideas of my own, you know!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 148,
+    "jp": "[TALK_R ブラック★ロックシューター]え!?\nキミ、襲われてたのか!\nわたしはてっきり……",
+    "en": "[TALK_R Black★Rock Shooter]Huh!?\nYou were the one being attacked!\nI totally thought...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 149,
+    "jp": "[TALK_L ハルヒ]ん?　あなただれ?\n…こいつらの仲間なら容赦しないからね。",
+    "en": "[TALK_L Haruhi]Hm? Who are you?\n...If you're with them, I won't hold back.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 150,
+    "jp": "[TALK_R ブラック★ロックシューター]違う!\nわたしは、その……",
+    "en": "[TALK_R Black★Rock Shooter]No!\nI'm, uh...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 151,
+    "jp": "[TALK_L 生徒]うるさーーーーい!\nふたりまとめて、やっつけてやる!!!",
+    "en": "[TALK_L Student]SHUT UUUUP!\nI'll take both of you down at once!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 152,
+    "jp": "[TALK_R ブラック★ロックシューター](本当に暴れていたのは\n　あっちの生徒だったのか……!)",
+    "en": "[TALK_R Black★Rock Shooter](So the one actually rampaging\n was that student over there...!)",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 153,
+    "jp": "[TALK_L 生徒]あいたた～……!\nなんだか、ヒドイ目に遭ったような……",
+    "en": "[TALK_L Student]Owww...!\nI feel like I just went through something awful...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 154,
+    "jp": "[TALK_R ハルヒ]はぁ～～～……。何いってんの?\nあなたたちがみんなをヒドイ目に\n遭わせてたんじゃない。",
+    "en": "[TALK_R Haruhi]Sigh... What are you talking about?\nYou were the ones putting everyone else\nthrough something awful.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 155,
+    "jp": "[TALK_R ハルヒ]さぁ～～～、なんであんなことをしてたのか\nちゃんと説明してくれるわよね!",
+    "en": "[TALK_R Haruhi]Now come on, you're going to explain\nwhy you were doing all that, right?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 156,
+    "jp": "[TALK_L 生徒]せ、説明なんて……\nごめんなさーーーーーい!!!!!",
+    "en": "[TALK_L Student]E-Explain...?\nI'M SO SORRYYYYY!!!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 157,
+    "jp": "[TALK_R ハルヒ]あ! ちょ、待ちなさい!\nもうっ! 追いかけるわよ!\nって、えーっと……",
+    "en": "[TALK_R Haruhi]Hey! W-Wait up!\nGeez! Let's go after her!\nUh, wait, what was your name again...?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 158,
+    "jp": "[TALK_L ブラック★ロックシューター]わたしは[COL SYS_CHR]ブラック★ロックシューター[COL SYS_DEF]。\nキミは[COL SYS_CHR]涼宮ハルヒ[COL SYS_DEF]だっけ。",
+    "en": "[TALK_L Black★Rock Shooter]I'm [COL SYS_CHR]Black★Rock Shooter[COL SYS_DEF].\nAnd you're [COL SYS_CHR]Haruhi Suzumiya[COL SYS_DEF], right?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 159,
+    "jp": "[TALK_R ハルヒ]あれ?　あたし、名前教えたっけ?\nまぁいいわ。\nそれじゃ早速追いかけるわよ～～～!",
+    "en": "[TALK_R Haruhi]Huh? Did I tell you my name?\nOh well, never mind.\nCome on, let's chase after her~!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 160,
+    "jp": "[TALK_L ブラック★ロックシューター]その必要はないと思うよ。\n彼女たちは、自分たちが何をやっていたか\nわからないみたいなんだ。",
+    "en": "[TALK_L Black★Rock Shooter]I don't think there's any need.\nThey don't seem to remember\nwhat they were even doing.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 161,
+    "jp": "[TALK_R ハルヒ]っとっと。あ～～～、なに!?\nわからないって、どういうことなのよ?",
+    "en": "[TALK_R Haruhi]Whoa there. Uh, what!?\nWhat do you mean they don't remember?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 162,
+    "jp": "[TALK_L ブラック★ロックシューター]言葉通りの意味だよ。彼女たちは、\n自分たちがどうして暴れていたのか、\nわからないみたいなんだ。",
+    "en": "[TALK_L Black★Rock Shooter]Exactly what it sounds like.\nThey don't seem to know why\nthey started rampaging in the first place.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 163,
+    "jp": "[TALK_R ハルヒ]ふ～ん……。\nでも、暴れだした原因が何かあるはず……",
+    "en": "[TALK_R Haruhi]Hmm...\nStill, there has to be some cause\nmaking them go berserk...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 164,
+    "jp": "[TALK_L ブラック★ロックシューター]恐らく……。\nそれを突き止められればと思って、\n学園を調べているんだけど……。",
+    "en": "[TALK_L Black★Rock Shooter]Probably...\nI've been investigating the academy\nhoping to track it down...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 165,
+    "jp": "[TALK_R ハルヒ]うん!　いいわね、面白そうじゃない!\nあたしがその謎を必ず\n暴き出してみせるわ!",
+    "en": "[TALK_R Haruhi]Yeah! Sounds great, super intriguing!\nI'll definitely expose whatever's\nbehind this mystery!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 166,
+    "jp": "[TALK_L ブラック★ロックシューター]それって……、\nわたしに協力してくれるってこと?",
+    "en": "[TALK_L Black★Rock Shooter]Does that mean...\nyou're going to help me?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 167,
+    "jp": "[TALK_R ハルヒ]あたりまえでしょ!\nこんな面白そうなこと、首を突っ込まなきゃ\n損するわ!",
+    "en": "[TALK_R Haruhi]Of course!\nI'd be crazy not to stick my nose\ninto something this interesting!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 168,
+    "jp": "[TALK_R ハルヒ]さあ、行くわよ～～～!",
+    "en": "[TALK_R Haruhi]Come on, let's go~!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 169,
+    "jp": "[TALK_L ブラック★ロックシューター]え!?\nあ……。\nはい……。",
+    "en": "[TALK_L Black★Rock Shooter]Huh!?\nOh...\nOkay...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 170,
+    "jp": "[TALK_R ハルヒ]ちょっとそこ!\nそんなおかしな落書きなんかして\nどういうつもり!?",
+    "en": "[TALK_R Haruhi]Hey, you there!\nWhat's the big idea drawing\nthat weird graffiti!?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 171,
+    "jp": "[TALK_L アルフ]なんだって……?\n今のは聞き捨てならないねぇ……",
+    "en": "[TALK_L Arf]What was that...?\nI can't just let that slide...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 172,
+    "jp": "[TALK_L アルフ]この絵のどこが、\nおかしな落書きだっていうんだい!",
+    "en": "[TALK_L Arf]What part of this masterpiece\nlooks like \"weird graffiti\" to you!?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 173,
+    "jp": "[TALK_R ブラック★ロックシューター]どこって、全体的に。",
+    "en": "[TALK_R Black★Rock Shooter]Which part? Pretty much all of it.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 174,
+    "jp": "[TALK_L アルフ]それに、描くのをやめろだって?\nそんなの、聞けるわけないじゃないか!",
+    "en": "[TALK_L Arf]And you're telling me to stop drawing?\nLike I'd ever listen to that!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 175,
+    "jp": "[TALK_R ハルヒ]はぁ～～～……。\n話にならないわ。",
+    "en": "[TALK_R Haruhi]Sigh...\nThere's no reasoning with her.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 176,
+    "jp": "[TALK_L アルフ]ムカつく奴らだね!\nあたしの邪魔をするんなら、\nこの場で倒してやるだけのことさ!",
+    "en": "[TALK_L Arf]You guys are really ticking me off!\nIf you're gonna get in my way,\nI'll just beat you right here!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 177,
+    "jp": "[TALK_R ハルヒ]面白いわ!\n受けて立ってあげる!",
+    "en": "[TALK_R Haruhi]Bring it on!\nI accept your challenge!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 178,
+    "jp": "[TALK_R ブラック★ロックシューター]こうなったら、仕方ないか!",
+    "en": "[TALK_R Black★Rock Shooter]Guess we don't have a choice!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 179,
+    "jp": "[TALK_L アルフ]あちゃー!\nあたしとしたことが負けちまったよ。\nやるねぇ、あんたたち。",
+    "en": "[TALK_L Arf]Aw man!\nCan't believe I actually lost.\nYou guys are pretty good.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 180,
+    "jp": "[TALK_R ハルヒ]ふ～ん。意外に素直じゃない。\nだったら、そのおかしな落書きも、\n早く消してもらえないかしら。",
+    "en": "[TALK_R Haruhi]Hmm. Surprisingly honest.\nIn that case, could you hurry up\nand erase that weird graffiti?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 181,
+    "jp": "[TALK_L アルフ]落書き……?\nうわ!　なんだこれ?\nこんなヒドイ落書き、誰がしたんだよ!?",
+    "en": "[TALK_L Arf]Graffiti...?\nWhoa! What is this?\nWho drew this awful doodle!?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 182,
+    "jp": "[TALK_R ハルヒ]自分で描いたんじゃない!\n犯行現場を思いっきり目撃されてるのに、\nとぼける気!?",
+    "en": "[TALK_R Haruhi]You drew it yourself!\nWe caught you red-handed, and you're\nstill gonna play dumb!?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 183,
+    "jp": "[TALK_L アルフ]そうか……。\nこの落書き、あたしがしたんだ……",
+    "en": "[TALK_L Arf]Oh...\nI drew this graffiti...",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 184,
+    "jp": "[TALK_R ブラック★ロックシューター]もしかして、覚えてないの?\n自分が何をしていたか。",
+    "en": "[TALK_R Black★Rock Shooter]Don't you remember\nwhat you were doing?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 185,
+    "jp": "[TALK_L アルフ]なんていうか……、\n頭の中にモヤがかかった感じで……。\nそもそも、どうしてここにいるのか……",
+    "en": "[TALK_L Arf]How should I put it...\nMy head felt all foggy...\nWait, why am I even here in the first place...?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 186,
+    "jp": "[TALK_L アルフ]とにかく、こんなヒドイ落書き、\n早く消さないと!",
+    "en": "[TALK_L Arf]Anyway, I gotta erase this\nawful graffiti right now!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main01.kpd::ch00_gakkou_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 187,
+    "jp": "ここまでのお話をセーブしますか?",
+    "en": "Save your progress so far?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/after_clear.lbn",
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/after_clear.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 188,
+    "jp": "[TALK 生徒]なんだろう?　この落書き…?\n誰が書いたんだろう?",
+    "en": "[TALK Student]What is this graffiti...?\nWho wrote it?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 189,
+    "jp": "[TALK 生徒]あ…!　さっきの…!\nいえいえ♪　なんでもないですよ♪",
+    "en": "[TALK Student]Ah...! You're from earlier...!\nNo, no! It's nothing at all!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 190,
+    "jp": "[TALK 生徒]さっきの人…。\nあれ?　今は優しい雰囲気がでてるね。",
+    "en": "[TALK Student]That person from earlier...\nHuh? She has a really gentle aura now.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 191,
+    "jp": "[TALK 魔理沙]お!　どうだコレ。\n上手く描けてるだろ?\nそう褒めるなよ。",
+    "en": "[TALK Marisa]Hey! Check this out.\nPretty well drawn, huh?\nAw, stop with the compliments.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 192,
+    "jp": "[TALK ハルヒ]誰も褒めてないわよ。",
+    "en": "[TALK Haruhi]Nobody complimented you.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 193,
+    "jp": "[TALK ブラック★ロックシューター]というか、そんなところに落書きしちゃ\nダメだよ!",
+    "en": "[TALK Black★Rock Shooter]More importantly, you shouldn't be\ndrawing graffiti there!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 194,
+    "jp": "[TALK 魔理沙]なんだよ!\n私の落書きにケチつけるつもりなのか?\nいいぜ、相手になってやる!",
+    "en": "[TALK Marisa]What the heck!\nAre you dissing my graffiti?\nFine by me, I'll take you on!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 195,
+    "jp": "[TALK 魔理沙]なんだよ!　落書きするのがダメってだけで、\n私の絵を貶してたわけじゃないのか。\n最初っから言ってくれよ。",
+    "en": "[TALK Marisa]Oh, what! You just meant drawing graffiti\nis bad, not that my art sucks?\nYou should've said so from the start!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 196,
+    "jp": "[TALK アルフ]言ってたけど。",
+    "en": "[TALK Arf]We literally did.",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 197,
+    "jp": "[TALK 魔理沙]じゃあ、この落書きは消しとくぜ。\n悪かったな!",
+    "en": "[TALK Marisa]All right, I'll wipe this graffiti off then.\nMy bad!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 198,
+    "jp": "[TALK ブラック★ロックシューター]なんだったんだ、あの人……。",
+    "en": "[TALK Black★Rock Shooter]What was her deal...?",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 199,
+    "jp": "[TALK 生徒]あの落書きはみちゃだめって、\nわたしの第六感がささやいてるわ…!",
+    "en": "[TALK Student]My sixth sense is whispering to me\nnot to look at that graffiti...!",
+    "files": [
+      "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn"
+    ]
+  }
+]

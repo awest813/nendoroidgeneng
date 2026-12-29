@@ -1,0 +1,1623 @@
+[
+  {
+    "id": 400,
+    "jp": "[TALK ルイズ]なんですって!\nどこがマヌケなのよ!?",
+    "en": "[TALK Louise]What did you just say!?\nWhat's so foolish about it!?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 401,
+    "jp": "[TALK イリヤ]どちらかを選んでいれば、\n痛い目にあうのはひとりだけ。",
+    "en": "[TALK Illya]If you had chosen one of them,\nonly one person would have gotten hurt.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 402,
+    "jp": "[TALK イリヤ]その後に、仲間割れしたとしてもね。",
+    "en": "[TALK Illya]Even if you did end up turning on\neach other afterward.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 403,
+    "jp": "[TALK イリヤ]なのにあなたはよりにもよって、\n3人全員が痛い目にあう道を選んだのよ。\nこれがマヌケでなくてなんだって言うの?",
+    "en": "[TALK Illya]Instead, you actually chose the path\nwhere all three of you get hurt.\nIf that's not foolish, what is?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 404,
+    "jp": "[TALK なのは]違うよ。\n[COL SYS_CHR]ルイズ[COL SYS_DEF]ちゃんの答えは間違ってない!",
+    "en": "[TALK Nanoha]You're wrong.\n[COL SYS_CHR]Louise[COL SYS_DEF]-chan's answer isn't wrong at all!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 405,
+    "jp": "[TALK ミルヒ]そうです。\n痛い目にあうのは、私たちではありません!",
+    "en": "[TALK Millhi]That's right.\nWe aren't the ones who are\ngoing to get hurt!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 406,
+    "jp": "[TALK ルイズ]わたしたちが、み～んなまとめて\nやっつけてあげるんだから!",
+    "en": "[TALK Louise]We're going to beat you all up\ntogether!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 407,
+    "jp": "[COL SYS_CHR]ルイズ[COL SYS_DEF]は[COL SYS_NAM]エクスプロージョン[COL SYS_DEF]を覚えた!",
+    "en": "[COL SYS_CHR]Louise[COL SYS_DEF] learned [COL SYS_NAM]Explosion[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 408,
+    "jp": "[TALK ルイズ]どう、わたしたちの勝利よ!\nこれでわかったでしょ?\nわたしの答えが正しかったってこと!",
+    "en": "[TALK Louise]See? We win!\nNow you see my answer was\nthe right one all along!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 409,
+    "jp": "[TALK 狩人]答え……?\n何の話だっけ……?",
+    "en": "[TALK Hunter]Answer...?\nWhat are we talking about...?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 410,
+    "jp": "[TALK 狩人]あれ?\nどうしてわたし、こんなところに……?",
+    "en": "[TALK Hunter]Huh?\nWhy am I even here...?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 411,
+    "jp": "[TALK ルイズ]また覚えてないって展開なの?\n……はぁ。もういいわ。\nお疲れ様。",
+    "en": "[TALK Louise]Another \"I don't remember\" routine?\n...Sigh. Forget it.\nGood work, everyone.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 412,
+    "jp": "[TALK ミルヒ]今回のクイズも意地悪でしたね。\nドキドキしてしまいました……。",
+    "en": "[TALK Millhi]That quiz was pretty mean too.\nMy heart was pounding...",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 413,
+    "jp": "[TALK なのは]意地悪っていうか……。\nあんな問題を出すなんて、[COL SYS_CHR]イリヤ[COL SYS_DEF]ちゃん、\n何を考えているんだろう……?",
+    "en": "[TALK Nanoha]More than just mean...\nWhat is [COL SYS_CHR]Illya[COL SYS_DEF]-chan thinking,\ngiving us a question like that...?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 414,
+    "jp": "[TALK ルイズ]こうなったら、直接本人に\n聞き出すしかなさそうね……。\nそのためにも……",
+    "en": "[TALK Louise]At this point, we'll just have to ask\nher directly...\nAnd to do that...",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 415,
+    "jp": "[TALK なのは]みんなでゴールを目指そう!",
+    "en": "[TALK Nanoha]Let's aim for the goal together!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 416,
+    "jp": "[TALK ミルヒ]ですね!",
+    "en": "[TALK Millhi]Agreed!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 417,
+    "jp": "[TALK_R ルイズ]何よ?\nまたクイズ?",
+    "en": "[TALK_R Louise]What now?\nAnother quiz?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 418,
+    "jp": "[TALK_L 狩人][COL SYS_CHR]ミルヒオーレ[COL SYS_DEF]さん。\n話があります。\nちょっとこっちへ。",
+    "en": "[TALK_L Hunter][COL SYS_CHR]Millhiore[COL SYS_DEF]-san.\nI need to talk to you.\nCome over here for a second.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 419,
+    "jp": "[TALK_R ミルヒ]私ですか?\nなんでしょう?",
+    "en": "[TALK_R Millhi]Me?\nWhat is it?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 420,
+    "jp": "[TALK_L 狩人]知らないでしょうが、あのふたり、\n陰であなたの悪口を言っていますよ。",
+    "en": "[TALK_L Hunter]You might not know this, but those two\nhave been talking trash behind your back.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 421,
+    "jp": "[TALK_R ミルヒ]な、なんですって!?",
+    "en": "[TALK_R Millhi]Wh-What did you say!?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 422,
+    "jp": "[TALK_L 狩人]犬みたいな耳とか尻尾が生えてて\nなんかヘン、とか。\n犬なのに偉そうにしすぎ、とか。\n散々ですよ。",
+    "en": "[TALK_L Hunter]Saying your dog ears and tail look weird,\nand that you act way too high and mighty\nfor a dog...\nThey said some really awful things.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 423,
+    "jp": "[TALK_R ミルヒ]そんな……!\nなんということを……!",
+    "en": "[TALK_R Millhi]No way...!\nHow could they...!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 424,
+    "jp": "[TALK_R ミルヒ]ヒドイです……!\n私、許せません……!",
+    "en": "[TALK_R Millhi]That's horrible...!\nI can't forgive this...!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 425,
+    "jp": "[TALK_L なのは]ど、どうしたの、[COL SYS_CHR]ミルヒ[COL SYS_DEF]ちゃん?",
+    "en": "[TALK_L Nanoha]Wh-What's wrong, [COL SYS_CHR]Millhi[COL SYS_DEF]-chan?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 426,
+    "jp": "[TALK_R ミルヒ]おふたりが、私の悪口を言っていると、\nこの方から伺いました。\nだから、私、腹が立って……!",
+    "en": "[TALK_R Millhi]This person just told me that you two\nwere talking badly about me behind my back.\nAnd it made me so angry...!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 427,
+    "jp": "[TALK_L ルイズ]あなたの悪口ですって!?\nどうしてわたしたちが、そんなこと……!",
+    "en": "[TALK_L Louise]Talking badly about you!?\nWhy on earth would we do that...!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 428,
+    "jp": "[TALK_R ミルヒ]ヒドイです……!\n絶対に許せません……!",
+    "en": "[TALK_R Millhi]It's unforgivable...!\nI will NEVER forgive...",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 429,
+    "jp": "[TALK_R ミルヒ]そんなことを言う、\nこの方たちが!!!",
+    "en": "[TALK_R Millhi]...these people for saying\nsuch terrible things!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 430,
+    "jp": "[TALK_L ルイズ]よかった。\nわたしたちに怒ってたんじゃないのね。",
+    "en": "[TALK_L Louise]Phew.\nSo you aren't mad at us after all.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 431,
+    "jp": "[TALK_L イリヤ][COL SYS_CHR]ミルヒオーレ[COL SYS_DEF]。あなたは素直な人だと\n思っていたのだけれど、悪口のこと、\nどうして信じなかったのかしら?",
+    "en": "[TALK_L Illya][COL SYS_CHR]Millhiore[COL SYS_DEF]. I thought you were\nsuch an honest, trusting girl. Why didn't\nyou believe they were badmouthing you?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 432,
+    "jp": "[TALK_L イリヤ]ふたりのことを信じていたから?\n自分の悪口なんか言うはずがないと\n思ったのかしら?",
+    "en": "[TALK_L Illya]Because you trust them?\nYou thought they could never say\nanything bad about you?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 433,
+    "jp": "[TALK_R ミルヒ]いいえ……。\n私は完璧ではありません。\n嫌いに思われているところがあっても\n不思議ではないと思います。",
+    "en": "[TALK_R Millhi]No...\nI'm not perfect.\nIt wouldn't surprise me if there were\nthings about me people didn't like.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 434,
+    "jp": "[TALK_R ミルヒ]ですが……。\n[COL SYS_CHR]なのは[COL SYS_DEF]さんも、[COL SYS_CHR]ルイズ[COL SYS_DEF]さんも、\n陰で悪口を言うような人では\n絶対にありません!",
+    "en": "[TALK_R Millhi]However...\nNeither [COL SYS_CHR]Nanoha[COL SYS_DEF]-san nor [COL SYS_CHR]Louise[COL SYS_DEF]-san\nwould EVER speak ill of someone\nbehind their back!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 435,
+    "jp": "[TALK_R ミルヒ]ですから、この方の仰ったことは\nウソです!",
+    "en": "[TALK_R Millhi]Therefore, what this person said\nis a complete lie!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 436,
+    "jp": "[TALK_L イリヤ]なるほどね……。\nで、自分を騙そうとしたことに\n腹を立てたというわけね。",
+    "en": "[TALK_L Illya]I see...\nSo you got angry because\nthey tried to trick you.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 437,
+    "jp": "[TALK_R ミルヒ]違います。\n私の悪口を言っただなんて、\n[COL SYS_CHR]なのは[COL SYS_DEF]さんと[COL SYS_CHR]ルイズ[COL SYS_DEF]さんを貶めるウソに\n腹を立てたのです!",
+    "en": "[TALK_R Millhi]No!\nI'm angry because they told a lie\nthat slandered [COL SYS_CHR]Nanoha[COL SYS_DEF]-san and [COL SYS_CHR]Louise[COL SYS_DEF]-san!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 438,
+    "jp": "[TALK_R なのは][COL SYS_CHR]ミルヒ[COL SYS_DEF]ちゃん……!\nわたしたちのために……!",
+    "en": "[TALK_R Nanoha][COL SYS_CHR]Millhi[COL SYS_DEF]-chan...!\nFor our sake...!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 439,
+    "jp": "[TALK_L イリヤ]本当に仲間想いなのね……。\n虫唾が走るわ。",
+    "en": "[TALK_L Illya]How touching, caring so much\nabout your friends...\nIt makes me sick.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 440,
+    "jp": "[TALK_R ミルヒ][COL SYS_CHR]イリヤ[COL SYS_DEF]さん……!",
+    "en": "[TALK_R Millhi][COL SYS_CHR]Illya[COL SYS_DEF]-san...!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 441,
+    "jp": "[TALK_R ルイズ]ちょっと!　ヒドイことをされたのは\nわたしたちの方でしょ?\nどうしてあんたが怒るのよ!",
+    "en": "[TALK_R Louise]Hey! We're the ones who got\ntreated terribly here!\nWhy are YOU the one getting mad?!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 442,
+    "jp": "[TALK_L イリヤ]そうだったわ。\nお詫びにスッキリさせてあげる。\n存分に暴れなさい。",
+    "en": "[TALK_L Illya]Oh, right.\nTo apologize, I'll let you blow off some steam.\nGo wild to your heart's content.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 443,
+    "jp": "[TALK_R ミルヒ]私たちの勝ちです!\nさあ、酷いウソをついたこと、\n謝ってください!",
+    "en": "[TALK_R Millhi]We win!\nNow, please apologize for telling\nsuch a horrible lie!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 444,
+    "jp": "[TALK_L 狩人]え?　あの……?\nウソって……?",
+    "en": "[TALK_L Hunter]Huh? Um...?\nWhat lie...?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 445,
+    "jp": "[TALK_R ルイズ]知らばっくれるつもり?\nまだ反省してないのなら、\nもっとお仕置きしちゃうんだから!",
+    "en": "[TALK_R Louise]Playing dumb now?\nIf you still haven't learned your lesson,\nI'll give you even more punishment!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 446,
+    "jp": "[TALK_L 狩人]わあ!　ごめんなさい!\nよくわからないけど、\n勘弁してください～!!!",
+    "en": "[TALK_L Hunter]Whoa! I'm sorry!\nI don't really know what's going on,\nbut please forgive me~!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 447,
+    "jp": "[TALK_L なのは]う～ん……。\nやっぱりこのゲーム、\n何かヘンじゃないかな……?",
+    "en": "[TALK_L Nanoha]Hmm...\nDon't you think there's something\nreally weird about this game...?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 448,
+    "jp": "[TALK_R ミルヒ]ヘン、と言いますと?",
+    "en": "[TALK_R Millhi]Weird, how?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 449,
+    "jp": "[TALK_L なのは]上手く説明できないんだけど……。\n3人で協力して試練をクリアしていく\nゲームなのに、なんだかわたしたちを\nケンカさせようとしてるみたいで……。",
+    "en": "[TALK_L Nanoha]It's hard to explain, but...\nIt's supposed to be a co-op game for three,\nyet it feels like it's trying to\nmake us fight each other...",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 450,
+    "jp": "[TALK_R ルイズ]前のクイズもそんな感じだったわね。",
+    "en": "[TALK_R Louise]The last quiz felt like that too.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 451,
+    "jp": "[TALK_R ミルヒ]言われてみれば、確かに……。\nでは、3人で協力して、\nケンカをしないようにする試練じゃ\nないでしょうか?",
+    "en": "[TALK_R Millhi]Now that you mention it...\nMaybe the trial itself is about\nworking together so we DON'T fight?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 452,
+    "jp": "[TALK_L なのは]なるほど!\nきっとそうだよ!",
+    "en": "[TALK_L Nanoha]Oh! I get it!\nThat must be it!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 453,
+    "jp": "[TALK_R ルイズ]どこまでも前向きね……。\nま、ゴールに着けば、色々わかるかも\nしれないし、とりあえず行きましょうか。",
+    "en": "[TALK_R Louise]Always the optimists...\nWell, maybe things will make sense\nonce we reach the goal. Let's keep going.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 454,
+    "jp": "[TALK_L なのは]うん!",
+    "en": "[TALK_L Nanoha]Yeah!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 455,
+    "jp": "[TALK ミルヒ]勝ちましたわ!\n私たちの優勝です!",
+    "en": "[TALK Millhi]We won!\nWe're the champions!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 456,
+    "jp": "[TALK なのは]今度こそ本当にやったね!\n[COL SYS_CHR]ミルヒ[COL SYS_DEF]ちゃん、[COL SYS_CHR]ルイズ[COL SYS_DEF]ちゃん!",
+    "en": "[TALK Nanoha]We really did it this time!\n[COL SYS_CHR]Millhi[COL SYS_DEF]-chan, [COL SYS_CHR]Louise[COL SYS_DEF]-chan!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 457,
+    "jp": "[TALK イリヤ]くっ……!\nこれほどの強さとは……、\n少し侮っていたわ……!",
+    "en": "[TALK Illya]Guh...!\nTo think you were this strong...\nI underestimated you...!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 458,
+    "jp": "[TALK ???]チクショーッ!!!\n覚えてなさいよ!",
+    "en": "[TALK ???]Darn it all!!!\nYou'll pay for this!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 459,
+    "jp": "[TALK ???]今度会ったときは、\n絶対に泣かしてやるんだから!",
+    "en": "[TALK ???]Next time we meet,\nI'll definitely make you cry!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 460,
+    "jp": "[TALK ルイズ]イリヤから、何かが出てきたわよ!?\nちょっと、これ、どういうことなの!?",
+    "en": "[TALK Louise]Something just popped out of Illya!?\nHey, what is going on here!?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 461,
+    "jp": "[TALK なのは]お、おばけ!?\nどうしよう、[COL SYS_CHR]ミルヒ[COL SYS_DEF]ちゃん!?",
+    "en": "[TALK Nanoha]A-A ghost!?\nWhat do we do, [COL SYS_CHR]Millhi[COL SYS_DEF]-chan!?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 462,
+    "jp": "[TALK ミルヒ]え!?\nど、どうしたらいいんでしょう!\nお祓いとか?",
+    "en": "[TALK Millhi]Huh!?\nWh-What should we do!?\nAn exorcism?!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 463,
+    "jp": "[TALK ???]誰がおばけよ!!!\nわたしはエネルギー生命体!\n超常現象と一緒にしないで!",
+    "en": "[TALK ???]Who are you calling a ghost!!!\nI'm an energy lifeform!\nDon't lump me in with the supernatural!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 464,
+    "jp": "[TALK イリヤ]ま……、待ちな、さい……。\nわたしの体を、弄んで……!\n許さないん、だから……!",
+    "en": "[TALK Illya]W... Wait... right there...\nMessing with my body like that...!\nI'll never... forgive you...!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 465,
+    "jp": "[TALK なのは][COL SYS_CHR]イリヤ[COL SYS_DEF]ちゃん!\n大丈夫!?",
+    "en": "[TALK Nanoha][COL SYS_CHR]Illya[COL SYS_DEF]-chan!\nAre you okay!?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 466,
+    "jp": "[TALK イリヤ]あいつを……、\n逃さない……、で…………",
+    "en": "[TALK Illya]Don't... let that thing...\nget away......",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 467,
+    "jp": "[TALK ミルヒ][COL SYS_CHR]イリヤ[COL SYS_DEF]さん、しっかり!",
+    "en": "[TALK Millhi][COL SYS_CHR]Illya[COL SYS_DEF]-san, hang in there!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 468,
+    "jp": "[TALK ???]それじゃーねー!\nバイバ～イ!",
+    "en": "[TALK ???]See ya later!\nBye-byeee!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 469,
+    "jp": "[TALK ルイズ]ちょっと!?\n何が起こってるのよ!\n誰か説明しなさいよー!!!",
+    "en": "[TALK Louise]Hey!?\nWhat on earth is happening!?\nSomebody explain this to me!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 470,
+    "jp": "[TALK レミリア]貴方たち、勘違いしてるわね?",
+    "en": "[TALK Remilia]You three have the wrong idea, don't you?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 471,
+    "jp": "[TALK ミルヒ]えっと……。何のお話ですか?",
+    "en": "[TALK Millhi]Um... What do you mean?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 472,
+    "jp": "[TALK レミリア]高貴なる私が、楽しげな雰囲気に惹かれて\nついゲーム大会に参加してしまった、\nと思ってるでしょう?",
+    "en": "[TALK Remilia]You think the noble me was drawn in\nby the lively atmosphere and accidentally\njoined the game tournament, don't you?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 473,
+    "jp": "[TALK なのは]思ってないけど。",
+    "en": "[TALK Nanoha]We didn't think that at all.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 474,
+    "jp": "[TALK レミリア]その誤解を解くためには、\n戦わなくちゃならないようね。",
+    "en": "[TALK Remilia]It seems we must fight\nto clear up this misunderstanding.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 475,
+    "jp": "[TALK ルイズ]どうしてそうなるの!?",
+    "en": "[TALK Louise]How do you even jump to that conclusion!?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 476,
+    "jp": "[TALK レミリア]多少はできるようね。",
+    "en": "[TALK Remilia]Not bad at all.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 477,
+    "jp": "[TALK レミリア]でも、勘違いしないで。\n私がここで遊んでいたら、\n貴方たちがゲーム大会を始めたんだから。",
+    "en": "[TALK Remilia]Still, don't misunderstand.\nI was simply playing here first,\nand you lot went and started a tournament.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 478,
+    "jp": "[TALK ミルヒ]そうなんですか?",
+    "en": "[TALK Millhi]Oh, is that so?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 479,
+    "jp": "[TALK レミリア]今回は許してあげるけど、\n今度は他所で遊びなさいよ。",
+    "en": "[TALK Remilia]I'll let it slide this time,\nbut next time go play somewhere else.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 480,
+    "jp": "[TALK なのは]い、行っちゃったね……?",
+    "en": "[TALK Nanoha]Sh-She left...?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 481,
+    "jp": "[TALK ルイズ]なんだったのよ、今の!?",
+    "en": "[TALK Louise]What in the world was that about!?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 482,
+    "jp": "[TALK_L イリヤ]おめでとう!\nここがゴールよ。\n3人揃って辿りつけたのは、\nあなたたちが初めてだわ。",
+    "en": "[TALK_L Illya]Congratulations!\nThis is the goal.\nYou're the first team to make it here\nwith all three members intact.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 483,
+    "jp": "[TALK_R ミルヒ]ということは、\n私たちが一番ということですか!",
+    "en": "[TALK_R Millhi]Does that mean\nwe're in first place?!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 484,
+    "jp": "[TALK_R なのは]やったね、[COL SYS_CHR]ミルヒ[COL SYS_DEF]ちゃん、[COL SYS_CHR]ルイズ[COL SYS_DEF]ちゃん!",
+    "en": "[TALK_R Nanoha]We did it, [COL SYS_CHR]Millhi[COL SYS_DEF]-chan, [COL SYS_CHR]Louise[COL SYS_DEF]-chan!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 485,
+    "jp": "[TALK_R ルイズ]わたしがいるんだし、当然よ!\n…じゃなくて、[COL SYS_CHR]イリヤ[COL SYS_DEF]に聞きたいことが\nあったんでしょ!",
+    "en": "[TALK_R Louise]With me on the team, obviously!\n...Wait, didn't we have something\nto ask [COL SYS_CHR]Illya[COL SYS_DEF]?!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 486,
+    "jp": "[TALK_R なのは]そうだった!\nあのね、[COL SYS_CHR]イリヤ[COL SYS_DEF]ちゃん……。\n実は……",
+    "en": "[TALK_R Nanoha]Oh, right!\nUm, [COL SYS_CHR]Illya[COL SYS_DEF]-chan...\nActually...",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 487,
+    "jp": "[TALK_L イリヤ]喜ぶのはまだ早いわ……。\nゲームはまだ終わってないもの。",
+    "en": "[TALK_L Illya]Don't celebrate just yet...\nThe game isn't over.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 488,
+    "jp": "[TALK_R ミルヒ]え!?\n先ほど、ここがゴールだと……。",
+    "en": "[TALK_R Millhi]Huh!?\nDidn't you just say this is the goal...?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 489,
+    "jp": "[TALK_L イリヤ]そう。ここがゴールよ。\nでも、ゴールをくぐることができるのは、\n3人のうちひとりだけ。",
+    "en": "[TALK_L Illya]Yes, this is the goal.\nHowever, only ONE of the three of you\nis allowed to cross it.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 490,
+    "jp": "[TALK_R なのは]ひとりだけ!?\nそんなルール、聞いてないよ!",
+    "en": "[TALK_R Nanoha]Only one!?\nNobody told us about that rule!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 491,
+    "jp": "[TALK_L イリヤ]そうよね。話してないもの。\nでも、ここにたどり着くまでの試練は全て、\nあなたたちの中から勝ち抜くひとりを\n選び出すものだった。",
+    "en": "[TALK_L Illya]Of course not. I never mentioned it.\nEvery trial leading up to here was meant\nto whittle you down and pick a single\nwinner from your team.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 492,
+    "jp": "[TALK_L イリヤ]それなのに、あなたたちは\n全ての試練を退け、\n3人でここにたどり着いてしまった……。\nじゃあ、ここで選ぶしかないじゃない。",
+    "en": "[TALK_L Illya]Yet you overcame every trial\nand made it here together as three...\nSo I guess we'll just have to decide here.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 493,
+    "jp": "[TALK_L イリヤ]勝ち残る、ひとりを。",
+    "en": "[TALK_L Illya]Who will be the sole survivor.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 494,
+    "jp": "[TALK_R ルイズ]勝ち残るって、何よ!?\nまたくだらないクイズでも出すつもり?",
+    "en": "[TALK_R Louise]Sole survivor? What are you talking about!?\nGonna throw another stupid quiz at us?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 495,
+    "jp": "[TALK_L イリヤ]もうゴール地点なんだし、\n単刀直入に言ってあげる。",
+    "en": "[TALK_L Illya]Since we're already at the goal,\nI'll put it bluntly.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 496,
+    "jp": "[TALK_L イリヤ]あなたたち、ここで戦いなさい!\n仲間同士、3人で!",
+    "en": "[TALK_L Illya]Fight each other right here!\nAll three of you, friends against friends!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 497,
+    "jp": "[TALK_R ミルヒ]戦う!?\nわたしたちが!?",
+    "en": "[TALK_R Millhi]Fight!?\nEach other!?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 498,
+    "jp": "[TALK_L イリヤ]そうよ!\nそして、勝ち残ったひとりを\n優勝だって認めてあげるわ!",
+    "en": "[TALK_L Illya]That's right!\nAnd whoever is left standing\nwill be crowned the champion!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 499,
+    "jp": "[TALK_R ルイズ]優勝って、何?",
+    "en": "[TALK_R Louise]What do you even mean, \"champion\"?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 500,
+    "jp": "[TALK_R なのは]どうして!?\n3人チームで登録したゲームなのに、\nどうして戦わなきゃならないの!?\nどうしてひとりを決めなきゃならないの!?",
+    "en": "[TALK_R Nanoha]Why!?\nWe signed up as a team of three,\nso why do we have to fight!?\nWhy does there have to be only one winner!?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 501,
+    "jp": "[TALK_L イリヤ]どうして……?\nそんなの、決まってるじゃない。\n見たいからよ。",
+    "en": "[TALK_L Illya]Why...?\nIsn't it obvious?\nBecause I want to see it.",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 502,
+    "jp": "[TALK_R ミルヒ]見たい?\n何をですか……?",
+    "en": "[TALK_R Millhi]See it?\nSee what...?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 503,
+    "jp": "[TALK_L イリヤ]仲良しぶって3人そろってここまで来た\nあなたたちが、争いあって、傷つけあって、\n悲しむ姿が見たいのよ!",
+    "en": "[TALK_L Illya]I want to see you three--who acted so buddy-buddy\nall the way here--fight, hurt each other,\nand fall into despair!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 504,
+    "jp": "[TALK_R ミルヒ]そ、そんな……!\nヒドイ……!",
+    "en": "[TALK_R Millhi]N-No way...!\nHow cruel...!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 505,
+    "jp": "[TALK_L イリヤ]そうそう。\nそんな顔がもっと見たいの。\nさあ、戦いなさい!\n最後のひとりになるまで!",
+    "en": "[TALK_L Illya]Yes, yes!\nShow me more faces like that!\nNow fight!\nUntil only one of you remains!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 506,
+    "jp": "[TALK_R ルイズ]お断りよ!\n折角ここまで3人で来たのに、\n誰が戦ったりするもんですか!",
+    "en": "[TALK_R Louise]No way!\nWe came all this way together as three!\nLike we'd ever fight each other!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 507,
+    "jp": "[TALK_R なのは]そうだね。\nゲーム大会は、みんなが笑顔になるために\n開かれるものだもの。",
+    "en": "[TALK_R Nanoha]That's right.\nGame tournaments are supposed to be\nheld to make everyone smile!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 508,
+    "jp": "[TALK_R ミルヒ]それなのに、私たちが悲しむ姿が\n見たいだなんて……。\nイリヤさん。あなたは間違ってます!",
+    "en": "[TALK_R Millhi]And yet you say you want to see\nus suffer and grieve...\nIllya-san, you're wrong!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 509,
+    "jp": "[TALK_L イリヤ]どこが?\nあなたたちの悲しむ顔をみて、\nわたしが笑顔になれるんだもの。\nとっても素敵なゲームじゃない。",
+    "en": "[TALK_L Illya]How am I wrong?\nSeeing your sad, miserable faces\nmakes ME smile.\nIsn't that a wonderful game?",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 510,
+    "jp": "[TALK_L イリヤ]文句があるなら、\nチカラずくで戦ってもらうまでよ。",
+    "en": "[TALK_L Illya]If you have a problem with it,\nI'll just force you to fight!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 511,
+    "jp": "[TALK_R ルイズ]望むところよ。\nあんたを倒して、わたしたち3人で\nこのゲーム大会をクリアしてみせるわ!",
+    "en": "[TALK_R Louise]Bring it on!\nWe'll beat you and clear this tournament\nall three of us together!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 512,
+    "jp": "[TALK_L イリヤ]面白い!\nその鼻っ柱をへし折ったら、\nどんな顔をするのか、見ものだわ!",
+    "en": "[TALK_L Illya]Interesting!\nI can't wait to see your face\nonce I crush that pride of yours!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 513,
+    "jp": "[TALK_R なのは]わたしたちは、絶対に負けない!",
+    "en": "[TALK_R Nanoha]We will never lose!",
+    "files": [
+      "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 514,
+    "jp": "[TALK ダンサー]私はさすらいのダンサー。\n近くにダンスホールができたから、\n知らせにきたわ。",
+    "en": "[TALK Dancer]I am a wandering dancer.\nA dance hall just opened nearby,\nso I came to let you know.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 515,
+    "jp": "“[COL SYS_NAM]ダンスモード[COL SYS_DEF]”について",
+    "en": "About \"[COL SYS_NAM]Dance Mode[COL SYS_DEF]\"",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 516,
+    "jp": "トップメニューから[COL SYS_NAM]ダンスモード[COL SYS_DEF]を\n選択できるようになりました。",
+    "en": "You can now select [COL SYS_NAM]Dance Mode[COL SYS_DEF]\nfrom the Top Menu.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 517,
+    "jp": "[COL SYS_NAM]ダンスモード[COL SYS_DEF]では、BGMに合わせて踊る\nねんどろいどを鑑賞する事ができます。",
+    "en": "In [COL SYS_NAM]Dance Mode[COL SYS_DEF], you can watch\nNendoroids dance along to the BGM.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 518,
+    "jp": "[TALK ダンサー]早速だけど…。\n説明を兼ねた、私のダンスを\n見てもらおうかしら。",
+    "en": "[TALK Dancer]Let's jump right in...\nAllow me to explain through the art\nof my dance!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 519,
+    "jp": "[TALK ダンサー]音楽に合わせてあなたは踊る…。\nみんなと踊れば、嗚呼楽し♪",
+    "en": "[TALK Dancer]Dance along to the music...\nDancing with everyone is pure joy~!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 520,
+    "jp": "[TALK ダンサー]音楽に合わせてあなたは踊る…。\n[COL SYS_NAM]ゴキゲン[COL SYS_DEF]高けりゃ、上手に踊れる♪",
+    "en": "[TALK Dancer]Dance along to the music...\nThe higher your [COL SYS_NAM]Mood[COL SYS_DEF], the better you dance~!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 521,
+    "jp": "[TALK ダンサー]音楽に合わせてあなたは踊る…。\n成績よければもらえる[COL SYS_NAM]景品[COL SYS_DEF]、\nそれはとても魅力的♪",
+    "en": "[TALK Dancer]Dance along to the music...\nScore well to earn wonderful [COL SYS_NAM]prizes[COL SYS_DEF],\noh how alluring~!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 522,
+    "jp": "[TALK ダンサー]音楽に合わせてあなたは踊る…。\n踊りが苦手なあなたでも、\nチャレンジするたび、みるみる上達♪",
+    "en": "[TALK Dancer]Dance along to the music...\nEven if you're bad at dancing,\nevery try makes you improve fast~!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 523,
+    "jp": "[TALK ダンサー]ふぅ…。\nそろそろ、お別れの時間ね\n次の所にいかなくちゃ。",
+    "en": "[TALK Dancer]Phew...\nTime for me to say goodbye.\nI must be off to the next place.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 524,
+    "jp": "[TALK ダンサー]私はさすらいのダンサー。\nダンスの素晴らしさを\n皆に伝えるのが我が使命…。",
+    "en": "[TALK Dancer]I am a wandering dancer.\nSpreading the wonder of dance to all\nis my solemn mission...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/after_clear.lbn"
+    ]
+  },
+  {
+    "id": 525,
+    "jp": "[TALK 原始人]ここ…洞窟…。\n暗いから、足元に注意しろ。",
+    "en": "[TALK Cavegirl]Here... cave...\nDark inside, watch your step.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s000.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 526,
+    "jp": "[TALK まゆり]トゥットゥルー♪\n見たことのないお友達を発見なのです!",
+    "en": "[TALK Mayuri]Tuturu~!\nI found a brand-new friend!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 527,
+    "jp": "[TALK まゆり]わたしはまゆしぃ☆。\nあなたはだぁれ?",
+    "en": "[TALK Mayuri]I'm Mayushii!*\nWho are you?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 528,
+    "jp": "[TALK まゆり]あ!\nおいでおいで～。",
+    "en": "[TALK Mayuri]Oh!\nCome here, come here~!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 529,
+    "jp": "[TALK デッドマスター]離れた方がいいわ。\nそいつは危険よ。",
+    "en": "[TALK Dead Master]You should stay back.\nThat thing is dangerous.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 530,
+    "jp": "[TALK まゆり]えぇ?　そうなの?\nまゆしぃビックリだよ～!",
+    "en": "[TALK Mayuri]Huh? Really?\nMayushii is shocked~!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 531,
+    "jp": "[TALK ???]チッ……!　何だお前?\nもう少しでシモベにできたのに、\n邪魔しやがって!",
+    "en": "[TALK ???]Tch...! Who the heck are you?\nI almost had her as my minion,\nand you had to go and ruin it!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 532,
+    "jp": "[TALK まゆり]喋った!\nあの子、いま喋ったよ!",
+    "en": "[TALK Mayuri]It talked!\nThat little guy just talked!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 533,
+    "jp": "[TALK ???]喋ったら悪いのか!\nバカにしやがって!\n痛い目にあわせてやる!",
+    "en": "[TALK ???]Got a problem with me talking!?\nQuit making fun of me!\nI'll teach you a lesson!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 534,
+    "jp": "[TALK まゆり]お、落ち着いて!\nバカになんか、してないよぉ～!",
+    "en": "[TALK Mayuri]C-Calm down!\nI wasn't making fun of you at all~!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 535,
+    "jp": "[TALK デッドマスター]話してわかる相手じゃないわ。\n私に任せて。",
+    "en": "[TALK Dead Master]There's no talking sense into this one.\nLeave it to me.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 536,
+    "jp": "[TALK まゆり]えと……。あなたは……?",
+    "en": "[TALK Mayuri]Um... Who are you...?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 537,
+    "jp": "[TALK デッドマスター]私は、[COL SYS_CHR]デッドマスター[COL SYS_DEF]。",
+    "en": "[TALK Dead Master]I am [COL SYS_CHR]Dead Master[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 538,
+    "jp": "[TALK ???]くそ～っ!\nおぼえてろよ～っ!!!",
+    "en": "[TALK ???]Damn it!\nYou'll remember this!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 539,
+    "jp": "[TALK デッドマスター]あなたの顔なんて、\n覚えていたくもないわ。",
+    "en": "[TALK Dead Master]I'd rather not remember\na face like yours.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 540,
+    "jp": "[TALK まゆり]あ、ありがとう、[COL SYS_CHR]デッドマスター[COL SYS_DEF]ちゃん。\nまゆしぃを助けてくれて。",
+    "en": "[TALK Mayuri]Th-Thank you, [COL SYS_CHR]Dead Master[COL SYS_DEF]-chan,\nfor saving Mayushii!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 541,
+    "jp": "[TALK まゆり]何かお礼をしなくっちゃ。\n何がいいかなぁ～?",
+    "en": "[TALK Mayuri]I have to repay you somehow!\nHmm, what would be good~?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 542,
+    "jp": "[TALK デッドマスター]お礼、ね……。\nじゃあ、少し付き合ってもらえると嬉しいかな。\nここである物を探しているの。",
+    "en": "[TALK Dead Master]Repay me, huh...\nWell, I'd appreciate it if you could\nkeep me company for a bit.\nI'm looking for something around here.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 543,
+    "jp": "[TALK まゆり]お安い御用だよ。\nある物って何?　大事な物なの?",
+    "en": "[TALK Mayuri]Easy peasy!\nWhat are you looking for? Is it important?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 544,
+    "jp": "[TALK デッドマスター]そうよ。すごく大事な物。\n説明は難しいけど、結構大きいし、\nすぐ見つかると思うわ。",
+    "en": "[TALK Dead Master]Yes. Very important.\nIt's hard to explain, but it's pretty big,\nso we should be able to find it right away.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 545,
+    "jp": "[TALK まゆり]わかった。\nじゃあ、一緒に探そう!",
+    "en": "[TALK Mayuri]Got it!\nThen let's look for it together!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 546,
+    "jp": "[TALK デッドマスター]ありがとう。\n頼りにしているわ。",
+    "en": "[TALK Dead Master]Thank you.\nI'm counting on you.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 547,
+    "jp": "[COL SYS_CHR]デッドマスター[COL SYS_DEF]が仲間になった!",
+    "en": "[COL SYS_CHR]Dead Master[COL SYS_DEF] joined the party!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s000.lbn",
+      "pkdata/script/main_scenario/ch04_nendoworld_main10.kpd::ch04_nendoworld_main10/st05_s001.lbn"
+    ]
+  },
+  {
+    "id": 548,
+    "jp": "[TALK 原始人]大きな岩が道を塞ぐ。\nその岩どかすの、おれらの仕事。",
+    "en": "[TALK Cavegirl]Big rock block path.\nMoving rock, our job.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s001.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s001.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 549,
+    "jp": "[TALK 原始人]この先、地下に行く階段ある。",
+    "en": "[TALK Cavegirl]Stairs going underground up ahead.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s001.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s001.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 550,
+    "jp": "[TALK 探検家]宝探しをしているんだが、\nそう簡単には見つからないな。",
+    "en": "[TALK Explorer]I'm treasure hunting,\nbut it's not that easy to find anything.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s002.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 551,
+    "jp": "[TALK 探検家]何か見つけたら、教えてくれよ!",
+    "en": "[TALK Explorer]Let me know if you find something!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s002.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 552,
+    "jp": "[TALK 探険家]ここも行き止まりか…。\n遭難しないように気をつけないとなー。",
+    "en": "[TALK Explorer]Another dead end...\nGotta be careful not to get lost in here.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s002.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s002.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s002.lbn"
+    ]
+  },
+  {
+    "id": 553,
+    "jp": "[TALK まゆり]大変!\nあの子たち、怖い生き物と一緒だよ!\n教えてあげなくちゃ!",
+    "en": "[TALK Mayuri]Oh no!\nThose girls are with a scary creature!\nWe have to warn them!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s003.lbn"
+    ]
+  },
+  {
+    "id": 554,
+    "jp": "[TALK まゆり]おぉ～い、みんなぁ～!\n危ないよ～!\n逃げてぇ～!",
+    "en": "[TALK Mayuri]Heeey, everyone~!\nIt's dangerous~!\nRun away~!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s003.lbn"
+    ]
+  },
+  {
+    "id": 555,
+    "jp": "[TALK]　　　　　　　　　[COL SYS_NAM]ねんどろ洞窟[COL SYS_DEF]",
+    "en": "[TALK]              [COL SYS_NAM]Nendoro Cave[COL SYS_DEF]",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 556,
+    "jp": "[TALK まゆり]うぅ～ん……。\nここにも何もないねぇ～……",
+    "en": "[TALK Mayuri]Hmm~...\nNothing over here either~...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 557,
+    "jp": "[TALK まゆり]こっちはどうかな～?",
+    "en": "[TALK Mayuri]How about over this way~?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 558,
+    "jp": "[TALK ぐま子]どうしたぐま?\n落とし物かぐま?\nぐま子も手伝うぐま!",
+    "en": "[TALK Gumako]What's wrong, guma?\nDid you drop something, guma?\nGumako will help too, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 559,
+    "jp": "[TALK まゆり]えっ?　違うよ～。\n落とし物じゃないよ。",
+    "en": "[TALK Mayuri]Huh? No~.\nI didn't drop anything.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 560,
+    "jp": "[TALK まゆり]まゆしぃは、探し物をしているのです。",
+    "en": "[TALK Mayuri]Mayushii is looking for something!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 561,
+    "jp": "[TALK ぐま子]何を探しているぐまか?",
+    "en": "[TALK Gumako]What are you looking for, guma?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 562,
+    "jp": "[TALK ぐま子]お花なら、ぐま子が持っているぐまよ。",
+    "en": "[TALK Gumako]If it's a flower, Gumako has one right here, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 563,
+    "jp": "[TALK まゆり]わあ。とっても綺麗なお花!\nまゆしぃは感激だよ～!\nでも、探しているのはお花じゃないのです。",
+    "en": "[TALK Mayuri]Whoa, what a pretty flower!\nMayushii is so moved~!\nBut I'm not looking for a flower.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 564,
+    "jp": "[TALK ぐま子]じゃあ、何ぐま?",
+    "en": "[TALK Gumako]Then what is it, guma?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 565,
+    "jp": "[TALK まゆり]実は、何を探しているのかは、\nまゆしぃも知らないんだ～。",
+    "en": "[TALK Mayuri]Actually, Mayushii doesn't even know\nwhat she's looking for~.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 566,
+    "jp": "[TALK ぐま子]知らないものを探しているのかぐま?\nそれはぐま子にもわからないぐま。",
+    "en": "[TALK Gumako]Looking for something you don't know, guma?\nEven Gumako can't figure that one out, guma.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 567,
+    "jp": "[TALK まゆり]少し前、この辺りでピカッて光と\nドーンって大きい音がしたんだ。",
+    "en": "[TALK Mayuri]A little while ago, there was a big FLASH\nof light and a loud BOOM right around here!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 568,
+    "jp": "[TALK まゆり]だから、それが何かを\nまゆしぃは探しているのです。",
+    "en": "[TALK Mayuri]So Mayushii is looking to see\nwhat that was!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 569,
+    "jp": "[TALK ぐま子]そうだったのかぐま!\nじゃあ、ぐま子も手伝うぐま!",
+    "en": "[TALK Gumako]So that's it, guma!\nThen Gumako will help look too, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 570,
+    "jp": "[TALK まゆり]本当～♪\nでも、[COL SYS_CHR]ぐま子[COL SYS_DEF]ちゃんは、何か用事が\nあったんじゃないのかな?",
+    "en": "[TALK Mayuri]Really~?\nWait, didn't [COL SYS_CHR]Gumako[COL SYS_DEF]-chan have\nsomething else she needed to do?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 571,
+    "jp": "[TALK ぐま子]ああっ!　そうだったぐま!\nぐま子は[COL SYS_NAM]神殿[COL SYS_DEF]にお花を供えに行く途中\nだったんだぐま!",
+    "en": "[TALK Gumako]Gah! That's right, guma!\nGumako was on her way to offer this flower\nat the [COL SYS_NAM]Shrine[COL SYS_DEF], guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 572,
+    "jp": "[TALK まゆり]そうだったんだ～。\nじゃあ、急がなきゃだね♪",
+    "en": "[TALK Mayuri]Aha, I see~.\nThen you'd better hurry!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 573,
+    "jp": "[TALK ぐま子]そうぐまね。\nお手伝いできずにごめんぐま。",
+    "en": "[TALK Gumako]Yeah, guma!\nSorry I can't help out, guma.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 574,
+    "jp": "[TALK まゆり]気にしないで。\nじゃあまた～。トゥットゥルー♪",
+    "en": "[TALK Mayuri]Don't worry about it!\nSee you later~! Tuturu~!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 575,
+    "jp": "[TALK ぐま子]またねぐま～♪",
+    "en": "[TALK Gumako]See ya, guma~!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 576,
+    "jp": "[TALK まゆり]さぁて!\nまゆしぃは探索を続けるのです♪",
+    "en": "[TALK Mayuri]All righty!\nTime for Mayushii to keep exploring~!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s004.lbn"
+    ]
+  },
+  {
+    "id": 577,
+    "jp": "[TALK 探検家]道に迷って困ってないかい?\n[COL SYS_NAM]渡り鳥のお札[COL SYS_DEF]を使えば、安全に家に帰れるよ。",
+    "en": "[TALK Explorer]Lost your way and in a bind?\nUse a [COL SYS_NAM]Migratory Bird Charm[COL SYS_DEF] to safely return home!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s005.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s005.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s005.lbn"
+    ]
+  },
+  {
+    "id": 578,
+    "jp": "[TALK 探検家]うぅ…うぅ…",
+    "en": "[TALK Explorer]Ugh... ugh...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s005.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s005.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s005.lbn"
+    ]
+  },
+  {
+    "id": 579,
+    "jp": "[TALK 探検家]暗くて狭いところ…怖い…。",
+    "en": "[TALK Explorer]Dark, tight spaces... so scary...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/st02_s005.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/st02_s005.lbn",
+      "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s005.lbn"
+    ]
+  },
+  {
+    "id": 580,
+    "jp": "[TALK_L ???]何だ、あいつら?\nここに入り込んでくるとは\nいい度胸だな。",
+    "en": "[TALK_L ???]Who are these guys?\nGot some nerve wandering in here.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 581,
+    "jp": "[TALK_R まゆり]え!?　あれ……?\n何か勘違いしてるのかな?\nまゆしぃは、その生き物は怖いから、\n逃げた方がいいよって言いたいのです。",
+    "en": "[TALK_R Mayuri]Huh!? Wait...?\nMaybe they misunderstood?\nMayushii just wanted to tell you that\ncreature is scary, so you should run away!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 582,
+    "jp": "[TALK_R デッドマスター]注意をするには、少し遅かったようね。\n彼女たち、既に操られているわ。",
+    "en": "[TALK_R Dead Master]Looks like we're a bit too late to warn them.\nThey're already being controlled.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 583,
+    "jp": "[TALK_R まゆり]操られている?\nそれって……、どういうこと?",
+    "en": "[TALK_R Mayuri]Controlled?\nWhat do you mean by that?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 584,
+    "jp": "[TALK_L ???]いくぞ!\nやっちまえ!!!",
+    "en": "[TALK_L ???]Let's go!\nGet 'em!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 585,
+    "jp": "[TALK_R まゆり]えぇ～っ!?",
+    "en": "[TALK_R Mayuri]Whaaaat!?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 586,
+    "jp": "[TALK_L ???]くそ～っ!\nおぼえてろよ～っ!!!",
+    "en": "[TALK_L ???]Damn it!\nYou'll remember this!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 587,
+    "jp": "[TALK_R デッドマスター]同じ台詞をさっきも聞いたわ。\n雑魚なりに負け台詞くらい\nちゃんと考えなさい。",
+    "en": "[TALK_R Dead Master]I just heard that exact same line earlier.\nEven a lowly grunt should come up with\na better defeat speech.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 588,
+    "jp": "[TALK_L 原始人]う……、うぅ……。\nあれ……?\nわたし、一体なにを……?",
+    "en": "[TALK_L Cavegirl]Ugh... ugh...\nHuh...?\nWhat was I just doing...?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 589,
+    "jp": "[TALK_R デッドマスター]正気に戻ったようね。\nまたあんな目にあいたくなければ、\n早くここから立ち去ることよ。",
+    "en": "[TALK_R Dead Master]Looks like you're back to your senses.\nIf you don't want that happening again,\nyou'd better leave this place right now.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 590,
+    "jp": "[TALK_L 原始人]よくわからないけど……。\nそうするわ。",
+    "en": "[TALK_L Cavegirl]I don't really get it, but...\nOkay, I'll go.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 591,
+    "jp": "[TALK_L まゆり]あのぉ～……。\nあの子たち、どうしちゃったのかな?\n操られていたって、どういうこと?",
+    "en": "[TALK_L Mayuri]Um...\nWhat happened to those girls?\nWhat did you mean by \"controlled\"?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 592,
+    "jp": "[TALK_R デッドマスター]彼女たちは、精神支配を受けていたの。\n心を操られていたのよ。\n[COL SYS_NAM]エゴイスター[COL SYS_DEF]によってね。",
+    "en": "[TALK_R Dead Master]They were under mind control.\nTheir hearts were being manipulated...\nby the [COL SYS_NAM]Egoistar[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 593,
+    "jp": "[TALK_L まゆり][COL SYS_NAM]エゴイスター[COL SYS_DEF]?\nそれってもしかして、\nあの怖い生き物のことかな?",
+    "en": "[TALK_L Mayuri][COL SYS_NAM]Egoistar[COL SYS_DEF]?\nIs that what that scary\nlittle creature is called?",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 594,
+    "jp": "[TALK_R デッドマスター]そうよ。\n[COL SYS_NAM]エゴイスター[COL SYS_DEF]は催眠術のような能力を\nもっていて、それにかかると\n言いなりになってしまうの。",
+    "en": "[TALK_R Dead Master]Yes.\n[COL SYS_NAM]Egoistar[COL SYS_DEF] have a hypnosis-like power\nthat makes anyone caught in it obey\ntheir every command.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 595,
+    "jp": "[TALK_L まゆり]だからあの子たちは、突然\nまゆしぃたちに襲いかかってきたんだね。\n納得です。",
+    "en": "[TALK_L Mayuri]So that's why those girls suddenly\nattacked us!\nNow it makes sense!",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 596,
+    "jp": "[TALK_L まゆり]でも、[COL SYS_NAM]エゴイスター[COL SYS_DEF]くんたちは、\nどうしてそんなヒドイことをするのかな?\nまゆしぃにはわからないのです……。",
+    "en": "[TALK_L Mayuri]But why would the [COL SYS_NAM]Egoistar[COL SYS_DEF]\ndo such mean things?\nMayushii doesn't understand...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 597,
+    "jp": "[TALK_R デッドマスター]私が、仲間を追い払ったことが\n気に入らなかったのかもしれないわね。\nだから、仕返ししてきたとか。",
+    "en": "[TALK_R Dead Master]Maybe they didn't like that I drove\noff one of their buddies earlier,\nso they came back for payback.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 598,
+    "jp": "[TALK_R デッドマスター]もしくは、私たちの探し物の\n邪魔をしたいのかもね。",
+    "en": "[TALK_R Dead Master]Or maybe they're trying to stop us\nfrom finding what we're looking for.",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 599,
+    "jp": "[TALK_L まゆり]そんな……。\nヒドイよ……。",
+    "en": "[TALK_L Mayuri]No way...\nThat's so mean...",
+    "files": [
+      "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
+    ]
+  }
+]

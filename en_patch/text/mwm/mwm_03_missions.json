@@ -1,0 +1,2385 @@
+{
+  "msg_mission_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_mission_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "不思議な噂",
+        "en": "Strange Rumors"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "ねんどろ学園で\n不思議な怪奇現象が\n起きているようです。",
+        "en": "Strange phenomena seem\nto be happening at\nNendoro Academy."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "学園の不思議な噂を調査しよう!",
+        "en": "Investigate the academy's strange rumors!"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "学園の怪奇現象",
+        "en": "Academy Mystery"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "生徒たちが突然ケンカを\n始めてしまいました!\nだれか止めてください!",
+        "en": "The students suddenly\nstarted fighting!\nSomeone please stop them!"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "怪奇現象を調査しよう!",
+        "en": "Investigate the strange phenomenon!"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "学園の屋上にて",
+        "en": "On the Academy Roof"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "学園の屋上に\n怪しい人影が…。\nだれか調べて\nもらえませんか?",
+        "en": "There's a suspicious figure\non the academy roof...\nCould someone check it out?"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "学園の屋上に行こう!!",
+        "en": "Head to the academy roof!!"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "ゲーム大会開催!",
+        "en": "Game Tournament!"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "ねんどろの森で\nゲーム大会が開催中!\n興味がある方は、\n参加してみてくださいね♪",
+        "en": "A Game Tournament is on\nin Nendoro Forest!\nAnyone interested,\nplease join in!"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ゲーム大会の障害を突破しよう!",
+        "en": "Clear the tournament obstacles!"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "仲良しクイズ?",
+        "en": "Friendship Quiz?"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "ゲーム大会の目玉、\n仲良しクイズです!\nみなさんの絆の強さを\n見せてください!",
+        "en": "The tournament highlight:\nthe Friendship Quiz!\nShow us the strength\nof your bonds!"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "優勝目指して、\nゲーム大会を攻略しよう!",
+        "en": "Aim for victory and clear\nthe Game Tournament!"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "ゴールを目指して!",
+        "en": "Aim for the Goal!"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ゴールはもうすぐです!\n参加者のみなさんは\n仲良くゴールに向かって\nくださいね。",
+        "en": "The goal is right ahead!\nAll participants, please\nhead for the finish\ntogether!"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "ゴールを目指そう!",
+        "en": "Head for the goal!"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "ねんどろ洞窟のお宝",
+        "en": "Nendoro Cave Treasure"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "ねんどろ洞窟には、\nすんごいお宝が\n眠っているらしいぞ\n調査してみては?",
+        "en": "Word is an amazing\ntreasure sleeps in\nNendoro Cave.\nWhy not check it out?"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ねんどろ洞窟を調査しよう!",
+        "en": "Investigate Nendoro Cave!"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "お宝争奪戦!",
+        "en": "Treasure Scramble!"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "お宝をめぐって、\n騒動になってるようだね。\nうるさいから、\n止めてもらえないかい?",
+        "en": "There's a huge commotion\nover the treasure.\nIt's too noisy, so could\nyou put a stop to it?"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "ねんどろ洞窟に眠る、\n宝を探そう!",
+        "en": "Search for the treasure\nin Nendoro Cave!"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "お宝の正体は?",
+        "en": "What's the Treasure?"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "騒動の発端になった\nヤツが洞窟の奥に\n行ったみたいだぞ。",
+        "en": "The troublemaker who\nstarted all this headed\ndeep into the cave."
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "ねんどろ洞窟の\n奥地にむかおう。",
+        "en": "Head deep into\nNendoro Cave."
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "笑顔を願って",
+        "en": "Wishing for Smiles"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "学園祭に出展される\n出し物を募集しています。\nテーマは………。\n「笑顔になれる物」です♪",
+        "en": "We're seeking booths for\nthe school festival!\nThe theme is...\n\"Things that bring smiles!\""
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "学園祭の出し物を作ろう!",
+        "en": "Prepare a school festival booth!"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "果物はどこだ!?",
+        "en": "Where's the Fruit!?"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "ねんどろの森に生る\n果物を独り占めしようと\nしている人がいます!\nこらしめてください!",
+        "en": "Someone is trying to hog\nall the fruit growing in\nNendoro Forest!\nTeach them a lesson!"
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "美味しいケーキのために、\n果物を集めよう!",
+        "en": "Gather fruit to make\na delicious cake!"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "聖なる樹に願いを",
+        "en": "Wish Upon the Sacred Tree"
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "ねんどろの森の聖樹を\n傷つける不届き者が\nいるそうです!\nどなたか見つけて!",
+        "en": "Someone is harming the\nSacred Tree in Nendoro\nForest!\nPlease find them!"
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "聖樹の所に行こう!",
+        "en": "Head to the Sacred Tree!"
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "ねんどろ学園の異変",
+        "en": "Academy Incident"
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "学園内で暴れる生徒が\n増えています…。\nどなたか原因を\n突き止めて!",
+        "en": "More and more students\nare running wild...\nSomeone find out\nwhat's causing this!"
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "学園の異変を調べよう",
+        "en": "Investigate the academy incident."
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "学園内の怪しい人影",
+        "en": "Suspicious Figures"
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "学園内で怪しい人影が、\n多数目撃されています。\n学園の安全のため、\n調査してもらえますか?",
+        "en": "Many suspicious figures\nhave been spotted at\nthe academy. For safety,\ncould you investigate?"
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "学園内の怪しい人影を追おう!",
+        "en": "Chase the suspicious figures at school!"
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "聖石を求めて",
+        "en": "Seeking the Sacred Stone"
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "ねんどろ洞窟には\n聖石と呼ばれる、\n不思議な石が\nあるそうだぞ。",
+        "en": "There's supposedly a\nmysterious stone called\nthe Sacred Stone in\nNendoro Cave."
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "聖石を探し出そう!",
+        "en": "Find the Sacred Stone!"
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "黒金の剣士",
+        "en": "Black-Gold Swordsman"
+      },
+      {
+        "index": 46,
+        "id": 46,
+        "jp": "洞窟の奥に怖い目つきの\n剣士が潜んでるんだよ…\nおっかないから\nなんとかしてくれよぉ!",
+        "en": "A scary-eyed swordsman\nis lurking deep in the\ncave... I'm terrified!\nPlease do something!"
+      },
+      {
+        "index": 47,
+        "id": 47,
+        "jp": "ねんどろ洞窟に潜む、\n剣士に会いに行こう!",
+        "en": "Meet the swordsman lurking\nin Nendoro Cave!"
+      },
+      {
+        "index": 48,
+        "id": 48,
+        "jp": "ネガクライ軍団!!",
+        "en": "The Negacrai Army!!"
+      },
+      {
+        "index": 49,
+        "id": 49,
+        "jp": "モンスターたちが、\nねんどろの森に\n集結しています!\n誰か退治して!",
+        "en": "Monsters are gathering\nin Nendoro Forest!\nSomeone drive them off!"
+      },
+      {
+        "index": 50,
+        "id": 50,
+        "jp": "ねんどろの森に集った\nモンスターを追おう!",
+        "en": "Pursue the monsters gathered\nin Nendoro Forest!"
+      },
+      {
+        "index": 51,
+        "id": 51,
+        "jp": "ねんどろの森の女の子",
+        "en": "Girl in Nendoro Forest"
+      },
+      {
+        "index": 52,
+        "id": 52,
+        "jp": "女の子が一人で\nねんどろ森の奥に\n行くのを見たわ。\n大丈夫かしら…。",
+        "en": "I saw a girl heading\ndeep into Nendoro Forest\nall alone.\nI hope she's okay..."
+      },
+      {
+        "index": 53,
+        "id": 53,
+        "jp": "ねんどろの森で桜を探そう!",
+        "en": "Search for Sakura in Nendoro Forest!"
+      },
+      {
+        "index": 54,
+        "id": 54,
+        "jp": "聖樹で祈りを",
+        "en": "Prayer at the Sacred Tree"
+      },
+      {
+        "index": 55,
+        "id": 55,
+        "jp": "ねんどろの森の奥に、\n怪しげな軍団が…。\n悪さをするまえに、\nなんとかしてください!",
+        "en": "A shady army is deep\nin Nendoro Forest...\nPlease stop them before\nthey cause trouble!"
+      },
+      {
+        "index": 56,
+        "id": 56,
+        "jp": "聖樹の所に行こう!",
+        "en": "Head to the Sacred Tree!"
+      },
+      {
+        "index": 57,
+        "id": 57,
+        "jp": "ナゾの魔法使い",
+        "en": "Mysterious Mage"
+      },
+      {
+        "index": 58,
+        "id": 58,
+        "jp": "洞窟で聖石を探してたら\n魔法使い風の人から、\n絡まれてしまいました…",
+        "en": "While looking for the\nSacred Stone in the cave,\na mage-like person\npicked a fight with me..."
+      },
+      {
+        "index": 59,
+        "id": 59,
+        "jp": "ねんどろ洞窟に行って、\n聖石を探そう!",
+        "en": "Go to Nendoro Cave and\nsearch for the Sacred Stone!"
+      },
+      {
+        "index": 60,
+        "id": 60,
+        "jp": "消しイシのパワー",
+        "en": "Power of the Eraser Stone"
+      },
+      {
+        "index": 61,
+        "id": 61,
+        "jp": "学園内の落書きが\nどんどん増えています…!\nだれか何とか\nできないでしょうか?",
+        "en": "Graffiti keeps spreading\naround the academy...!\nCan't someone do\nsomething about it?"
+      },
+      {
+        "index": 62,
+        "id": 62,
+        "jp": "学園の落書きを消そう!",
+        "en": "Erase the academy graffiti!"
+      },
+      {
+        "index": 63,
+        "id": 63,
+        "jp": "洞窟の光",
+        "en": "Light in the Cave"
+      },
+      {
+        "index": 64,
+        "id": 64,
+        "jp": "洞窟を探検していたら、\nスゴイ光を見たの!\n何だったんだろう…。",
+        "en": "While exploring the cave,\nI saw an amazing light!\nWhat could it have been..."
+      },
+      {
+        "index": 65,
+        "id": 65,
+        "jp": "ねんどろ洞窟で起きた\nスゴイ光を確かめに行こう!",
+        "en": "Check out the amazing light\nseen in Nendoro Cave!"
+      },
+      {
+        "index": 66,
+        "id": 66,
+        "jp": "神殿の噂",
+        "en": "Temple Rumors"
+      },
+      {
+        "index": 67,
+        "id": 67,
+        "jp": "う…噂ですけど、\nネガクライ軍団は神殿を\n根城にしているようです。\n興味がある方はどうぞ…。",
+        "en": "It's just a rumor, but\nthe Negacrai Army may be\nusing the temple as a\nbase. Check if you dare..."
+      },
+      {
+        "index": 68,
+        "id": 68,
+        "jp": "神殿に行ってみよう!",
+        "en": "Check out the temple!"
+      },
+      {
+        "index": 69,
+        "id": 69,
+        "jp": "激突!ネガクライ軍団",
+        "en": "Clash! Negacrai Army"
+      },
+      {
+        "index": 70,
+        "id": 70,
+        "jp": "う…噂は本当だった\nみたいですね…。\n神殿に巨大な邪気が…。",
+        "en": "Looks like the rumors\nwere true after all...\nThere's a huge evil aura\nin the temple..."
+      },
+      {
+        "index": 71,
+        "id": 71,
+        "jp": "神殿の奥に行ってみよう!",
+        "en": "Head deep into the temple!"
+      },
+      {
+        "index": 72,
+        "id": 72,
+        "jp": "知らない世界のトビラ",
+        "en": "Door to an Unknown World"
+      },
+      {
+        "index": 73,
+        "id": 73,
+        "jp": "神殿で何かが異変が\n起きている!?神よ!\nねんどろワールドを\nどうか救いたまえーー!",
+        "en": "Something strange is at\nthe temple!? Oh heavens!\nPlease save Nendoro\nWorld--!"
+      },
+      {
+        "index": 74,
+        "id": 74,
+        "jp": "神殿でおきた現象を\n調べてみよう!",
+        "en": "Investigate the phenomenon\nat the temple!"
+      },
+      {
+        "index": 75,
+        "id": 75,
+        "jp": "巨人の森!?",
+        "en": "Forest of Giants!?"
+      },
+      {
+        "index": 76,
+        "id": 76,
+        "jp": "巨人の森…?\nどういう事…?\nしかも、その森に行く\n人たちがいるとか…?",
+        "en": "A Forest of Giants...?\nWhat does that mean...?\nAnd people are actually\ngoing into that forest...?"
+      },
+      {
+        "index": 77,
+        "id": 77,
+        "jp": "りあるの森に行ってみよう!",
+        "en": "Go to Real Forest!"
+      },
+      {
+        "index": 78,
+        "id": 78,
+        "jp": "偽者にはご用心",
+        "en": "Beware of Impostors"
+      },
+      {
+        "index": 79,
+        "id": 79,
+        "jp": "フェイトって人が\nイタズラしているんだ!\n誰かイタズラを止めて!",
+        "en": "Someone named Fate is\npulling pranks!\nSomeone stop them!"
+      },
+      {
+        "index": 80,
+        "id": 80,
+        "jp": "偽フェイトを追おう!",
+        "en": "Chase down Fake Fate!"
+      },
+      {
+        "index": 81,
+        "id": 81,
+        "jp": "ネガクライ城!",
+        "en": "Negacrai Castle!"
+      },
+      {
+        "index": 82,
+        "id": 82,
+        "jp": "りあるの森の地下に、\n邪悪な気を放つお城が\n見つかったようです!\n至急、調査してください!!",
+        "en": "A castle radiating evil\naura was found beneath\nReal Forest!\nInvestigate at once!!"
+      },
+      {
+        "index": 83,
+        "id": 83,
+        "jp": "ネガクライ城に行ってみよう!",
+        "en": "Go to Negacrai Castle!"
+      },
+      {
+        "index": 84,
+        "id": 84,
+        "jp": "ネガクライ城の戦い",
+        "en": "Battle at Negacrai Castle"
+      },
+      {
+        "index": 85,
+        "id": 85,
+        "jp": "最近、力が抜けていってる\n気がしているんですが、\n気のせいですかね?\nこの現象は…何?",
+        "en": "Lately I feel like my\nstrength is draining...\nIs it my imagination?\nWhat is happening...?"
+      },
+      {
+        "index": 86,
+        "id": 86,
+        "jp": "ネガクライ軍団との、\n戦いに勝とう!",
+        "en": "Win the battle against\nthe Negacrai Army!"
+      },
+      {
+        "index": 87,
+        "id": 87,
+        "jp": "笑顔ある限り",
+        "en": "As Long as Smiles Remain"
+      },
+      {
+        "index": 88,
+        "id": 88,
+        "jp": "ネガクライ軍団と\n戦う人たちがいるって\n聞きました。\n頑張ってください!",
+        "en": "I heard there are people\nfighting the Negacrai\nArmy.\nGood luck to you!"
+      },
+      {
+        "index": 89,
+        "id": 89,
+        "jp": "ネガクライ軍団との、\n戦いに勝とう!",
+        "en": "Win the battle against\nthe Negacrai Army!"
+      },
+      {
+        "index": 90,
+        "id": 90,
+        "jp": "異世界のラビリンス",
+        "en": "Otherworld Labyrinth"
+      },
+      {
+        "index": 91,
+        "id": 91,
+        "jp": "う…噂ですが、\nこの世界のどこかに、\n大きな迷宮が\nできたみたいですよ!",
+        "en": "It's just a rumor, but\na giant labyrinth seems\nto have appeared somewhere\nin this world!"
+      },
+      {
+        "index": 92,
+        "id": 92,
+        "jp": "異世界にできた迷宮を\n探索しよう!",
+        "en": "Explore the labyrinth in\nthe other world!"
+      },
+      {
+        "index": 93,
+        "id": 93,
+        "jp": "力を振り絞って",
+        "en": "With All Our Might"
+      },
+      {
+        "index": 94,
+        "id": 94,
+        "jp": "ネ…ネガクライ迷宮って\nご存知ですか?\nスゴイ響きですね…。\nどこにあるんでしょう…?",
+        "en": "H-Have you heard of the\nNegacrai Labyrinth?\nWhat a scary name...\nWhere could it be...?"
+      },
+      {
+        "index": 95,
+        "id": 95,
+        "jp": "ネガクライ迷宮の戦いに勝とう!",
+        "en": "Win the battle in Negacrai Labyrinth!"
+      },
+      {
+        "index": 96,
+        "id": 96,
+        "jp": "笑顔のチカイ",
+        "en": "Vow of Smiles"
+      },
+      {
+        "index": 97,
+        "id": 97,
+        "jp": "どこかで戦う人たちへ。\n私たちは願っています。\nみんなの笑顔が\n戻ってくることを。",
+        "en": "To those fighting out\nthere: we are praying\nthat everyone's smiles\nwill return."
+      },
+      {
+        "index": 98,
+        "id": 98,
+        "jp": "最後の決着をつけよう!",
+        "en": "Settle the final battle!"
+      },
+      {
+        "index": 99,
+        "id": 99,
+        "jp": "メインミッション34",
+        "en": "Main Mission 34"
+      },
+      {
+        "index": 100,
+        "id": 100,
+        "jp": "ここに、メインミッション34の内容を\n表示して下さい。",
+        "en": "Display Main Mission 34\ndetails here."
+      },
+      {
+        "index": 101,
+        "id": 101,
+        "jp": "ここに、メインミッション34の成功条件を\n表示して下さい。",
+        "en": "Display Main Mission 34\nclear conditions here."
+      },
+      {
+        "index": 102,
+        "id": 102,
+        "jp": "メインミッション35",
+        "en": "Main Mission 35"
+      },
+      {
+        "index": 103,
+        "id": 103,
+        "jp": "ここに、メインミッション35の内容を\n表示して下さい。",
+        "en": "Display Main Mission 35\ndetails here."
+      },
+      {
+        "index": 104,
+        "id": 104,
+        "jp": "ここに、メインミッション35の成功条件を\n表示して下さい。",
+        "en": "Display Main Mission 35\nclear conditions here."
+      },
+      {
+        "index": 105,
+        "id": 105,
+        "jp": "アイテム収集",
+        "en": "Item Collection"
+      },
+      {
+        "index": 106,
+        "id": 106,
+        "jp": "学園にラッキーカードを\n2枚落としちゃった…。\n誰か探してきてください!",
+        "en": "I dropped 2 Lucky Cards\nat the academy...\nSomeone please find them!"
+      },
+      {
+        "index": 107,
+        "id": 107,
+        "jp": "ラッキーカードを2枚集めよう!",
+        "en": "Collect 2 Lucky Cards!"
+      },
+      {
+        "index": 108,
+        "id": 108,
+        "jp": "ザコバトル!",
+        "en": "Minion Battle!"
+      },
+      {
+        "index": 109,
+        "id": 109,
+        "jp": "学園でスケルトンが\n暴れています!\n誰か退治して!",
+        "en": "Skeletons are running\nwild at the academy!\nSomeone stop them!"
+      },
+      {
+        "index": 110,
+        "id": 110,
+        "jp": "スケルトンを2体たおそう!",
+        "en": "Defeat 2 Skeletons!"
+      },
+      {
+        "index": 111,
+        "id": 111,
+        "jp": "百人斬り",
+        "en": "100-Foe Challenge"
+      },
+      {
+        "index": 112,
+        "id": 112,
+        "jp": "怪しい軍団が学園に\n出現!?誰か退治して!",
+        "en": "A shady army appeared at\nthe academy!? Someone\ndrive them off!"
+      },
+      {
+        "index": 113,
+        "id": 113,
+        "jp": "ザコ軍団をたおそう!",
+        "en": "Defeat the minion army!"
+      },
+      {
+        "index": 114,
+        "id": 114,
+        "jp": "人探し",
+        "en": "Missing Person"
+      },
+      {
+        "index": 115,
+        "id": 115,
+        "jp": "友達が迷子になりました\n誰か探してください!",
+        "en": "My friend got lost!\nSomeone please find them!"
+      },
+      {
+        "index": 116,
+        "id": 116,
+        "jp": "人を探そう!",
+        "en": "Find the missing person!"
+      },
+      {
+        "index": 117,
+        "id": 117,
+        "jp": "おしゃれ自慢",
+        "en": "Fashion Show-Off"
+      },
+      {
+        "index": 118,
+        "id": 118,
+        "jp": "胸部を守る装備を着て…\nわたしに会いにきなさい。",
+        "en": "Wear gear that protects\nyour chest... and come\nmeet me."
+      },
+      {
+        "index": 119,
+        "id": 119,
+        "jp": "特定の衣装を着て、\nダンジョンに行こう!",
+        "en": "Wear a specific outfit and\nenter the dungeon!"
+      },
+      {
+        "index": 120,
+        "id": 120,
+        "jp": "ボスバトル",
+        "en": "Boss Battle"
+      },
+      {
+        "index": 121,
+        "id": 121,
+        "jp": "スケルトンのボスが\nあらわれました!\n討伐をお願いします。",
+        "en": "A Skeleton boss has\nappeared!\nPlease defeat it."
+      },
+      {
+        "index": 122,
+        "id": 122,
+        "jp": "ボスをたおそう!",
+        "en": "Defeat the boss!"
+      },
+      {
+        "index": 123,
+        "id": 123,
+        "jp": "救出",
+        "en": "Rescue"
+      },
+      {
+        "index": 124,
+        "id": 124,
+        "jp": "友達がダンジョンで\n迷子になりました…。\n救出をお願いします!",
+        "en": "My friend got lost in\nthe dungeon...\nPlease rescue them!"
+      },
+      {
+        "index": 125,
+        "id": 125,
+        "jp": "ダンジョンの奥に迷い込んだ人を\n救出しよう!",
+        "en": "Rescue the person lost deep\nin the dungeon!"
+      },
+      {
+        "index": 126,
+        "id": 126,
+        "jp": "無限回廊",
+        "en": "Infinite Corridor"
+      },
+      {
+        "index": 127,
+        "id": 127,
+        "jp": "無限回廊が出現しました!\n調査に向かってください!",
+        "en": "An Infinite Corridor has\nappeared! Please head\nout to investigate!"
+      },
+      {
+        "index": 128,
+        "id": 128,
+        "jp": "無限回廊を調査しよう!",
+        "en": "Investigate the Infinite Corridor!"
+      },
+      {
+        "index": 129,
+        "id": 129,
+        "jp": "スケルトン退治",
+        "en": "Skeleton Extermination"
+      },
+      {
+        "index": 130,
+        "id": 130,
+        "jp": "学園内でスケルトンが\nあばれています!\n誰かこらしめてください",
+        "en": "Skeletons are running\nwild at the academy!\nPlease teach them a lesson."
+      },
+      {
+        "index": 131,
+        "id": 131,
+        "jp": "スケルトンを4体倒そう!",
+        "en": "Defeat 4 Skeletons!"
+      },
+      {
+        "index": 132,
+        "id": 132,
+        "jp": "学園に棲む怪物",
+        "en": "Academy Monsters"
+      },
+      {
+        "index": 133,
+        "id": 133,
+        "jp": "学園内で怪物達が\nイタズラをしています!\nこらしめてください!",
+        "en": "Monsters are causing\nmischief at the academy!\nTeach them a lesson!"
+      },
+      {
+        "index": 134,
+        "id": 134,
+        "jp": "ワイルドラビットを3体、\nフォーアイズを3体倒そう!",
+        "en": "Defeat 3 Wild Rabbits and\n3 Four-Eyes!"
+      },
+      {
+        "index": 135,
+        "id": 135,
+        "jp": "セーラー服の挑戦",
+        "en": "Sailor Uniform's Challenge"
+      },
+      {
+        "index": 136,
+        "id": 136,
+        "jp": "学園で最強といわれる\nわたしと戦う、\n勇気ある人を募集します",
+        "en": "Seeking brave souls to\nchallenge me, the\nacademy's strongest!"
+      },
+      {
+        "index": 137,
+        "id": 137,
+        "jp": "セーラー服とのバトルに勝とう!",
+        "en": "Win the battle against Sailor Uniform!"
+      },
+      {
+        "index": 138,
+        "id": 138,
+        "jp": "セーラー服の再挑戦",
+        "en": "Sailor Uniform's Rematch"
+      },
+      {
+        "index": 139,
+        "id": 139,
+        "jp": "前回は負けたけど、\nトレーニングを経て、\nわたしは帰ってきた!\nあの教室で待ってるわ!",
+        "en": "I lost last time, but\nafter intense training,\nI'm back! I'll be waiting\nin that classroom!"
+      },
+      {
+        "index": 140,
+        "id": 140,
+        "jp": "セーラー服とのバトルに勝とう!",
+        "en": "Win the battle against Sailor Uniform!"
+      },
+      {
+        "index": 141,
+        "id": 141,
+        "jp": "セーラー服の再々挑戦",
+        "en": "Sailor Uniform's Final Bout"
+      },
+      {
+        "index": 142,
+        "id": 142,
+        "jp": "最終決戦よ!\n秘密のトレーニングを\n終えたんだから!\n掛かってきなさい!",
+        "en": "This is the final battle!\nI finished my secret\ntraining!\nCome at me!"
+      },
+      {
+        "index": 143,
+        "id": 143,
+        "jp": "セーラー服とのバトルに勝とう!",
+        "en": "Win the battle against Sailor Uniform!"
+      },
+      {
+        "index": 144,
+        "id": 144,
+        "jp": "盗まれた学生証",
+        "en": "Stolen Student IDs"
+      },
+      {
+        "index": 145,
+        "id": 145,
+        "jp": "わたしと友達2人分の\n学生証をモンスターに\n盗まれました…。\n取り返してください!",
+        "en": "Monsters stole student\nIDs from me and two\nfriends...\nPlease get them back!"
+      },
+      {
+        "index": 146,
+        "id": 146,
+        "jp": "学生証を3つ集めて、\n依頼人に渡そう!",
+        "en": "Collect 3 Student IDs and\ngive them to the client!"
+      },
+      {
+        "index": 147,
+        "id": 147,
+        "jp": "落とし物探し",
+        "en": "Lost Property"
+      },
+      {
+        "index": 148,
+        "id": 148,
+        "jp": "宝物のエンピツを\n失くしてしまいました…。\n誰か探してください!",
+        "en": "I lost my treasured\npencils...\nSomeone please find them!"
+      },
+      {
+        "index": 149,
+        "id": 149,
+        "jp": "ねんどろ学園に落ちている、\n黄金のエンピツを3本集めよう!",
+        "en": "Collect 3 Golden Pencils\ndropped in Nendoro Academy!"
+      },
+      {
+        "index": 150,
+        "id": 150,
+        "jp": "家出!?",
+        "en": "Runaway!?"
+      },
+      {
+        "index": 151,
+        "id": 151,
+        "jp": "家出した友達を\nどなたか捜してください。\n多分…ねんどろ学園に\nいると思います。",
+        "en": "Please find my friend\nwho ran away from home.\nThey're probably at\nNendoro Academy."
+      },
+      {
+        "index": 152,
+        "id": 152,
+        "jp": "情報を集めて、\nいなくなった人を捜そう!",
+        "en": "Gather info and find the\nmissing person!"
+      },
+      {
+        "index": 153,
+        "id": 153,
+        "jp": "おしゃれ対決!",
+        "en": "Fashion Showdown!"
+      },
+      {
+        "index": 154,
+        "id": 154,
+        "jp": "ねんどろわーるどイチの\nおしゃれであるわたしに、\n青春の匂いがする衣装で\n会いに来なさい。",
+        "en": "Come meet me, the most\nfashionable in Nendoro\nWorld, wearing an outfit\nthat evokes youth."
+      },
+      {
+        "index": 155,
+        "id": 155,
+        "jp": "ねんどろ学園にいる、\nおしゃれマスターに会いに行こう!",
+        "en": "Meet the Fashion Master\nin Nendoro Academy!"
+      },
+      {
+        "index": 156,
+        "id": 156,
+        "jp": "最新のファッション?",
+        "en": "Latest Fashion?"
+      },
+      {
+        "index": 157,
+        "id": 157,
+        "jp": "ねんどろわーるどイチの\nおしゃれであるわたしに、\n未来の匂いがする衣装で\n会いに来なさい。",
+        "en": "Come meet me, the most\nfashionable in Nendoro\nWorld, wearing an outfit\nthat evokes the future."
+      },
+      {
+        "index": 158,
+        "id": 158,
+        "jp": "ねんどろ学園にいる、\nおしゃれマスターに会いに行こう!",
+        "en": "Meet the Fashion Master\nin Nendoro Academy!"
+      },
+      {
+        "index": 159,
+        "id": 159,
+        "jp": "チームワークで勝負!!",
+        "en": "Teamwork Showdown!!"
+      },
+      {
+        "index": 160,
+        "id": 160,
+        "jp": "この学園で一番、\nチームワークがある\n私たちと戦う勇気は\nあるかしら?",
+        "en": "Do you have the courage\nto face us, the team with\nthe best teamwork at\nthis academy?"
+      },
+      {
+        "index": 161,
+        "id": 161,
+        "jp": "チアガールたちとの\n連続バトルに勝利しよう!",
+        "en": "Win consecutive battles\nagainst the Cheerleaders!"
+      },
+      {
+        "index": 162,
+        "id": 162,
+        "jp": "制服軍団登場!!",
+        "en": "Uniform Corps Appears!!"
+      },
+      {
+        "index": 163,
+        "id": 163,
+        "jp": "わたし達に勝てる、\nチームを探しています。\n腕に自信があるチームは\n勝負しに来てくださいね。",
+        "en": "We're looking for a team\nthat can beat us.\nConfident teams, come\nchallenge us!"
+      },
+      {
+        "index": 164,
+        "id": 164,
+        "jp": "セーラー服たちとの\n連続バトルに勝利しよう!",
+        "en": "Win consecutive battles\nagainst the Sailor Uniforms!"
+      },
+      {
+        "index": 165,
+        "id": 165,
+        "jp": "おばけ退治",
+        "en": "Ghost Busting"
+      },
+      {
+        "index": 166,
+        "id": 166,
+        "jp": "森で悪さをするおばけを\n退治してください。\n3体ほど退治したら、\n大人しくなると思います。",
+        "en": "Please drive off the\nghosts causing trouble\nin the forest. Defeating\n3 should calm them down."
+      },
+      {
+        "index": 167,
+        "id": 167,
+        "jp": "フォーアイズを3体倒そう!",
+        "en": "Defeat 3 Four-Eyes!"
+      },
+      {
+        "index": 168,
+        "id": 168,
+        "jp": "森の不思議な住人",
+        "en": "Strange Forest Dwellers"
+      },
+      {
+        "index": 169,
+        "id": 169,
+        "jp": "森を訪れる人に\nイタズラをする藁人形を\nやっつけてください!",
+        "en": "Please beat up the straw\ndolls playing pranks on\nforest visitors!"
+      },
+      {
+        "index": 170,
+        "id": 170,
+        "jp": "スケアクロウ3体倒そう!",
+        "en": "Defeat 3 Scarecrows!"
+      },
+      {
+        "index": 171,
+        "id": 171,
+        "jp": "忍び対決!",
+        "en": "Shinobi Showdown!"
+      },
+      {
+        "index": 172,
+        "id": 172,
+        "jp": "わたしは隠れる天才…。\nわたしを見つけた者には\n褒美を与えよう…。",
+        "en": "I am a master of hiding...\nWhoever finds me shall\nreceive a reward..."
+      },
+      {
+        "index": 173,
+        "id": 173,
+        "jp": "くのいちとのバトルに勝とう!",
+        "en": "Win the battle against Kunoichi!"
+      },
+      {
+        "index": 174,
+        "id": 174,
+        "jp": "続・忍び対決!",
+        "en": "Shinobi Showdown 2!"
+      },
+      {
+        "index": 175,
+        "id": 175,
+        "jp": "前回は敗れてしまったが、\n今回は違う。\nわたしを見つけてみよ。",
+        "en": "I was defeated last time,\nbut this time is different.\nTry to find me."
+      },
+      {
+        "index": 176,
+        "id": 176,
+        "jp": "くのいちとのバトルに勝とう!",
+        "en": "Win the battle against Kunoichi!"
+      },
+      {
+        "index": 177,
+        "id": 177,
+        "jp": "忍び対決～最終戦～",
+        "en": "Shinobi Showdown - Finale"
+      },
+      {
+        "index": 178,
+        "id": 178,
+        "jp": "今回こそ、今回こそは\n負けないッ!\nわたしを見つけてみよ!",
+        "en": "This time, this time I\nwon't lose!\nTry to find me!"
+      },
+      {
+        "index": 179,
+        "id": 179,
+        "jp": "くのいちとのバトルに勝とう!",
+        "en": "Win the battle against Kunoichi!"
+      },
+      {
+        "index": 180,
+        "id": 180,
+        "jp": "ペンダントを取り返してっ☆",
+        "en": "Get Back the Pendants!"
+      },
+      {
+        "index": 181,
+        "id": 181,
+        "jp": "ワイルドラビットに\n商品のペンダントを3つ\n盗られてしまったのー。\n取り返してちょーだい☆",
+        "en": "Wild Rabbits stole 3\npendants I was selling!\nPlease get them back\nfor me!"
+      },
+      {
+        "index": 182,
+        "id": 182,
+        "jp": "ペンダントを3つ集めて、\n依頼人に渡そう!",
+        "en": "Collect 3 Pendants and\ngive them to the client!"
+      },
+      {
+        "index": 183,
+        "id": 183,
+        "jp": "名産品を探してっ☆",
+        "en": "Find the Local Specialty!"
+      },
+      {
+        "index": 184,
+        "id": 184,
+        "jp": "伝説の白銀リンゴの種を\n3つ探してくださいっ!\n高値で買い取りますよ☆",
+        "en": "Please find 3 legendary\nSilver Apple Seeds!\nI'll pay top dollar!"
+      },
+      {
+        "index": 185,
+        "id": 185,
+        "jp": "ねんどろの森で、\n白銀リンゴの種を3つ集めよう!",
+        "en": "Collect 3 Silver Apple Seeds\nin Nendoro Forest!"
+      },
+      {
+        "index": 186,
+        "id": 186,
+        "jp": "森の秘宝",
+        "en": "Forest Treasure"
+      },
+      {
+        "index": 187,
+        "id": 187,
+        "jp": "スターエメラルドを\n見つけてくれますか?\n超高値で買い取ります!",
+        "en": "Could you find a\nStar Emerald for me?\nI'll buy it at a huge price!"
+      },
+      {
+        "index": 188,
+        "id": 188,
+        "jp": "ねんどろの森で、\nスターエメラルドを1つ集めよう!",
+        "en": "Collect 1 Star Emerald\nin Nendoro Forest!"
+      },
+      {
+        "index": 189,
+        "id": 189,
+        "jp": "迷子を捜して!",
+        "en": "Find the Lost Child!"
+      },
+      {
+        "index": 190,
+        "id": 190,
+        "jp": "ピクニックにいったら、\n迷子になっちゃったの…。\n助けてくれませんか…。",
+        "en": "I went on a picnic and\ngot lost...\nCould you help me...?"
+      },
+      {
+        "index": 191,
+        "id": 191,
+        "jp": "ねんどろの森で迷子になった、\n依頼人を救出しよう!",
+        "en": "Rescue the client lost\nin Nendoro Forest!"
+      },
+      {
+        "index": 192,
+        "id": 192,
+        "jp": "ナースの行方",
+        "en": "Where's the Nurse?"
+      },
+      {
+        "index": 193,
+        "id": 193,
+        "jp": "ナースさんに伝えて\nほしいことがあるの。\nナースさんを捜してきて\nくれませんか?",
+        "en": "I have something to tell\nthe Nurse. Could you go\nfind her for me?"
+      },
+      {
+        "index": 194,
+        "id": 194,
+        "jp": "情報を集めて、\nいなくなった人を捜そう!",
+        "en": "Gather info and find the\nmissing person!"
+      },
+      {
+        "index": 195,
+        "id": 195,
+        "jp": "オニ退治",
+        "en": "Ogre Extermination"
+      },
+      {
+        "index": 196,
+        "id": 196,
+        "jp": "ねんどろ洞窟で暴れてる、\nサイクロプスを4体ほど、\n倒してくれ!よろしくです!",
+        "en": "Defeat about 4 Cyclopes\nrunning wild in Nendoro\nCave! Counting on you!"
+      },
+      {
+        "index": 197,
+        "id": 197,
+        "jp": "サイクロプスを4体倒そう!",
+        "en": "Defeat 4 Cyclopes!"
+      },
+      {
+        "index": 198,
+        "id": 198,
+        "jp": "船長の挑戦状",
+        "en": "Captain's Challenge"
+      },
+      {
+        "index": 199,
+        "id": 199,
+        "jp": "我が海賊団の名を騙って、\n悪さをしているようだな。\n成敗してくれる!",
+        "en": "So you're causing trouble\nunder my pirate crew's\nname? I'll punish you!"
+      },
+      {
+        "index": 200,
+        "id": 200,
+        "jp": "海賊とのバトルに勝とう!",
+        "en": "Win the battle against Pirate!"
+      },
+      {
+        "index": 201,
+        "id": 201,
+        "jp": "船長の挑戦状～2通目～",
+        "en": "Captain's Challenge 2"
+      },
+      {
+        "index": 202,
+        "id": 202,
+        "jp": "前回は敗北したが、\n今回こそは負けん。\n再び、勝負だ!",
+        "en": "I lost last time, but\nI won't lose this time.\nFight me again!"
+      },
+      {
+        "index": 203,
+        "id": 203,
+        "jp": "海賊とのバトルに勝とう!",
+        "en": "Win the battle against Pirate!"
+      },
+      {
+        "index": 204,
+        "id": 204,
+        "jp": "船長の挑戦状～3通目～",
+        "en": "Captain's Challenge 3"
+      },
+      {
+        "index": 205,
+        "id": 205,
+        "jp": "もう絶対に負けられん!\n我が団の存続を掛けて、\nもう一回戦って頂きたい!",
+        "en": "I cannot lose again!\nWith my crew's fate on\nthe line, fight me once\nmore!"
+      },
+      {
+        "index": 206,
+        "id": 206,
+        "jp": "海賊とのバトルに勝とう!",
+        "en": "Win the battle against Pirate!"
+      },
+      {
+        "index": 207,
+        "id": 207,
+        "jp": "怪物の落とし物",
+        "en": "Monster Drops"
+      },
+      {
+        "index": 208,
+        "id": 208,
+        "jp": "鬼のツノは薬として\n使えるんです。\n3本ほど持ってきて\nもらえませんか?",
+        "en": "Ogre Horns can be used\nas medicine.\nCould you bring me\nabout 3 of them?"
+      },
+      {
+        "index": 209,
+        "id": 209,
+        "jp": "鬼のツノを3つ集めて、\n依頼人に渡そう!",
+        "en": "Collect 3 Ogre Horns and\ngive them to the client!"
+      },
+      {
+        "index": 210,
+        "id": 210,
+        "jp": "捜索願い",
+        "en": "Search Request"
+      },
+      {
+        "index": 211,
+        "id": 211,
+        "jp": "洞窟に行った生徒が\n2名帰ってこないんです。\nどなたか捜すのを\n手伝ってくれませんか?",
+        "en": "2 students went to the\ncave and haven't returned.\nCould someone help\nsearch for them?"
+      },
+      {
+        "index": 212,
+        "id": 212,
+        "jp": "ねんどろ洞窟で迷子になった\n人を2人救出しよう!",
+        "en": "Rescue the 2 people lost\nin Nendoro Cave!"
+      },
+      {
+        "index": 213,
+        "id": 213,
+        "jp": "遭難信号",
+        "en": "Distress Signal"
+      },
+      {
+        "index": 214,
+        "id": 214,
+        "jp": "冒険家の方が洞窟に\n閉じ込められたそうです。\nどなたか救助に\n行ってもらえませんか?",
+        "en": "An Adventurer is trapped\nin the cave.\nCould someone go\nrescue them?"
+      },
+      {
+        "index": 215,
+        "id": 215,
+        "jp": "ねんどろ洞窟で遭難した人を\n救出しよう!",
+        "en": "Rescue the stranded person\nin Nendoro Cave!"
+      },
+      {
+        "index": 216,
+        "id": 216,
+        "jp": "強くなれるファッション?",
+        "en": "Fashion for Strength?"
+      },
+      {
+        "index": 217,
+        "id": 217,
+        "jp": "ねんどろわーるどイチの\nおしゃれであるわたしに、\n戦場の匂いがする衣装で\n会いに来なさい。",
+        "en": "Come meet me, the most\nfashionable in Nendoro\nWorld, wearing an outfit\nthat evokes the battlefield."
+      },
+      {
+        "index": 218,
+        "id": 218,
+        "jp": "ねんどろ洞窟にいる、\nおしゃれマスターに会いに行こう!",
+        "en": "Meet the Fashion Master\nin Nendoro Cave!"
+      },
+      {
+        "index": 219,
+        "id": 219,
+        "jp": "船長の挑戦状～最後の便り～",
+        "en": "Captain's Final Letter"
+      },
+      {
+        "index": 220,
+        "id": 220,
+        "jp": "海賊団の名を騙って、\n悪さをしている奴らを\n見つけたんだ。\n一緒に戦ってくれ!",
+        "en": "I found the culprits\ncausing trouble under our\npirate crew's name.\nFight alongside me!"
+      },
+      {
+        "index": 221,
+        "id": 221,
+        "jp": "海賊服を着たマネキンたちとの\n連続バトルに勝利しよう!",
+        "en": "Win consecutive battles against\npirate-garbed Mannequins!"
+      },
+      {
+        "index": 222,
+        "id": 222,
+        "jp": "あなぐらの迷宮",
+        "en": "Cavern Labyrinth"
+      },
+      {
+        "index": 223,
+        "id": 223,
+        "jp": "洞窟に無限回廊が\n発生したそうだ。\n勇気ある者に調査を\n依頼したい。",
+        "en": "An Infinite Corridor has\nappeared in the cave.\nWe ask the brave to\ninvestigate."
+      },
+      {
+        "index": 224,
+        "id": 224,
+        "jp": "無限回廊から抜け出そう!",
+        "en": "Escape the Infinite Corridor!"
+      },
+      {
+        "index": 225,
+        "id": 225,
+        "jp": "一つ目の巨人",
+        "en": "One-Eyed Giants"
+      },
+      {
+        "index": 226,
+        "id": 226,
+        "jp": "神殿を荒らそうとする、\nサイクロプスを4体、\nこらしめてください!",
+        "en": "Please teach a lesson to\nthe 4 Cyclopes trying to\nwreck the temple!"
+      },
+      {
+        "index": 227,
+        "id": 227,
+        "jp": "サイクロプスを4体倒そう!",
+        "en": "Defeat 4 Cyclopes!"
+      },
+      {
+        "index": 228,
+        "id": 228,
+        "jp": "神殿のイタズラうさぎ",
+        "en": "Temple Trickster Rabbits"
+      },
+      {
+        "index": 229,
+        "id": 229,
+        "jp": "神殿にイタズラをする\nトリッキーバニーを8体\nやっつけてくれませんか?",
+        "en": "Could you beat up 8\nTricky Bunnies causing\nmischief in the temple?"
+      },
+      {
+        "index": 230,
+        "id": 230,
+        "jp": "トリッキーバニーを8体倒そう!",
+        "en": "Defeat 8 Tricky Bunnies!"
+      },
+      {
+        "index": 231,
+        "id": 231,
+        "jp": "闘牛士の品格",
+        "en": "Matador's Grace"
+      },
+      {
+        "index": 232,
+        "id": 232,
+        "jp": "強き人を捜しています。\n華麗な我が技に\n勝てる自信がある方は\n神殿に来てください。",
+        "en": "Seeking strong foes.\nIf you think you can beat\nmy graceful techniques,\ncome to the temple."
+      },
+      {
+        "index": 233,
+        "id": 233,
+        "jp": "マタドールとのバトルに勝とう!",
+        "en": "Win the battle against Matador!"
+      },
+      {
+        "index": 234,
+        "id": 234,
+        "jp": "闘牛士のプライド",
+        "en": "Matador's Pride"
+      },
+      {
+        "index": 235,
+        "id": 235,
+        "jp": "強き人よ。\n技に磨きをかけた。\nまた勝負してほしい。",
+        "en": "Strong one.\nI have honed my skills.\nFight me again."
+      },
+      {
+        "index": 236,
+        "id": 236,
+        "jp": "マタドールとのバトルに勝とう!",
+        "en": "Win the battle against Matador!"
+      },
+      {
+        "index": 237,
+        "id": 237,
+        "jp": "闘牛士の生きる道",
+        "en": "Way of the Matador"
+      },
+      {
+        "index": 238,
+        "id": 238,
+        "jp": "強き人よ。\n我が技は極まった。\nプライドをかけた、\n最後の勝負をしたい。",
+        "en": "Strong one. My skill has\nreached its peak.\nLet us have a final bout\nwith pride on the line."
+      },
+      {
+        "index": 239,
+        "id": 239,
+        "jp": "マタドールとのバトルに勝とう!",
+        "en": "Win the battle against Matador!"
+      },
+      {
+        "index": 240,
+        "id": 240,
+        "jp": "マネキンの王様",
+        "en": "King of Mannequins"
+      },
+      {
+        "index": 241,
+        "id": 241,
+        "jp": "「マネキン」が神殿で\n暴れています!!\nかなり強いらしいですよ!",
+        "en": "A \"Mannequin\" is running\nwild in the temple!!\nIt's said to be very strong!"
+      },
+      {
+        "index": 242,
+        "id": 242,
+        "jp": "マネキングとのバトルに勝とう!",
+        "en": "Win the battle against Manneking!"
+      },
+      {
+        "index": 243,
+        "id": 243,
+        "jp": "マネキンの帝王",
+        "en": "Emperor of Mannequins"
+      },
+      {
+        "index": 244,
+        "id": 244,
+        "jp": "あの強い「マネキン」が\n再び現れたそうです。\n前回より強いらしいです!",
+        "en": "That strong \"Mannequin\"\nhas appeared again.\nEven stronger than before!"
+      },
+      {
+        "index": 245,
+        "id": 245,
+        "jp": "マネカイザーとのバトルに勝とう!",
+        "en": "Win the battle against Mannekaiser!"
+      },
+      {
+        "index": 246,
+        "id": 246,
+        "jp": "神殿の財宝",
+        "en": "Temple Artifacts"
+      },
+      {
+        "index": 247,
+        "id": 247,
+        "jp": "古代の人が使った、\nイニシエの土器を\n4つ見つけてほしいです。\nよろしくお願いします。",
+        "en": "I'd like you to find 4\nAncient Pots used by\npeople of old.\nThank you in advance."
+      },
+      {
+        "index": 248,
+        "id": 248,
+        "jp": "神殿でイニシエの土器を\n4つ集めよう!",
+        "en": "Collect 4 Ancient Pots\nin the temple!"
+      },
+      {
+        "index": 249,
+        "id": 249,
+        "jp": "セクシーなファッション?",
+        "en": "Sexy Fashion?"
+      },
+      {
+        "index": 250,
+        "id": 250,
+        "jp": "ねんどろわーるどイチの\nおしゃれであるわたしに\nセクシーな衣装で、\n会いに来なさい。",
+        "en": "Come meet me, the most\nfashionable in Nendoro\nWorld, wearing a sexy\noutfit."
+      },
+      {
+        "index": 251,
+        "id": 251,
+        "jp": "神殿にいる、\nおしゃれマスターに会いに行こう!",
+        "en": "Meet the Fashion Master\nin the temple!"
+      },
+      {
+        "index": 252,
+        "id": 252,
+        "jp": "古の迷宮",
+        "en": "Ancient Labyrinth"
+      },
+      {
+        "index": 253,
+        "id": 253,
+        "jp": "古代人が作った思われる\n神殿の無限回廊を\n調査してください。",
+        "en": "Please investigate the\ntemple's Infinite Corridor,\nbelieved built by ancients."
+      },
+      {
+        "index": 254,
+        "id": 254,
+        "jp": "無限回廊から抜け出そう",
+        "en": "Escape the Infinite Corridor."
+      },
+      {
+        "index": 255,
+        "id": 255,
+        "jp": "可愛い盗賊団!?",
+        "en": "Cute Bandits!?"
+      },
+      {
+        "index": 256,
+        "id": 256,
+        "jp": "可愛らしい衣装を着た\n盗賊団が神殿に、\n潜伏しているようです。\nこらしめてください!",
+        "en": "A bandit gang in cute\noutfits is hiding in\nthe temple.\nTeach them a lesson!"
+      },
+      {
+        "index": 257,
+        "id": 257,
+        "jp": "盗賊団員たちとの\n連続バトルに勝利しよう!",
+        "en": "Win consecutive battles\nagainst the Bandit Gang!"
+      },
+      {
+        "index": 258,
+        "id": 258,
+        "jp": "入隊求む!",
+        "en": "Recruits Wanted!"
+      },
+      {
+        "index": 259,
+        "id": 259,
+        "jp": "健全な体と精神を持つ、\n入隊者を募集している。\n入隊を希望する者は\n会いにきてくれ。",
+        "en": "Recruiting enlistees of\nsound mind and body.\nIf you wish to enlist,\ncome see me."
+      },
+      {
+        "index": 260,
+        "id": 260,
+        "jp": "少佐とのバトルに勝とう!",
+        "en": "Win the battle against Major!"
+      },
+      {
+        "index": 261,
+        "id": 261,
+        "jp": "入隊求む!!",
+        "en": "Recruits Wanted!!"
+      },
+      {
+        "index": 262,
+        "id": 262,
+        "jp": "我が軍の少佐を\n倒した者に告ぐ。\n実力を見てみたい。\n会いに来てくれ。",
+        "en": "To whoever defeated our\nMajor: I want to see your\nstrength. Come meet me."
+      },
+      {
+        "index": 263,
+        "id": 263,
+        "jp": "中佐とのバトルに勝とう!",
+        "en": "Win the battle against Lt. Colonel!"
+      },
+      {
+        "index": 264,
+        "id": 264,
+        "jp": "入隊求む!!!",
+        "en": "Recruits Wanted!!!"
+      },
+      {
+        "index": 265,
+        "id": 265,
+        "jp": "我が軍の中佐を\n倒した者に告ぐ。\n是非、入隊してほしい。\n会いに来てくれ。",
+        "en": "To whoever defeated our\nLt. Colonel: we want you\nto enlist. Come see me."
+      },
+      {
+        "index": 266,
+        "id": 266,
+        "jp": "大佐とのバトルに勝とう!",
+        "en": "Win the battle against Colonel!"
+      },
+      {
+        "index": 267,
+        "id": 267,
+        "jp": "森の宝石探し",
+        "en": "Forest Jewel Hunt"
+      },
+      {
+        "index": 268,
+        "id": 268,
+        "jp": "生きる宝石といわれる、\nナナイロアゲハを\n4匹集めて来て\nくれませんか?",
+        "en": "Could you catch 4\nRainbow Swallowtails,\nknown as living jewels?"
+      },
+      {
+        "index": 269,
+        "id": 269,
+        "jp": "りあるの森で、\nナナイロアゲハを4つ集めよう!",
+        "en": "Collect 4 Rainbow Swallowtails\nin Real Forest!"
+      },
+      {
+        "index": 270,
+        "id": 270,
+        "jp": "キノコ泥棒",
+        "en": "Mushroom Thieves"
+      },
+      {
+        "index": 271,
+        "id": 271,
+        "jp": "世界一美味しいキノコ\nウマミダケを\n奪われてしまいました!\n取り返してください!",
+        "en": "My Umamidake, the world's\ntastiest mushrooms, were\nstolen! Get them back!"
+      },
+      {
+        "index": 272,
+        "id": 272,
+        "jp": "ウマミダケを3つ集めて、\n依頼人に渡そう!",
+        "en": "Collect 3 Umamidake and\ngive them to the client!"
+      },
+      {
+        "index": 273,
+        "id": 273,
+        "jp": "友人が帰ってこないんです!",
+        "en": "My Friend Hasn't Returned!"
+      },
+      {
+        "index": 274,
+        "id": 274,
+        "jp": "ピクニックに行った友達と\nはぐれてしまいました…。\nどなたか助けてください。",
+        "en": "I got separated from my\nfriend on a picnic...\nSomeone please help."
+      },
+      {
+        "index": 275,
+        "id": 275,
+        "jp": "りあるの森で迷子になった人を\n救出しよう!",
+        "en": "Rescue the person lost\nin Real Forest!"
+      },
+      {
+        "index": 276,
+        "id": 276,
+        "jp": "軍団結成!",
+        "en": "Army Formation!"
+      },
+      {
+        "index": 277,
+        "id": 277,
+        "jp": "モンスターたちが軍団を\n結成したとの噂です!\n悪さをする前に\nこらしめてください!",
+        "en": "Rumor has it monsters\nformed an army!\nTeach them a lesson\nbefore they cause trouble!"
+      },
+      {
+        "index": 278,
+        "id": 278,
+        "jp": "ホワイトメイジたちとの\n連続バトルに勝利しよう!",
+        "en": "Win consecutive battles\nagainst the White Mages!"
+      },
+      {
+        "index": 279,
+        "id": 279,
+        "jp": "自然の迷宮",
+        "en": "Nature's Labyrinth"
+      },
+      {
+        "index": 280,
+        "id": 280,
+        "jp": "一度入ったら出られない\nといわれる、無限回廊が\n森にあるそうです。\n調査してもらえませんか?",
+        "en": "There's an Infinite\nCorridor in the forest\nnone can escape. Could\nyou investigate?"
+      },
+      {
+        "index": 281,
+        "id": 281,
+        "jp": "無限回廊からぬけだそう",
+        "en": "Escape the Infinite Corridor."
+      },
+      {
+        "index": 282,
+        "id": 282,
+        "jp": "女王の憂鬱",
+        "en": "Queen's Melancholy"
+      },
+      {
+        "index": 283,
+        "id": 283,
+        "jp": "強さも美しさも完璧な\nわたしとお手合わせを\n願えません?",
+        "en": "Care to spar with me,\nperfect in both strength\nand beauty?"
+      },
+      {
+        "index": 284,
+        "id": 284,
+        "jp": "女王様とのバトルに勝とう!",
+        "en": "Win the battle against Queen!"
+      },
+      {
+        "index": 285,
+        "id": 285,
+        "jp": "女王の怒り",
+        "en": "Queen's Wrath"
+      },
+      {
+        "index": 286,
+        "id": 286,
+        "jp": "トレーニングを重ねて\nパワーアップした\nわたしと戦いなさい!!\n負けないんだからっ!!",
+        "en": "Fight me now that I've\npowered up through\ntraining!! I won't lose!!"
+      },
+      {
+        "index": 287,
+        "id": 287,
+        "jp": "女王様とのバトルに勝とう!",
+        "en": "Win the battle against Queen!"
+      },
+      {
+        "index": 288,
+        "id": 288,
+        "jp": "女王の決起",
+        "en": "Queen's Uprising"
+      },
+      {
+        "index": 289,
+        "id": 289,
+        "jp": "これまで負け続けた\nわたしだけど今回は\n一味違うわ…!\n絶対に負けない!",
+        "en": "I've kept losing so far,\nbut this time I'm on\nanother level...!\nI definitely won't lose!"
+      },
+      {
+        "index": 290,
+        "id": 290,
+        "jp": "女王様とのバトルに勝とう!",
+        "en": "Win the battle against Queen!"
+      },
+      {
+        "index": 291,
+        "id": 291,
+        "jp": "ザコハンターの称号",
+        "en": "Minion Hunter's Title"
+      },
+      {
+        "index": 292,
+        "id": 292,
+        "jp": "あなた達、\nとても強いらしいわね。\n実力をみてあげる。",
+        "en": "I hear you're all\nvery strong.\nLet me test your mettle."
+      },
+      {
+        "index": 293,
+        "id": 293,
+        "jp": "ハンターとのバトルに勝とう!",
+        "en": "Win the battle against Hunter!"
+      },
+      {
+        "index": 294,
+        "id": 294,
+        "jp": "ネガクライ城に眠るお宝",
+        "en": "Negacrai Castle Treasure"
+      },
+      {
+        "index": 295,
+        "id": 295,
+        "jp": "倉庫のカギをマネキンに\n盗られてしまったのだ。\n星印のカギを3つ\n誰か取り返してくれ!!",
+        "en": "Mannequins stole my\nwarehouse keys!\nSomeone get back the\n3 Star Keys!!"
+      },
+      {
+        "index": 296,
+        "id": 296,
+        "jp": "星印のカギを3つ集めて、\n依頼人に渡そう!",
+        "en": "Collect 3 Star Keys and\ngive them to the client!"
+      },
+      {
+        "index": 297,
+        "id": 297,
+        "jp": "カギを探してくれ…。",
+        "en": "Find My Keys..."
+      },
+      {
+        "index": 298,
+        "id": 298,
+        "jp": "大事なカードキーを\n失くしてしまった…。\n仲間の分も合わせて3つ、\n誰か探してください…。",
+        "en": "I lost my important\ncard key... Including my\nfriends', please find 3..."
+      },
+      {
+        "index": 299,
+        "id": 299,
+        "jp": "ネガクライ城で、\nカードキーを3つ集めよう!",
+        "en": "Collect 3 Card Keys\nin Negacrai Castle!"
+      },
+      {
+        "index": 300,
+        "id": 300,
+        "jp": "ネガクライ城見学",
+        "en": "Negacrai Castle Tour"
+      },
+      {
+        "index": 301,
+        "id": 301,
+        "jp": "ねんどろ学園の生徒が、\nネガクライ城に\n入ったみたいです。\n救助してもらえますか?",
+        "en": "A Nendoro Academy student\nseems to have entered\nNegacrai Castle.\nCould you rescue them?"
+      },
+      {
+        "index": 302,
+        "id": 302,
+        "jp": "ネガクライ城で迷子になった\n人を救出しよう!",
+        "en": "Rescue the person lost\nin Negacrai Castle!"
+      },
+      {
+        "index": 303,
+        "id": 303,
+        "jp": "美女と鎧",
+        "en": "Beauties & Armor"
+      },
+      {
+        "index": 304,
+        "id": 304,
+        "jp": "鎧の兵を従えた人が、\nネガクライ城で悪い事を\n企んでいるみたいです。\nこらしめてください!",
+        "en": "Someone leading armored\nsoldiers is plotting evil\nin Negacrai Castle.\nTeach them a lesson!"
+      },
+      {
+        "index": 305,
+        "id": 305,
+        "jp": "セクシーレディたちとの\n連続バトルに勝利しよう!",
+        "en": "Win consecutive battles\nagainst the Sexy Ladies!"
+      },
+      {
+        "index": 306,
+        "id": 306,
+        "jp": "白銀鬼",
+        "en": "Silver Ogre"
+      },
+      {
+        "index": 307,
+        "id": 307,
+        "jp": "ホワイトオーガを\n退治してください!\n4体ほど倒せば、\n大人しくなるはずです。",
+        "en": "Please drive off the\nWhite Ogres! Defeating\n4 should quiet them down."
+      },
+      {
+        "index": 308,
+        "id": 308,
+        "jp": "ホワイトオーガを4体倒そう!",
+        "en": "Defeat 4 White Ogres!"
+      },
+      {
+        "index": 309,
+        "id": 309,
+        "jp": "時をかける戦士",
+        "en": "Time-Traveling Warrior"
+      },
+      {
+        "index": 310,
+        "id": 310,
+        "jp": "現代の実力者と、\n戦ってみたいので、\n会いに来てください。",
+        "en": "I wish to test my might\nagainst this era's\nstrongest. Come see me."
+      },
+      {
+        "index": 311,
+        "id": 311,
+        "jp": "未来戦士とのバトルに勝とう!",
+        "en": "Win the battle against Future Soldier!"
+      },
+      {
+        "index": 312,
+        "id": 312,
+        "jp": "時をかける戦士パート2",
+        "en": "Time-Traveling Warrior 2"
+      },
+      {
+        "index": 313,
+        "id": 313,
+        "jp": "この時代の者は\nなかなか手強いようだ。\n部下の代わりにわたしが\n相手になります。",
+        "en": "Warriors of this era are\nquite tough. I shall face\nyou in my underlings' place."
+      },
+      {
+        "index": 314,
+        "id": 314,
+        "jp": "未来戦士とのバトルに勝とう!",
+        "en": "Win the battle against Future Soldier!"
+      },
+      {
+        "index": 315,
+        "id": 315,
+        "jp": "時をかける戦士パート3",
+        "en": "Time-Traveling Warrior 3"
+      },
+      {
+        "index": 316,
+        "id": 316,
+        "jp": "部下達が世話になった。\n今回はボスである\nわたしが相手になろう。",
+        "en": "You gave my underlings\ntrouble. Now I, the boss,\nshall be your opponent."
+      },
+      {
+        "index": 317,
+        "id": 317,
+        "jp": "未来戦士とのバトルに勝とう!",
+        "en": "Win the battle against Future Soldier!"
+      },
+      {
+        "index": 318,
+        "id": 318,
+        "jp": "隠された財宝",
+        "en": "Hidden Treasure"
+      },
+      {
+        "index": 319,
+        "id": 319,
+        "jp": "パワーストーン。\nそれは美しい石。\n2つ見つけた人には、\n高額の報酬を与える。",
+        "en": "Power Stones. Such\nbeautiful gems. I'll pay\nhandsomely to anyone\nwho finds 2."
+      },
+      {
+        "index": 320,
+        "id": 320,
+        "jp": "ネガクライ迷宮で、\nパワーストーンを2つ集めよう!",
+        "en": "Collect 2 Power Stones\nin Negacrai Labyrinth!"
+      },
+      {
+        "index": 321,
+        "id": 321,
+        "jp": "スネたボス",
+        "en": "Sulking Boss"
+      },
+      {
+        "index": 322,
+        "id": 322,
+        "jp": "戦いに負けたボスが…\nスネて家出しちゃった…。\nなぐさめてくれません?",
+        "en": "The boss lost a fight,\nsulked, and ran away...\nCould you cheer them up?"
+      },
+      {
+        "index": 323,
+        "id": 323,
+        "jp": "ボスを元気付けてあげよう!",
+        "en": "Cheer up the boss!"
+      },
+      {
+        "index": 324,
+        "id": 324,
+        "jp": "マネキンコロシアム",
+        "en": "Mannequin Colosseum"
+      },
+      {
+        "index": 325,
+        "id": 325,
+        "jp": "マネキンが集まって\n何か企んでいるそうです。\n何かやらかす前に、\nやつらを止めてください!",
+        "en": "Mannequins are gathering\nand plotting something.\nStop them before they\ncause trouble!"
+      },
+      {
+        "index": 326,
+        "id": 326,
+        "jp": "様々なマネキンたちとの\n連続バトルに勝利しよう!",
+        "en": "Win consecutive battles\nagainst various Mannequins!"
+      },
+      {
+        "index": 327,
+        "id": 327,
+        "jp": "フェイトの挑戦状",
+        "en": "Fate's Challenge"
+      },
+      {
+        "index": 328,
+        "id": 328,
+        "jp": "名有りボスバトル",
+        "en": "Named Boss Battle"
+      },
+      {
+        "index": 329,
+        "id": 329,
+        "jp": "保留",
+        "en": "TBD"
+      },
+      {
+        "index": 330,
+        "id": 330,
+        "jp": "アルフの挑戦状",
+        "en": "Arf's Challenge"
+      },
+      {
+        "index": 331,
+        "id": 331,
+        "jp": "名有りボスバトル",
+        "en": "Named Boss Battle"
+      },
+      {
+        "index": 332,
+        "id": 332,
+        "jp": "保留",
+        "en": "TBD"
+      },
+      {
+        "index": 333,
+        "id": 333,
+        "jp": "魔法少女と使い魔",
+        "en": "Magical Girl & Familiar"
+      },
+      {
+        "index": 334,
+        "id": 334,
+        "jp": "名有りボスバトル",
+        "en": "Named Boss Battle"
+      },
+      {
+        "index": 335,
+        "id": 335,
+        "jp": "保留",
+        "en": "TBD"
+      },
+      {
+        "index": 336,
+        "id": 336,
+        "jp": "ライダーの挑戦状",
+        "en": "Rider's Challenge"
+      },
+      {
+        "index": 337,
+        "id": 337,
+        "jp": "名有りボスバトル",
+        "en": "Named Boss Battle"
+      },
+      {
+        "index": 338,
+        "id": 338,
+        "jp": "保留",
+        "en": "TBD"
+      },
+      {
+        "index": 339,
+        "id": 339,
+        "jp": "魔理沙の挑戦状",
+        "en": "Marisa's Challenge"
+      },
+      {
+        "index": 340,
+        "id": 340,
+        "jp": "名有りボスバトル",
+        "en": "Named Boss Battle"
+      },
+      {
+        "index": 341,
+        "id": 341,
+        "jp": "保留",
+        "en": "TBD"
+      },
+      {
+        "index": 342,
+        "id": 342,
+        "jp": "レミリアの挑戦状",
+        "en": "Remilia's Challenge"
+      },
+      {
+        "index": 343,
+        "id": 343,
+        "jp": "名有りボスバトル",
+        "en": "Named Boss Battle"
+      },
+      {
+        "index": 344,
+        "id": 344,
+        "jp": "保留",
+        "en": "TBD"
+      },
+      {
+        "index": 345,
+        "id": 345,
+        "jp": "弾幕大展開",
+        "en": "Full Danmaku Barrage"
+      },
+      {
+        "index": 346,
+        "id": 346,
+        "jp": "名有りボスバトル",
+        "en": "Named Boss Battle"
+      },
+      {
+        "index": 347,
+        "id": 347,
+        "jp": "保留",
+        "en": "TBD"
+      },
+      {
+        "index": 348,
+        "id": 348,
+        "jp": "デッドマスターの挑戦状",
+        "en": "Dead Master's Challenge"
+      },
+      {
+        "index": 349,
+        "id": 349,
+        "jp": "名有りボスバトル",
+        "en": "Named Boss Battle"
+      },
+      {
+        "index": 350,
+        "id": 350,
+        "jp": "保留",
+        "en": "TBD"
+      },
+      {
+        "index": 351,
+        "id": 351,
+        "jp": "ブラックゴールドソーの挑戦状",
+        "en": "Black Gold Saw's Challenge"
+      },
+      {
+        "index": 352,
+        "id": 352,
+        "jp": "名有りボスバトル",
+        "en": "Named Boss Battle"
+      },
+      {
+        "index": 353,
+        "id": 353,
+        "jp": "保留",
+        "en": "TBD"
+      },
+      {
+        "index": 354,
+        "id": 354,
+        "jp": "鎌と剣の乱舞",
+        "en": "Dance of Scythe & Blade"
+      },
+      {
+        "index": 355,
+        "id": 355,
+        "jp": "名有りボスバトル",
+        "en": "Named Boss Battle"
+      },
+      {
+        "index": 356,
+        "id": 356,
+        "jp": "保留",
+        "en": "TBD"
+      },
+      {
+        "index": 357,
+        "id": 357,
+        "jp": "イセコッツの挑戦状",
+        "en": "Isecotz's Challenge"
+      },
+      {
+        "index": 358,
+        "id": 358,
+        "jp": "名有りボスバトル",
+        "en": "Named Boss Battle"
+      },
+      {
+        "index": 359,
+        "id": 359,
+        "jp": "保留",
+        "en": "TBD"
+      },
+      {
+        "index": 360,
+        "id": 360,
+        "jp": "パプキーナの挑戦状",
+        "en": "Papkina's Challenge"
+      },
+      {
+        "index": 361,
+        "id": 361,
+        "jp": "名有りボスバトル",
+        "en": "Named Boss Battle"
+      },
+      {
+        "index": 362,
+        "id": 362,
+        "jp": "保留",
+        "en": "TBD"
+      },
+      {
+        "index": 363,
+        "id": 363,
+        "jp": "コクレイの挑戦状",
+        "en": "Kokurei's Challenge"
+      },
+      {
+        "index": 364,
+        "id": 364,
+        "jp": "名有りボスバトル",
+        "en": "Named Boss Battle"
+      },
+      {
+        "index": 365,
+        "id": 365,
+        "jp": "保留",
+        "en": "TBD"
+      },
+      {
+        "index": 366,
+        "id": 366,
+        "jp": "ネガクライの挑戦状",
+        "en": "Negacrai's Challenge"
+      },
+      {
+        "index": 367,
+        "id": 367,
+        "jp": "保留",
+        "en": "TBD"
+      },
+      {
+        "index": 368,
+        "id": 368,
+        "jp": "ボスを倒そう",
+        "en": "Defeat the boss."
+      },
+      {
+        "index": 369,
+        "id": 369,
+        "jp": "恐怖!学校の怪談!",
+        "en": "Terror! School Ghost Stories!"
+      },
+      {
+        "index": 370,
+        "id": 370,
+        "jp": "学園に現れたお化けを\nひたすら倒せ!\nペアと力を合わせて\n道を切り開こう!\n※[COL SYS_NAM]ダウンロードコンテンツ[COL SYS_DEF]",
+        "en": "Defeat the ghosts at\nthe academy nonstop!\nWork with your partner\nto carve a path!\n*[COL SYS_NAM]DLC[COL SYS_DEF]"
+      },
+      {
+        "index": 371,
+        "id": 371,
+        "jp": "スケルトン、サイクロプス、\nフォーアイズを10体ずつ倒そう!",
+        "en": "Defeat 10 each of Skeletons,\nCyclopes, and Four-Eyes!"
+      },
+      {
+        "index": 372,
+        "id": 372,
+        "jp": "追跡!くのいち3姉妹!",
+        "en": "Chase! 3 Kunoichi Sisters!"
+      },
+      {
+        "index": 373,
+        "id": 373,
+        "jp": "くのいち3姉妹が持つ、\n秘伝書を3つ手に入れろ!\nすぐ逃げてしまうので、\n速攻で仕留めよう!\n※[COL SYS_NAM]ダウンロードコンテンツ[COL SYS_DEF]",
+        "en": "Claim the 3 Secret Scrolls\nheld by the Kunoichi Trio!\nThey flee quickly, so\nfinish them fast!\n*[COL SYS_NAM]DLC[COL SYS_DEF]"
+      },
+      {
+        "index": 374,
+        "id": 374,
+        "jp": "くのいち3姉妹を倒して、\n秘伝書を手に入れよう!",
+        "en": "Defeat the 3 Kunoichi Sisters\nand obtain the Secret Scrolls!"
+      },
+      {
+        "index": 375,
+        "id": 375,
+        "jp": "発見!海賊の秘宝!",
+        "en": "Found! Pirate's Treasure!"
+      },
+      {
+        "index": 376,
+        "id": 376,
+        "jp": "海賊が隠し持つ\n秘宝を集めよう!\nお宝のほかに\nあんなアイテムも…?!\n※[COL SYS_NAM]ダウンロードコンテンツ[COL SYS_DEF]",
+        "en": "Collect the hidden\ntreasure of the pirates!\nBesides treasure, maybe\neven THAT item...?!\n*[COL SYS_NAM]DLC[COL SYS_DEF]"
+      },
+      {
+        "index": 377,
+        "id": 377,
+        "jp": "海賊が持つ、\nナゾの秘宝を3つ入手しよう!",
+        "en": "Obtain 3 Mysterious Treasures\nheld by the pirates!"
+      },
+      {
+        "index": 378,
+        "id": 378,
+        "jp": "闘魂!バトルチャンピオン!",
+        "en": "Fighting Spirit! Champion!"
+      },
+      {
+        "index": 379,
+        "id": 379,
+        "jp": "1VS1のガチンコバトル!\n襲いかかる刺客を退け、\n栄冠を手にしよう!\n※[COL SYS_NAM]ダウンロードコンテンツ[COL SYS_DEF]",
+        "en": "A serious 1-vs-1 clash!\nFend off attacking foes\nand claim the crown!\n*[COL SYS_NAM]DLC[COL SYS_DEF]"
+      },
+      {
+        "index": 380,
+        "id": 380,
+        "jp": "格闘王たちとの\n連続バトルに勝利しよう!",
+        "en": "Win consecutive battles\nagainst the Martial Kings!"
+      },
+      {
+        "index": 381,
+        "id": 381,
+        "jp": "美味!グルメファイト!",
+        "en": "Tasty! Gourmet Fight!"
+      },
+      {
+        "index": 382,
+        "id": 382,
+        "jp": "コック王からの挑戦状!\n料理人たちとの\nグルメファイトに勝って、\n奇跡の一品を味わおう!\n※[COL SYS_NAM]ダウンロードコンテンツ[COL SYS_DEF]",
+        "en": "A challenge from the\nChef King! Beat the chefs\nin a Gourmet Fight and\ntaste a miracle dish!\n*[COL SYS_NAM]DLC[COL SYS_DEF]"
+      },
+      {
+        "index": 383,
+        "id": 383,
+        "jp": "コック王たちとの\n連続バトルに勝利しよう!",
+        "en": "Win consecutive battles\nagainst the Chef Kings!"
+      },
+      {
+        "index": 384,
+        "id": 384,
+        "jp": "チェック用ダミー",
+        "en": "Check Dummy"
+      },
+      {
+        "index": 385,
+        "id": 385,
+        "jp": "チェック用ダミー",
+        "en": "Check Dummy"
+      },
+      {
+        "index": 386,
+        "id": 386,
+        "jp": "チェック用ダミー",
+        "en": "Check Dummy"
+      },
+      {
+        "index": 387,
+        "id": 387,
+        "jp": "フリーマップ1",
+        "en": "Free Map 1"
+      },
+      {
+        "index": 388,
+        "id": 388,
+        "jp": "ここに、フリーマップ1の内容を\n表示して下さい。",
+        "en": "Display Free Map 1\ndetails here."
+      },
+      {
+        "index": 389,
+        "id": 389,
+        "jp": "ここに、フリーマップ1の成功条件を\n表示して下さい。",
+        "en": "Display Free Map 1\nclear conditions here."
+      },
+      {
+        "index": 390,
+        "id": 390,
+        "jp": "フリーマップ2",
+        "en": "Free Map 2"
+      },
+      {
+        "index": 391,
+        "id": 391,
+        "jp": "ここに、フリーマップ2の内容を\n表示して下さい。",
+        "en": "Display Free Map 2\ndetails here."
+      },
+      {
+        "index": 392,
+        "id": 392,
+        "jp": "ここに、フリーマップ2の成功条件を\n表示して下さい。",
+        "en": "Display Free Map 2\nclear conditions here."
+      },
+      {
+        "index": 393,
+        "id": 393,
+        "jp": "100階ダンジョン",
+        "en": "100-Floor Dungeon"
+      },
+      {
+        "index": 394,
+        "id": 394,
+        "jp": "100階制覇を目指そう!",
+        "en": "Aim to conquer Floor 100!"
+      },
+      {
+        "index": 395,
+        "id": 395,
+        "jp": "100階に到達する。",
+        "en": "Reach Floor 100."
+      }
+    ]
+  }
+}

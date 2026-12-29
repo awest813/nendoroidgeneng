@@ -1,0 +1,3479 @@
+{
+  "msg_equip_skill_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_equip_skill_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "力+5",
+        "en": "Strength +5"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "力がアップする。",
+        "en": "Increases Strength."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "力+10",
+        "en": "Strength +10"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "力がアップする。",
+        "en": "Increases Strength."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "力+15",
+        "en": "Strength +15"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "力がアップする。",
+        "en": "Increases Strength."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "力+20",
+        "en": "Strength +20"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "力がアップする。",
+        "en": "Increases Strength."
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "力+25",
+        "en": "Strength +25"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "力がアップする。",
+        "en": "Increases Strength."
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "力+30",
+        "en": "Strength +30"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "力がアップする。",
+        "en": "Increases Strength."
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "可愛さ+5",
+        "en": "Cuteness +5"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "可愛さがアップする。",
+        "en": "Increases Cuteness."
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "可愛さ+10",
+        "en": "Cuteness +10"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "可愛さがアップする。",
+        "en": "Increases Cuteness."
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "可愛さ+15",
+        "en": "Cuteness +15"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "可愛さがアップする。",
+        "en": "Increases Cuteness."
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "可愛さ+20",
+        "en": "Cuteness +20"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "可愛さがアップする。",
+        "en": "Increases Cuteness."
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "可愛さ+25",
+        "en": "Cuteness +25"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "可愛さがアップする。",
+        "en": "Increases Cuteness."
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "可愛さ+30",
+        "en": "Cuteness +30"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "可愛さがアップする。",
+        "en": "Increases Cuteness."
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "頑丈さ+5",
+        "en": "Toughness +5"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "頑丈さがアップする。",
+        "en": "Increases Toughness."
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "頑丈さ+10",
+        "en": "Toughness +10"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "頑丈さがアップする。",
+        "en": "Increases Toughness."
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "頑丈さ+15",
+        "en": "Toughness +15"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "頑丈さがアップする。",
+        "en": "Increases Toughness."
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "頑丈さ+20",
+        "en": "Toughness +20"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "頑丈さがアップする。",
+        "en": "Increases Toughness."
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "頑丈さ+25",
+        "en": "Toughness +25"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "頑丈さがアップする。",
+        "en": "Increases Toughness."
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "頑丈さ+30",
+        "en": "Toughness +30"
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "頑丈さがアップする。",
+        "en": "Increases Toughness."
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "素早さ+5",
+        "en": "Speed +5"
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "素早さがアップする。",
+        "en": "Increases Speed."
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "素早さ+10",
+        "en": "Speed +10"
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "素早さがアップする。",
+        "en": "Increases Speed."
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "素早さ+15",
+        "en": "Speed +15"
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "素早さがアップする。",
+        "en": "Increases Speed."
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "素早さ+20",
+        "en": "Speed +20"
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "素早さがアップする。",
+        "en": "Increases Speed."
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "素早さ+25",
+        "en": "Speed +25"
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "素早さがアップする。",
+        "en": "Increases Speed."
+      },
+      {
+        "index": 46,
+        "id": 46,
+        "jp": "素早さ+30",
+        "en": "Speed +30"
+      },
+      {
+        "index": 47,
+        "id": 47,
+        "jp": "素早さがアップする。",
+        "en": "Increases Speed."
+      },
+      {
+        "index": 48,
+        "id": 48,
+        "jp": "心+5",
+        "en": "Spirit +5"
+      },
+      {
+        "index": 49,
+        "id": 49,
+        "jp": "心がアップする。",
+        "en": "Increases Spirit."
+      },
+      {
+        "index": 50,
+        "id": 50,
+        "jp": "心+10",
+        "en": "Spirit +10"
+      },
+      {
+        "index": 51,
+        "id": 51,
+        "jp": "心がアップする。",
+        "en": "Increases Spirit."
+      },
+      {
+        "index": 52,
+        "id": 52,
+        "jp": "心+15",
+        "en": "Spirit +15"
+      },
+      {
+        "index": 53,
+        "id": 53,
+        "jp": "心がアップする。",
+        "en": "Increases Spirit."
+      },
+      {
+        "index": 54,
+        "id": 54,
+        "jp": "心+20",
+        "en": "Spirit +20"
+      },
+      {
+        "index": 55,
+        "id": 55,
+        "jp": "心がアップする。",
+        "en": "Increases Spirit."
+      },
+      {
+        "index": 56,
+        "id": 56,
+        "jp": "心+25",
+        "en": "Spirit +25"
+      },
+      {
+        "index": 57,
+        "id": 57,
+        "jp": "心がアップする。",
+        "en": "Increases Spirit."
+      },
+      {
+        "index": 58,
+        "id": 58,
+        "jp": "心+30",
+        "en": "Spirit +30"
+      },
+      {
+        "index": 59,
+        "id": 59,
+        "jp": "心がアップする。",
+        "en": "Increases Spirit."
+      },
+      {
+        "index": 60,
+        "id": 60,
+        "jp": "運+5",
+        "en": "Luck +5"
+      },
+      {
+        "index": 61,
+        "id": 61,
+        "jp": "運がアップする。",
+        "en": "Increases Luck."
+      },
+      {
+        "index": 62,
+        "id": 62,
+        "jp": "運+10",
+        "en": "Luck +10"
+      },
+      {
+        "index": 63,
+        "id": 63,
+        "jp": "運がアップする。",
+        "en": "Increases Luck."
+      },
+      {
+        "index": 64,
+        "id": 64,
+        "jp": "運+15",
+        "en": "Luck +15"
+      },
+      {
+        "index": 65,
+        "id": 65,
+        "jp": "運がアップする。",
+        "en": "Increases Luck."
+      },
+      {
+        "index": 66,
+        "id": 66,
+        "jp": "運+20",
+        "en": "Luck +20"
+      },
+      {
+        "index": 67,
+        "id": 67,
+        "jp": "運がアップする。",
+        "en": "Increases Luck."
+      },
+      {
+        "index": 68,
+        "id": 68,
+        "jp": "運+25",
+        "en": "Luck +25"
+      },
+      {
+        "index": 69,
+        "id": 69,
+        "jp": "運がアップする。",
+        "en": "Increases Luck."
+      },
+      {
+        "index": 70,
+        "id": 70,
+        "jp": "運+30",
+        "en": "Luck +30"
+      },
+      {
+        "index": 71,
+        "id": 71,
+        "jp": "運がアップする。",
+        "en": "Increases Luck."
+      },
+      {
+        "index": 72,
+        "id": 72,
+        "jp": "最大HP+5%",
+        "en": "Max HP +5%"
+      },
+      {
+        "index": 73,
+        "id": 73,
+        "jp": "最大HPがアップする。",
+        "en": "Increases Max HP."
+      },
+      {
+        "index": 74,
+        "id": 74,
+        "jp": "最大HP+10%",
+        "en": "Max HP +10%"
+      },
+      {
+        "index": 75,
+        "id": 75,
+        "jp": "最大HPがアップする。",
+        "en": "Increases Max HP."
+      },
+      {
+        "index": 76,
+        "id": 76,
+        "jp": "最大HP+20%",
+        "en": "Max HP +20%"
+      },
+      {
+        "index": 77,
+        "id": 77,
+        "jp": "最大HPがアップする。",
+        "en": "Increases Max HP."
+      },
+      {
+        "index": 78,
+        "id": 78,
+        "jp": "最大HP+30%",
+        "en": "Max HP +30%"
+      },
+      {
+        "index": 79,
+        "id": 79,
+        "jp": "最大HPがアップする。",
+        "en": "Increases Max HP."
+      },
+      {
+        "index": 80,
+        "id": 80,
+        "jp": "最大HP+40%",
+        "en": "Max HP +40%"
+      },
+      {
+        "index": 81,
+        "id": 81,
+        "jp": "最大HPがアップする。",
+        "en": "Increases Max HP."
+      },
+      {
+        "index": 82,
+        "id": 82,
+        "jp": "最大HP+50%",
+        "en": "Max HP +50%"
+      },
+      {
+        "index": 83,
+        "id": 83,
+        "jp": "最大HPがアップする。",
+        "en": "Increases Max HP."
+      },
+      {
+        "index": 84,
+        "id": 84,
+        "jp": "力-5",
+        "en": "Strength -5"
+      },
+      {
+        "index": 85,
+        "id": 85,
+        "jp": "力がダウンする。",
+        "en": "Decreases Strength."
+      },
+      {
+        "index": 86,
+        "id": 86,
+        "jp": "力-10",
+        "en": "Strength -10"
+      },
+      {
+        "index": 87,
+        "id": 87,
+        "jp": "力がダウンする。",
+        "en": "Decreases Strength."
+      },
+      {
+        "index": 88,
+        "id": 88,
+        "jp": "力-15",
+        "en": "Strength -15"
+      },
+      {
+        "index": 89,
+        "id": 89,
+        "jp": "力がダウンする。",
+        "en": "Decreases Strength."
+      },
+      {
+        "index": 90,
+        "id": 90,
+        "jp": "力-20",
+        "en": "Strength -20"
+      },
+      {
+        "index": 91,
+        "id": 91,
+        "jp": "力がダウンする。",
+        "en": "Decreases Strength."
+      },
+      {
+        "index": 92,
+        "id": 92,
+        "jp": "力-25",
+        "en": "Strength -25"
+      },
+      {
+        "index": 93,
+        "id": 93,
+        "jp": "力がダウンする。",
+        "en": "Decreases Strength."
+      },
+      {
+        "index": 94,
+        "id": 94,
+        "jp": "力-30",
+        "en": "Strength -30"
+      },
+      {
+        "index": 95,
+        "id": 95,
+        "jp": "力がダウンする。",
+        "en": "Decreases Strength."
+      },
+      {
+        "index": 96,
+        "id": 96,
+        "jp": "可愛さ-5",
+        "en": "Cuteness -5"
+      },
+      {
+        "index": 97,
+        "id": 97,
+        "jp": "可愛さがダウンする。",
+        "en": "Decreases Cuteness."
+      },
+      {
+        "index": 98,
+        "id": 98,
+        "jp": "可愛さ-10",
+        "en": "Cuteness -10"
+      },
+      {
+        "index": 99,
+        "id": 99,
+        "jp": "可愛さがダウンする。",
+        "en": "Decreases Cuteness."
+      },
+      {
+        "index": 100,
+        "id": 100,
+        "jp": "可愛さ-15",
+        "en": "Cuteness -15"
+      },
+      {
+        "index": 101,
+        "id": 101,
+        "jp": "可愛さがダウンする。",
+        "en": "Decreases Cuteness."
+      },
+      {
+        "index": 102,
+        "id": 102,
+        "jp": "可愛さ-20",
+        "en": "Cuteness -20"
+      },
+      {
+        "index": 103,
+        "id": 103,
+        "jp": "可愛さがダウンする。",
+        "en": "Decreases Cuteness."
+      },
+      {
+        "index": 104,
+        "id": 104,
+        "jp": "可愛さ-25",
+        "en": "Cuteness -25"
+      },
+      {
+        "index": 105,
+        "id": 105,
+        "jp": "可愛さがダウンする。",
+        "en": "Decreases Cuteness."
+      },
+      {
+        "index": 106,
+        "id": 106,
+        "jp": "可愛さ-30",
+        "en": "Cuteness -30"
+      },
+      {
+        "index": 107,
+        "id": 107,
+        "jp": "可愛さがダウンする。",
+        "en": "Decreases Cuteness."
+      },
+      {
+        "index": 108,
+        "id": 108,
+        "jp": "頑丈さ-5",
+        "en": "Toughness -5"
+      },
+      {
+        "index": 109,
+        "id": 109,
+        "jp": "頑丈さがダウンする。",
+        "en": "Decreases Toughness."
+      },
+      {
+        "index": 110,
+        "id": 110,
+        "jp": "頑丈さ-10",
+        "en": "Toughness -10"
+      },
+      {
+        "index": 111,
+        "id": 111,
+        "jp": "頑丈さがダウンする。",
+        "en": "Decreases Toughness."
+      },
+      {
+        "index": 112,
+        "id": 112,
+        "jp": "頑丈さ-15",
+        "en": "Toughness -15"
+      },
+      {
+        "index": 113,
+        "id": 113,
+        "jp": "頑丈さがダウンする。",
+        "en": "Decreases Toughness."
+      },
+      {
+        "index": 114,
+        "id": 114,
+        "jp": "頑丈さ-20",
+        "en": "Toughness -20"
+      },
+      {
+        "index": 115,
+        "id": 115,
+        "jp": "頑丈さがダウンする。",
+        "en": "Decreases Toughness."
+      },
+      {
+        "index": 116,
+        "id": 116,
+        "jp": "頑丈さ-25",
+        "en": "Toughness -25"
+      },
+      {
+        "index": 117,
+        "id": 117,
+        "jp": "頑丈さがダウンする。",
+        "en": "Decreases Toughness."
+      },
+      {
+        "index": 118,
+        "id": 118,
+        "jp": "頑丈さ-30",
+        "en": "Toughness -30"
+      },
+      {
+        "index": 119,
+        "id": 119,
+        "jp": "頑丈さがダウンする。",
+        "en": "Decreases Toughness."
+      },
+      {
+        "index": 120,
+        "id": 120,
+        "jp": "素早さ-5",
+        "en": "Speed -5"
+      },
+      {
+        "index": 121,
+        "id": 121,
+        "jp": "素早さがダウンする。",
+        "en": "Decreases Speed."
+      },
+      {
+        "index": 122,
+        "id": 122,
+        "jp": "素早さ-10",
+        "en": "Speed -10"
+      },
+      {
+        "index": 123,
+        "id": 123,
+        "jp": "素早さがダウンする。",
+        "en": "Decreases Speed."
+      },
+      {
+        "index": 124,
+        "id": 124,
+        "jp": "素早さ-15",
+        "en": "Speed -15"
+      },
+      {
+        "index": 125,
+        "id": 125,
+        "jp": "素早さがダウンする。",
+        "en": "Decreases Speed."
+      },
+      {
+        "index": 126,
+        "id": 126,
+        "jp": "素早さ-20",
+        "en": "Speed -20"
+      },
+      {
+        "index": 127,
+        "id": 127,
+        "jp": "素早さがダウンする。",
+        "en": "Decreases Speed."
+      },
+      {
+        "index": 128,
+        "id": 128,
+        "jp": "素早さ-25",
+        "en": "Speed -25"
+      },
+      {
+        "index": 129,
+        "id": 129,
+        "jp": "素早さがダウンする。",
+        "en": "Decreases Speed."
+      },
+      {
+        "index": 130,
+        "id": 130,
+        "jp": "素早さ-30",
+        "en": "Speed -30"
+      },
+      {
+        "index": 131,
+        "id": 131,
+        "jp": "素早さがダウンする。",
+        "en": "Decreases Speed."
+      },
+      {
+        "index": 132,
+        "id": 132,
+        "jp": "心-5",
+        "en": "Spirit -5"
+      },
+      {
+        "index": 133,
+        "id": 133,
+        "jp": "心がダウンする。",
+        "en": "Decreases Spirit."
+      },
+      {
+        "index": 134,
+        "id": 134,
+        "jp": "心-10",
+        "en": "Spirit -10"
+      },
+      {
+        "index": 135,
+        "id": 135,
+        "jp": "心がダウンする。",
+        "en": "Decreases Spirit."
+      },
+      {
+        "index": 136,
+        "id": 136,
+        "jp": "心-15",
+        "en": "Spirit -15"
+      },
+      {
+        "index": 137,
+        "id": 137,
+        "jp": "心がダウンする。",
+        "en": "Decreases Spirit."
+      },
+      {
+        "index": 138,
+        "id": 138,
+        "jp": "心-20",
+        "en": "Spirit -20"
+      },
+      {
+        "index": 139,
+        "id": 139,
+        "jp": "心がダウンする。",
+        "en": "Decreases Spirit."
+      },
+      {
+        "index": 140,
+        "id": 140,
+        "jp": "心-25",
+        "en": "Spirit -25"
+      },
+      {
+        "index": 141,
+        "id": 141,
+        "jp": "心がダウンする。",
+        "en": "Decreases Spirit."
+      },
+      {
+        "index": 142,
+        "id": 142,
+        "jp": "心-30",
+        "en": "Spirit -30"
+      },
+      {
+        "index": 143,
+        "id": 143,
+        "jp": "心がダウンする。",
+        "en": "Decreases Spirit."
+      },
+      {
+        "index": 144,
+        "id": 144,
+        "jp": "運-5",
+        "en": "Luck -5"
+      },
+      {
+        "index": 145,
+        "id": 145,
+        "jp": "運がダウンする。",
+        "en": "Decreases Luck."
+      },
+      {
+        "index": 146,
+        "id": 146,
+        "jp": "運-10",
+        "en": "Luck -10"
+      },
+      {
+        "index": 147,
+        "id": 147,
+        "jp": "運がダウンする。",
+        "en": "Decreases Luck."
+      },
+      {
+        "index": 148,
+        "id": 148,
+        "jp": "運-15",
+        "en": "Luck -15"
+      },
+      {
+        "index": 149,
+        "id": 149,
+        "jp": "運がダウンする。",
+        "en": "Decreases Luck."
+      },
+      {
+        "index": 150,
+        "id": 150,
+        "jp": "運-20",
+        "en": "Luck -20"
+      },
+      {
+        "index": 151,
+        "id": 151,
+        "jp": "運がダウンする。",
+        "en": "Decreases Luck."
+      },
+      {
+        "index": 152,
+        "id": 152,
+        "jp": "運-25",
+        "en": "Luck -25"
+      },
+      {
+        "index": 153,
+        "id": 153,
+        "jp": "運がダウンする。",
+        "en": "Decreases Luck."
+      },
+      {
+        "index": 154,
+        "id": 154,
+        "jp": "運-30",
+        "en": "Luck -30"
+      },
+      {
+        "index": 155,
+        "id": 155,
+        "jp": "運がダウンする。",
+        "en": "Decreases Luck."
+      },
+      {
+        "index": 156,
+        "id": 156,
+        "jp": "最大HP-5%",
+        "en": "Max HP -5%"
+      },
+      {
+        "index": 157,
+        "id": 157,
+        "jp": "最大HPがダウンする。",
+        "en": "Decreases Max HP."
+      },
+      {
+        "index": 158,
+        "id": 158,
+        "jp": "最大HP-10%",
+        "en": "Max HP -10%"
+      },
+      {
+        "index": 159,
+        "id": 159,
+        "jp": "最大HPがダウンする。",
+        "en": "Decreases Max HP."
+      },
+      {
+        "index": 160,
+        "id": 160,
+        "jp": "最大HP-20%",
+        "en": "Max HP -20%"
+      },
+      {
+        "index": 161,
+        "id": 161,
+        "jp": "最大HPがダウンする。",
+        "en": "Decreases Max HP."
+      },
+      {
+        "index": 162,
+        "id": 162,
+        "jp": "最大HP-30%",
+        "en": "Max HP -30%"
+      },
+      {
+        "index": 163,
+        "id": 163,
+        "jp": "最大HPがダウンする。",
+        "en": "Decreases Max HP."
+      },
+      {
+        "index": 164,
+        "id": 164,
+        "jp": "最大HP-40%",
+        "en": "Max HP -40%"
+      },
+      {
+        "index": 165,
+        "id": 165,
+        "jp": "最大HPがダウンする。",
+        "en": "Decreases Max HP."
+      },
+      {
+        "index": 166,
+        "id": 166,
+        "jp": "最大HP-50%",
+        "en": "Max HP -50%"
+      },
+      {
+        "index": 167,
+        "id": 167,
+        "jp": "最大HPがダウンする。",
+        "en": "Decreases Max HP."
+      },
+      {
+        "index": 168,
+        "id": 168,
+        "jp": "メロメロ半減",
+        "en": "Halve Infatuate"
+      },
+      {
+        "index": 169,
+        "id": 169,
+        "jp": "メロメロ状態になる確率が\n半減する。",
+        "en": "Halves the chance of\nbecoming Infatuated."
+      },
+      {
+        "index": 170,
+        "id": 170,
+        "jp": "メロメロ無効",
+        "en": "Null Infatuate"
+      },
+      {
+        "index": 171,
+        "id": 171,
+        "jp": "メロメロ状態を無効化する。",
+        "en": "Nullifies Infatuation."
+      },
+      {
+        "index": 172,
+        "id": 172,
+        "jp": "メロメロ倍加",
+        "en": "Double Infatuate"
+      },
+      {
+        "index": 173,
+        "id": 173,
+        "jp": "メロメロ状態になる確率が\n倍になる。",
+        "en": "Doubles the chance of\nbecoming Infatuated."
+      },
+      {
+        "index": 174,
+        "id": 174,
+        "jp": "弱気半減",
+        "en": "Halve Timid"
+      },
+      {
+        "index": 175,
+        "id": 175,
+        "jp": "弱気状態になる確率が\n半減する。",
+        "en": "Halves the chance of\nbecoming Timid."
+      },
+      {
+        "index": 176,
+        "id": 176,
+        "jp": "弱気無効",
+        "en": "Null Timid"
+      },
+      {
+        "index": 177,
+        "id": 177,
+        "jp": "弱気状態を無効化する。",
+        "en": "Nullifies Timid."
+      },
+      {
+        "index": 178,
+        "id": 178,
+        "jp": "弱気倍加",
+        "en": "Double Timid"
+      },
+      {
+        "index": 179,
+        "id": 179,
+        "jp": "弱気状態になる確率が\n倍になる。",
+        "en": "Doubles the chance of\nbecoming Timid."
+      },
+      {
+        "index": 180,
+        "id": 180,
+        "jp": "怒り半減",
+        "en": "Halve Rage"
+      },
+      {
+        "index": 181,
+        "id": 181,
+        "jp": "怒り状態になる確率が\n半減する。",
+        "en": "Halves the chance of\nbecoming Rage."
+      },
+      {
+        "index": 182,
+        "id": 182,
+        "jp": "怒り無効",
+        "en": "Null Rage"
+      },
+      {
+        "index": 183,
+        "id": 183,
+        "jp": "怒り状態を無効化する。",
+        "en": "Nullifies Rage."
+      },
+      {
+        "index": 184,
+        "id": 184,
+        "jp": "怒り倍加",
+        "en": "Double Rage"
+      },
+      {
+        "index": 185,
+        "id": 185,
+        "jp": "怒り状態になる確率が\n倍になる。",
+        "en": "Doubles the chance of\nbecoming Rage."
+      },
+      {
+        "index": 186,
+        "id": 186,
+        "jp": "泣く半減",
+        "en": "Halve Cry"
+      },
+      {
+        "index": 187,
+        "id": 187,
+        "jp": "泣く状態になる確率が\n半減する。",
+        "en": "Halves the chance of\nbecoming Crying."
+      },
+      {
+        "index": 188,
+        "id": 188,
+        "jp": "泣く無効",
+        "en": "Null Cry"
+      },
+      {
+        "index": 189,
+        "id": 189,
+        "jp": "泣く状態を無効化する。",
+        "en": "Nullifies Crying."
+      },
+      {
+        "index": 190,
+        "id": 190,
+        "jp": "泣く倍加",
+        "en": "Double Cry"
+      },
+      {
+        "index": 191,
+        "id": 191,
+        "jp": "泣く状態になる確率が\n倍になる。",
+        "en": "Doubles the chance of\nbecoming Crying."
+      },
+      {
+        "index": 192,
+        "id": 192,
+        "jp": "眠り半減",
+        "en": "Halve Sleep"
+      },
+      {
+        "index": 193,
+        "id": 193,
+        "jp": "眠り状態になる確率が\n半減する。",
+        "en": "Halves the chance of\nbecoming Sleep."
+      },
+      {
+        "index": 194,
+        "id": 194,
+        "jp": "眠り無効",
+        "en": "Null Sleep"
+      },
+      {
+        "index": 195,
+        "id": 195,
+        "jp": "眠り状態を無効化する。",
+        "en": "Nullifies Sleep."
+      },
+      {
+        "index": 196,
+        "id": 196,
+        "jp": "眠り倍加",
+        "en": "Double Sleep"
+      },
+      {
+        "index": 197,
+        "id": 197,
+        "jp": "眠り状態になる確率が\n倍になる。",
+        "en": "Doubles the chance of\nbecoming Sleep."
+      },
+      {
+        "index": 198,
+        "id": 198,
+        "jp": "耳鳴り半減",
+        "en": "Halve Ringing"
+      },
+      {
+        "index": 199,
+        "id": 199,
+        "jp": "耳鳴り状態になる確率が\n半減する。",
+        "en": "Halves the chance of\nbecoming Ringing."
+      },
+      {
+        "index": 200,
+        "id": 200,
+        "jp": "耳鳴り無効",
+        "en": "Null Ringing"
+      },
+      {
+        "index": 201,
+        "id": 201,
+        "jp": "耳鳴り状態を無効化する。",
+        "en": "Nullifies Ringing."
+      },
+      {
+        "index": 202,
+        "id": 202,
+        "jp": "耳鳴り倍加",
+        "en": "Double Ringing"
+      },
+      {
+        "index": 203,
+        "id": 203,
+        "jp": "耳鳴り状態になる確率が\n倍になる。",
+        "en": "Doubles the chance of\nbecoming Ringing."
+      },
+      {
+        "index": 204,
+        "id": 204,
+        "jp": "ショック半減",
+        "en": "Halve Shock"
+      },
+      {
+        "index": 205,
+        "id": 205,
+        "jp": "ショック状態になる確率が\n半減する。",
+        "en": "Halves the chance of\nbecoming Shock."
+      },
+      {
+        "index": 206,
+        "id": 206,
+        "jp": "ショック無効",
+        "en": "Null Shock"
+      },
+      {
+        "index": 207,
+        "id": 207,
+        "jp": "ショック状態を無効化する。",
+        "en": "Nullifies Shock."
+      },
+      {
+        "index": 208,
+        "id": 208,
+        "jp": "ショック倍加",
+        "en": "Double Shock"
+      },
+      {
+        "index": 209,
+        "id": 209,
+        "jp": "ショック状態になる確率が\n倍になる。",
+        "en": "Doubles the chance of\nbecoming Shock."
+      },
+      {
+        "index": 210,
+        "id": 210,
+        "jp": "全状態異常半減",
+        "en": "Halve All Ailments"
+      },
+      {
+        "index": 211,
+        "id": 211,
+        "jp": "状態異常になる確率が\n半減する。",
+        "en": "Halves the chance of\ninflicted status ailments."
+      },
+      {
+        "index": 212,
+        "id": 212,
+        "jp": "全状態異常無効",
+        "en": "Null All Ailments"
+      },
+      {
+        "index": 213,
+        "id": 213,
+        "jp": "状態異常を無効化する。",
+        "en": "Nullifies all status ailments."
+      },
+      {
+        "index": 214,
+        "id": 214,
+        "jp": "全状態異常倍加",
+        "en": "Double All Ailments"
+      },
+      {
+        "index": 215,
+        "id": 215,
+        "jp": "状態異常になる確率が\n倍になる。",
+        "en": "Doubles the chance of\ninflicted status ailments."
+      },
+      {
+        "index": 216,
+        "id": 216,
+        "jp": "切れ味バツグン",
+        "en": "Razor Sharp"
+      },
+      {
+        "index": 217,
+        "id": 217,
+        "jp": "剣スキル技のダメージを\nアップする。",
+        "en": "Increases damage dealt by\nSword skills."
+      },
+      {
+        "index": 218,
+        "id": 218,
+        "jp": "なまくら",
+        "en": "Dull Blade"
+      },
+      {
+        "index": 219,
+        "id": 219,
+        "jp": "剣スキル技のダメージが\nダウンする。",
+        "en": "Decreases damage dealt by\nSword skills."
+      },
+      {
+        "index": 220,
+        "id": 220,
+        "jp": "集中砲火",
+        "en": "Concentrated Fire"
+      },
+      {
+        "index": 221,
+        "id": 221,
+        "jp": "銃スキル技のダメージを\nアップする。",
+        "en": "Increases damage dealt by\nGun skills."
+      },
+      {
+        "index": 222,
+        "id": 222,
+        "jp": "豆鉄砲",
+        "en": "Peashooter"
+      },
+      {
+        "index": 223,
+        "id": 223,
+        "jp": "銃スキル技のダメージが\nダウンする。",
+        "en": "Decreases damage dealt by\nGun skills."
+      },
+      {
+        "index": 224,
+        "id": 224,
+        "jp": "剛腕の一撃",
+        "en": "Mighty Blow"
+      },
+      {
+        "index": 225,
+        "id": 225,
+        "jp": "格闘スキル技のダメージを\nアップする。",
+        "en": "Increases damage dealt by\nFist skills."
+      },
+      {
+        "index": 226,
+        "id": 226,
+        "jp": "へなちょこパンチ",
+        "en": "Wimpy Punch"
+      },
+      {
+        "index": 227,
+        "id": 227,
+        "jp": "格闘スキル技のダメージが\nダウンする。",
+        "en": "Decreases damage dealt by\nFist skills."
+      },
+      {
+        "index": 228,
+        "id": 228,
+        "jp": "魔女の護法",
+        "en": "Witch's Blessing"
+      },
+      {
+        "index": 229,
+        "id": 229,
+        "jp": "杖スキル技のダメージを\nアップする。",
+        "en": "Increases damage dealt by\nRod skills."
+      },
+      {
+        "index": 230,
+        "id": 230,
+        "jp": "ドジっ子魔法使い",
+        "en": "Clumsy Mage"
+      },
+      {
+        "index": 231,
+        "id": 231,
+        "jp": "杖スキル技のダメージが\nダウンする。",
+        "en": "Decreases damage dealt by\nRod skills."
+      },
+      {
+        "index": 232,
+        "id": 232,
+        "jp": "神速の一振り",
+        "en": "Godspeed Swing"
+      },
+      {
+        "index": 233,
+        "id": 233,
+        "jp": "長物スキル技のダメージが\nアップする。",
+        "en": "Increases damage dealt by\nPolearm skills."
+      },
+      {
+        "index": 234,
+        "id": 234,
+        "jp": "へろへろスイング",
+        "en": "Sloppy Swing"
+      },
+      {
+        "index": 235,
+        "id": 235,
+        "jp": "長物スキル技のダメージが\nダウンする。",
+        "en": "Decreases damage dealt by\nPolearm skills."
+      },
+      {
+        "index": 236,
+        "id": 236,
+        "jp": "センセーション",
+        "en": "Sensation"
+      },
+      {
+        "index": 237,
+        "id": 237,
+        "jp": "精神攻撃のダメージが\nアップし、状態異常を\n起こしやすくする。",
+        "en": "Increases Mental attack damage\nand makes status ailments\neasier to inflict."
+      },
+      {
+        "index": 238,
+        "id": 238,
+        "jp": "ぼんやりさん",
+        "en": "Spacey"
+      },
+      {
+        "index": 239,
+        "id": 239,
+        "jp": "精神攻撃のダメージが\nダウンし、状態異常が\n起きにくくなる。",
+        "en": "Decreases Mental attack damage\nand makes status ailments\nharder to inflict."
+      },
+      {
+        "index": 240,
+        "id": 240,
+        "jp": "会心率アップ・小",
+        "en": "Crit Rate Up (S)"
+      },
+      {
+        "index": 241,
+        "id": 241,
+        "jp": "物理攻撃のクリティカル率が\nアップする。",
+        "en": "Increases physical attack\nCrit Rate."
+      },
+      {
+        "index": 242,
+        "id": 242,
+        "jp": "会心率アップ・中",
+        "en": "Crit Rate Up (M)"
+      },
+      {
+        "index": 243,
+        "id": 243,
+        "jp": "物理攻撃のクリティカル率が\nアップする。",
+        "en": "Increases physical attack\nCrit Rate."
+      },
+      {
+        "index": 244,
+        "id": 244,
+        "jp": "会心率アップ・大",
+        "en": "Crit Rate Up (L)"
+      },
+      {
+        "index": 245,
+        "id": 245,
+        "jp": "物理攻撃のクリティカル率が\nアップする。",
+        "en": "Increases physical attack\nCrit Rate."
+      },
+      {
+        "index": 246,
+        "id": 246,
+        "jp": "会心率ダウン・小",
+        "en": "Crit Rate Down (S)"
+      },
+      {
+        "index": 247,
+        "id": 247,
+        "jp": "物理攻撃のクリティカル率が\nダウンする。",
+        "en": "Decreases physical attack\nCrit Rate."
+      },
+      {
+        "index": 248,
+        "id": 248,
+        "jp": "会心率ダウン・中",
+        "en": "Crit Rate Down (M)"
+      },
+      {
+        "index": 249,
+        "id": 249,
+        "jp": "物理攻撃のクリティカル率が\nダウンする。",
+        "en": "Decreases physical attack\nCrit Rate."
+      },
+      {
+        "index": 250,
+        "id": 250,
+        "jp": "会心率ダウン・大",
+        "en": "Crit Rate Down (L)"
+      },
+      {
+        "index": 251,
+        "id": 251,
+        "jp": "物理攻撃のクリティカル率が\nダウンする。",
+        "en": "Decreases physical attack\nCrit Rate."
+      },
+      {
+        "index": 252,
+        "id": 252,
+        "jp": "命中率アップ・小",
+        "en": "Accuracy Up (S)"
+      },
+      {
+        "index": 253,
+        "id": 253,
+        "jp": "物理・精神攻撃の命中率が\nアップする。",
+        "en": "Increases physical and\nMental attack Accuracy."
+      },
+      {
+        "index": 254,
+        "id": 254,
+        "jp": "命中率アップ・中",
+        "en": "Accuracy Up (M)"
+      },
+      {
+        "index": 255,
+        "id": 255,
+        "jp": "物理・精神攻撃の命中率が\nアップする。",
+        "en": "Increases physical and\nMental attack Accuracy."
+      },
+      {
+        "index": 256,
+        "id": 256,
+        "jp": "命中率アップ・大",
+        "en": "Accuracy Up (L)"
+      },
+      {
+        "index": 257,
+        "id": 257,
+        "jp": "物理・精神攻撃の命中率が\nアップする。",
+        "en": "Increases physical and\nMental attack Accuracy."
+      },
+      {
+        "index": 258,
+        "id": 258,
+        "jp": "命中率ダウン・小",
+        "en": "Accuracy Down (S)"
+      },
+      {
+        "index": 259,
+        "id": 259,
+        "jp": "物理・精神攻撃の命中率が\nダウンする。",
+        "en": "Decreases physical and\nMental attack Accuracy."
+      },
+      {
+        "index": 260,
+        "id": 260,
+        "jp": "命中率ダウン・中",
+        "en": "Accuracy Down (M)"
+      },
+      {
+        "index": 261,
+        "id": 261,
+        "jp": "物理・精神攻撃の命中率が\nダウンする。",
+        "en": "Decreases physical and\nMental attack Accuracy."
+      },
+      {
+        "index": 262,
+        "id": 262,
+        "jp": "命中率ダウン・大",
+        "en": "Accuracy Down (L)"
+      },
+      {
+        "index": 263,
+        "id": 263,
+        "jp": "物理・精神攻撃の命中率が\nダウンする。",
+        "en": "Decreases physical and\nMental attack Accuracy."
+      },
+      {
+        "index": 264,
+        "id": 264,
+        "jp": "回避率アップ・小",
+        "en": "Evasion Up (S)"
+      },
+      {
+        "index": 265,
+        "id": 265,
+        "jp": "回避率がアップする。",
+        "en": "Increases Evasion."
+      },
+      {
+        "index": 266,
+        "id": 266,
+        "jp": "回避率アップ・中",
+        "en": "Evasion Up (M)"
+      },
+      {
+        "index": 267,
+        "id": 267,
+        "jp": "回避率がアップする。",
+        "en": "Increases Evasion."
+      },
+      {
+        "index": 268,
+        "id": 268,
+        "jp": "回避率アップ・大",
+        "en": "Evasion Up (L)"
+      },
+      {
+        "index": 269,
+        "id": 269,
+        "jp": "回避率がアップする。",
+        "en": "Increases Evasion."
+      },
+      {
+        "index": 270,
+        "id": 270,
+        "jp": "回避率ダウン・小",
+        "en": "Evasion Down (S)"
+      },
+      {
+        "index": 271,
+        "id": 271,
+        "jp": "回避率がダウンする。",
+        "en": "Decreases Evasion."
+      },
+      {
+        "index": 272,
+        "id": 272,
+        "jp": "回避率ダウン・中",
+        "en": "Evasion Down (M)"
+      },
+      {
+        "index": 273,
+        "id": 273,
+        "jp": "回避率がダウンする。",
+        "en": "Decreases Evasion."
+      },
+      {
+        "index": 274,
+        "id": 274,
+        "jp": "回避率ダウン・大",
+        "en": "Evasion Down (L)"
+      },
+      {
+        "index": 275,
+        "id": 275,
+        "jp": "回避率がダウンする。",
+        "en": "Decreases Evasion."
+      },
+      {
+        "index": 276,
+        "id": 276,
+        "jp": "被ダメージ減【斬・小】",
+        "en": "Dmg Down (Slash S)"
+      },
+      {
+        "index": 277,
+        "id": 277,
+        "jp": "敵からの斬撃ダメージが\n減少する。",
+        "en": "Reduces Slash damage\ntaken from enemies."
+      },
+      {
+        "index": 278,
+        "id": 278,
+        "jp": "被ダメージ減【斬・中】",
+        "en": "Dmg Down (Slash M)"
+      },
+      {
+        "index": 279,
+        "id": 279,
+        "jp": "敵からの斬撃ダメージが\n減少する。",
+        "en": "Reduces Slash damage\ntaken from enemies."
+      },
+      {
+        "index": 280,
+        "id": 280,
+        "jp": "被ダメージ減【斬・大】",
+        "en": "Dmg Down (Slash L)"
+      },
+      {
+        "index": 281,
+        "id": 281,
+        "jp": "敵からの斬撃ダメージが\n減少する。",
+        "en": "Reduces Slash damage\ntaken from enemies."
+      },
+      {
+        "index": 282,
+        "id": 282,
+        "jp": "被ダメージ増【斬・小】",
+        "en": "Dmg Up (Slash S)"
+      },
+      {
+        "index": 283,
+        "id": 283,
+        "jp": "敵からの斬撃ダメージが\n増加する。",
+        "en": "Increases Slash damage\ntaken from enemies."
+      },
+      {
+        "index": 284,
+        "id": 284,
+        "jp": "被ダメージ増【斬・中】",
+        "en": "Dmg Up (Slash M)"
+      },
+      {
+        "index": 285,
+        "id": 285,
+        "jp": "敵からの斬撃ダメージが\n増加する。",
+        "en": "Increases Slash damage\ntaken from enemies."
+      },
+      {
+        "index": 286,
+        "id": 286,
+        "jp": "被ダメージ増【斬・大】",
+        "en": "Dmg Up (Slash L)"
+      },
+      {
+        "index": 287,
+        "id": 287,
+        "jp": "敵からの斬撃ダメージが\n増加する。",
+        "en": "Increases Slash damage\ntaken from enemies."
+      },
+      {
+        "index": 288,
+        "id": 288,
+        "jp": "被ダメージ減【射・小】",
+        "en": "Dmg Down (Shot S)"
+      },
+      {
+        "index": 289,
+        "id": 289,
+        "jp": "敵からの射撃ダメージが\n減少する。",
+        "en": "Reduces Shot damage\ntaken from enemies."
+      },
+      {
+        "index": 290,
+        "id": 290,
+        "jp": "被ダメージ減【射・中】",
+        "en": "Dmg Down (Shot M)"
+      },
+      {
+        "index": 291,
+        "id": 291,
+        "jp": "敵からの射撃ダメージが\n減少する。",
+        "en": "Reduces Shot damage\ntaken from enemies."
+      },
+      {
+        "index": 292,
+        "id": 292,
+        "jp": "被ダメージ減【射・大】",
+        "en": "Dmg Down (Shot L)"
+      },
+      {
+        "index": 293,
+        "id": 293,
+        "jp": "敵からの射撃ダメージが\n減少する。",
+        "en": "Reduces Shot damage\ntaken from enemies."
+      },
+      {
+        "index": 294,
+        "id": 294,
+        "jp": "被ダメージ増【射・小】",
+        "en": "Dmg Up (Shot S)"
+      },
+      {
+        "index": 295,
+        "id": 295,
+        "jp": "敵からの射撃ダメージが\n増加する。",
+        "en": "Increases Shot damage\ntaken from enemies."
+      },
+      {
+        "index": 296,
+        "id": 296,
+        "jp": "被ダメージ増【射・中】",
+        "en": "Dmg Up (Shot M)"
+      },
+      {
+        "index": 297,
+        "id": 297,
+        "jp": "敵からの射撃ダメージが\n増加する。",
+        "en": "Increases Shot damage\ntaken from enemies."
+      },
+      {
+        "index": 298,
+        "id": 298,
+        "jp": "被ダメージ増【射・大】",
+        "en": "Dmg Up (Shot L)"
+      },
+      {
+        "index": 299,
+        "id": 299,
+        "jp": "敵からの射撃ダメージが\n増加する。",
+        "en": "Increases Shot damage\ntaken from enemies."
+      },
+      {
+        "index": 300,
+        "id": 300,
+        "jp": "被ダメージ減【打・小】",
+        "en": "Dmg Down (Strike S)"
+      },
+      {
+        "index": 301,
+        "id": 301,
+        "jp": "敵からの打撃ダメージが\n減少する。",
+        "en": "Reduces Strike damage\ntaken from enemies."
+      },
+      {
+        "index": 302,
+        "id": 302,
+        "jp": "被ダメージ減【打・中】",
+        "en": "Dmg Down (Strike M)"
+      },
+      {
+        "index": 303,
+        "id": 303,
+        "jp": "敵からの打撃ダメージが\n減少する。",
+        "en": "Reduces Strike damage\ntaken from enemies."
+      },
+      {
+        "index": 304,
+        "id": 304,
+        "jp": "被ダメージ減【打・大】",
+        "en": "Dmg Down (Strike L)"
+      },
+      {
+        "index": 305,
+        "id": 305,
+        "jp": "敵からの打撃ダメージが\n減少する。",
+        "en": "Reduces Strike damage\ntaken from enemies."
+      },
+      {
+        "index": 306,
+        "id": 306,
+        "jp": "被ダメージ増【打・小】",
+        "en": "Dmg Up (Strike S)"
+      },
+      {
+        "index": 307,
+        "id": 307,
+        "jp": "敵からの打撃ダメージが\n増加する。",
+        "en": "Increases Strike damage\ntaken from enemies."
+      },
+      {
+        "index": 308,
+        "id": 308,
+        "jp": "被ダメージ増【打・中】",
+        "en": "Dmg Up (Strike M)"
+      },
+      {
+        "index": 309,
+        "id": 309,
+        "jp": "敵からの打撃ダメージが\n増加する。",
+        "en": "Increases Strike damage\ntaken from enemies."
+      },
+      {
+        "index": 310,
+        "id": 310,
+        "jp": "被ダメージ増【打・大】",
+        "en": "Dmg Up (Strike L)"
+      },
+      {
+        "index": 311,
+        "id": 311,
+        "jp": "敵からの打撃ダメージが\n増加する。",
+        "en": "Increases Strike damage\ntaken from enemies."
+      },
+      {
+        "index": 312,
+        "id": 312,
+        "jp": "被ダメージ減【突・小】",
+        "en": "Dmg Down (Pierce S)"
+      },
+      {
+        "index": 313,
+        "id": 313,
+        "jp": "敵からの刺突ダメージが\n減少する。",
+        "en": "Reduces Pierce damage\ntaken from enemies."
+      },
+      {
+        "index": 314,
+        "id": 314,
+        "jp": "被ダメージ減【突・中】",
+        "en": "Dmg Down (Pierce M)"
+      },
+      {
+        "index": 315,
+        "id": 315,
+        "jp": "敵からの刺突ダメージが\n減少する。",
+        "en": "Reduces Pierce damage\ntaken from enemies."
+      },
+      {
+        "index": 316,
+        "id": 316,
+        "jp": "被ダメージ減【突・大】",
+        "en": "Dmg Down (Pierce L)"
+      },
+      {
+        "index": 317,
+        "id": 317,
+        "jp": "敵からの刺突ダメージが\n減少する。",
+        "en": "Reduces Pierce damage\ntaken from enemies."
+      },
+      {
+        "index": 318,
+        "id": 318,
+        "jp": "被ダメージ増【突・小】",
+        "en": "Dmg Up (Pierce S)"
+      },
+      {
+        "index": 319,
+        "id": 319,
+        "jp": "敵からの刺突ダメージが\n増加する。",
+        "en": "Increases Pierce damage\ntaken from enemies."
+      },
+      {
+        "index": 320,
+        "id": 320,
+        "jp": "被ダメージ増【突・中】",
+        "en": "Dmg Up (Pierce M)"
+      },
+      {
+        "index": 321,
+        "id": 321,
+        "jp": "敵からの刺突ダメージが\n増加する。",
+        "en": "Increases Pierce damage\ntaken from enemies."
+      },
+      {
+        "index": 322,
+        "id": 322,
+        "jp": "被ダメージ増【突・大】",
+        "en": "Dmg Up (Pierce L)"
+      },
+      {
+        "index": 323,
+        "id": 323,
+        "jp": "敵からの刺突ダメージが\n増加する。",
+        "en": "Increases Pierce damage\ntaken from enemies."
+      },
+      {
+        "index": 324,
+        "id": 324,
+        "jp": "被ダメージ減【精神・小】",
+        "en": "Dmg Down (Mental S)"
+      },
+      {
+        "index": 325,
+        "id": 325,
+        "jp": "敵からの精神ダメージが\n減少する。",
+        "en": "Reduces Mental damage\ntaken from enemies."
+      },
+      {
+        "index": 326,
+        "id": 326,
+        "jp": "被ダメージ減【精神・中】",
+        "en": "Dmg Down (Mental M)"
+      },
+      {
+        "index": 327,
+        "id": 327,
+        "jp": "敵からの精神ダメージが\n減少する。",
+        "en": "Reduces Mental damage\ntaken from enemies."
+      },
+      {
+        "index": 328,
+        "id": 328,
+        "jp": "被ダメージ減【精神・大】",
+        "en": "Dmg Down (Mental L)"
+      },
+      {
+        "index": 329,
+        "id": 329,
+        "jp": "敵からの精神ダメージが\n減少する。",
+        "en": "Reduces Mental damage\ntaken from enemies."
+      },
+      {
+        "index": 330,
+        "id": 330,
+        "jp": "被ダメージ増【精神・小】",
+        "en": "Dmg Up (Mental S)"
+      },
+      {
+        "index": 331,
+        "id": 331,
+        "jp": "敵からの精神ダメージが\n増加する。",
+        "en": "Increases Mental damage\ntaken from enemies."
+      },
+      {
+        "index": 332,
+        "id": 332,
+        "jp": "被ダメージ増【精神・中】",
+        "en": "Dmg Up (Mental M)"
+      },
+      {
+        "index": 333,
+        "id": 333,
+        "jp": "敵からの精神ダメージが\n増加する。",
+        "en": "Increases Mental damage\ntaken from enemies."
+      },
+      {
+        "index": 334,
+        "id": 334,
+        "jp": "被ダメージ増【精神・大】",
+        "en": "Dmg Up (Mental L)"
+      },
+      {
+        "index": 335,
+        "id": 335,
+        "jp": "敵からの精神ダメージが\n増加する。",
+        "en": "Increases Mental damage\ntaken from enemies."
+      },
+      {
+        "index": 336,
+        "id": 336,
+        "jp": "賢者の記憶術",
+        "en": "Sage's Memory"
+      },
+      {
+        "index": 337,
+        "id": 337,
+        "jp": "戦闘後にもらえる経験値が\nアップする。",
+        "en": "Increases EXP earned\nafter battle."
+      },
+      {
+        "index": 338,
+        "id": 338,
+        "jp": "ちんぷんかんぷん",
+        "en": "Clueless"
+      },
+      {
+        "index": 339,
+        "id": 339,
+        "jp": "戦闘後にもらえる経験値が\nダウンする。",
+        "en": "Decreases EXP earned\nafter battle."
+      },
+      {
+        "index": 340,
+        "id": 340,
+        "jp": "金運アップ",
+        "en": "Gold Fortune Up"
+      },
+      {
+        "index": 341,
+        "id": 341,
+        "jp": "戦闘後にもらえるお金が\nアップする。",
+        "en": "Increases money earned\nafter battle."
+      },
+      {
+        "index": 342,
+        "id": 342,
+        "jp": "金運ダウン",
+        "en": "Gold Fortune Down"
+      },
+      {
+        "index": 343,
+        "id": 343,
+        "jp": "戦闘後にもらえるお金が\nダウンする。",
+        "en": "Decreases money earned\nafter battle."
+      },
+      {
+        "index": 344,
+        "id": 344,
+        "jp": "トレジャーハント",
+        "en": "Treasure Hunt"
+      },
+      {
+        "index": 345,
+        "id": 345,
+        "jp": "戦闘後のアイテムを\n入手する確率がアップする。",
+        "en": "Increases the chance of\nitem drops after battle."
+      },
+      {
+        "index": 346,
+        "id": 346,
+        "jp": "物欲の報い",
+        "en": "Curse of Greed"
+      },
+      {
+        "index": 347,
+        "id": 347,
+        "jp": "戦闘後のアイテムを\n入手する確率がダウンする。",
+        "en": "Decreases the chance of\nitem drops after battle."
+      },
+      {
+        "index": 348,
+        "id": 348,
+        "jp": "テンションMAX",
+        "en": "Tension MAX"
+      },
+      {
+        "index": 349,
+        "id": 349,
+        "jp": "テンションゲージの\n増加量がアップする。",
+        "en": "Increases Tension Gauge\ngain."
+      },
+      {
+        "index": 350,
+        "id": 350,
+        "jp": "しらけムード",
+        "en": "Buzzkill"
+      },
+      {
+        "index": 351,
+        "id": 351,
+        "jp": "テンションゲージの\n増加量がダウンする。",
+        "en": "Decreases Tension Gauge\ngain."
+      },
+      {
+        "index": 352,
+        "id": 352,
+        "jp": "手当の極意",
+        "en": "First Aid Mastery"
+      },
+      {
+        "index": 353,
+        "id": 353,
+        "jp": "パフォーマンス技の\nHP回復量がアップする。",
+        "en": "Increases HP restored by\nPerformer skills."
+      },
+      {
+        "index": 354,
+        "id": 354,
+        "jp": "癒しの極意",
+        "en": "Healing Mastery"
+      },
+      {
+        "index": 355,
+        "id": 355,
+        "jp": "パフォーマンス技の\nクリスタル回復量が\nアップする。",
+        "en": "Increases Crystal restored\nby Performer skills."
+      },
+      {
+        "index": 356,
+        "id": 356,
+        "jp": "自己再生",
+        "en": "Self-Regen"
+      },
+      {
+        "index": 357,
+        "id": 357,
+        "jp": "装備したキャラのHPが\n毎ターン少し回復する。",
+        "en": "Slightly restores the\nequipped character's HP\neach turn."
+      },
+      {
+        "index": 358,
+        "id": 358,
+        "jp": "ハッスル!",
+        "en": "Hustle!"
+      },
+      {
+        "index": 359,
+        "id": 359,
+        "jp": "装備したキャラの\nクリスタル回復量が\nアップする。",
+        "en": "Increases Crystal recovery\nfor the equipped character."
+      },
+      {
+        "index": 360,
+        "id": 360,
+        "jp": "先手必勝",
+        "en": "First Strike"
+      },
+      {
+        "index": 361,
+        "id": 361,
+        "jp": "先制攻撃発生確率が\nアップする。",
+        "en": "Increases the chance of\npreemptive attacks."
+      },
+      {
+        "index": 362,
+        "id": 362,
+        "jp": "警戒モード",
+        "en": "Alert Mode"
+      },
+      {
+        "index": 363,
+        "id": 363,
+        "jp": "不意打ち発生確率が\nダウンする。",
+        "en": "Decreases the chance of\nenemy ambushes."
+      },
+      {
+        "index": 364,
+        "id": 364,
+        "jp": "ユニオンパワー",
+        "en": "Union Power"
+      },
+      {
+        "index": 365,
+        "id": 365,
+        "jp": "戦闘時、装備したキャラの\n攻撃・魅力・防御・心が\nアップする。",
+        "en": "Increases equipped character's\nAttack, Charm, Defense,\nand Spirit in battle."
+      },
+      {
+        "index": 366,
+        "id": 366,
+        "jp": "スマッシュヒット",
+        "en": "Smash Hit"
+      },
+      {
+        "index": 367,
+        "id": 367,
+        "jp": "戦闘時、命中・クリティカル率が\nアップするが、\n攻撃力がダウンする。",
+        "en": "Raises Accuracy and Crit Rate\nin battle, but lowers Attack."
+      },
+      {
+        "index": 368,
+        "id": 368,
+        "jp": "軽業",
+        "en": "Acrobatics"
+      },
+      {
+        "index": 369,
+        "id": 369,
+        "jp": "戦闘時、回避率が\nアップするが、敵から受ける\nダメージがアップする。",
+        "en": "Raises Evasion in battle,\nbut increases damage taken\nfrom enemies."
+      },
+      {
+        "index": 370,
+        "id": 370,
+        "jp": "ガッチリガード",
+        "en": "Iron Guard"
+      },
+      {
+        "index": 371,
+        "id": 371,
+        "jp": "戦闘時、「防御」した時の\nダメージを減らすが、\nキャラの素早さが下がる。",
+        "en": "Reduces damage taken when\ndefending in battle, but\nlowers character's Speed."
+      },
+      {
+        "index": 372,
+        "id": 372,
+        "jp": "大トリ",
+        "en": "Grand Finale"
+      },
+      {
+        "index": 373,
+        "id": 373,
+        "jp": "戦闘時、魅力・心がアップするが、\n素早さが「1」になる。",
+        "en": "Raises Charm and Spirit in\nbattle, but sets Speed to 1."
+      },
+      {
+        "index": 374,
+        "id": 374,
+        "jp": "説明メッセージはコーディネーターの方で\n作成をお願い致します。",
+        "en": "Description to be written\nby the coordinator."
+      }
+    ]
+  },
+  "msg_skill_gun_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_skill_gun_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "トリプルバースト",
+        "en": "Triple Burst"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "ゼロ距離射撃",
+        "en": "Point-Blank Shot"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "乱れ撃ち",
+        "en": "Wild Fire"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で【クリティカル率】\nを下げます。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to lower\nCrit Rate."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ハチの巣ショット",
+        "en": "Beehive Shot"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      }
+    ]
+  },
+  "msg_skill_martialarts_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_skill_martialarts_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ラッシュアウト",
+        "en": "Rush Out"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "ダッシュキックコンボ",
+        "en": "Dash Kick Combo"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "グランドスラム",
+        "en": "Grand Slam"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で【心】を下げます。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to lower Spirit."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ケンコンイッテキ",
+        "en": "All-or-Nothing"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      }
+    ]
+  },
+  "msg_skill_performer_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_skill_performer_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "悪口",
+        "en": "Insult"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "敵単体に精神ダメージを与え、\n一定確率で「耳鳴り」状態にします。",
+        "en": "Deals Mental damage to one enemy,\nwith a chance to inflict Ringing."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "あっかんべー",
+        "en": "Stick Out Tongue"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "敵単体に精神ダメージを与えます。",
+        "en": "Deals Mental damage to one enemy."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "投げキッス",
+        "en": "Blow a Kiss"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "敵単体に精神ダメージを与え、\n一定確率で「メロメロ」状態にします。",
+        "en": "Deals Mental damage to one enemy,\nwith a chance to inflict Infatuation."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "悩殺ポーズ",
+        "en": "Alluring Pose"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "敵単体に精神ダメージを与えます。",
+        "en": "Deals Mental damage to one enemy."
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "エール",
+        "en": "Cheer"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "味方あたっかー単体を\n「ヤル気」状態にします。",
+        "en": "Grants Motivated to one\nally Attacker."
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "祈る",
+        "en": "Pray"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "味方あたっかー単体の\n「戦闘不能」状態を回復します。",
+        "en": "Revives one KO'd ally\nAttacker."
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "肩揉み",
+        "en": "Shoulder Massage"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "味方単体のクリスタルを回復します。",
+        "en": "Restores Crystal for one ally."
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "整体",
+        "en": "Chiropractic"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "味方単体のクリスタルを回復します。",
+        "en": "Restores Crystal for one ally."
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "さっと炒め物",
+        "en": "Quick Stir-Fry"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "味方あたっかー単体の\nHPを回復します。",
+        "en": "Restores HP for one ally\nAttacker."
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "じっくり煮物",
+        "en": "Slow Simmer"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "味方あたっかー単体の\nクリスタルを回復します。",
+        "en": "Restores Crystal for one ally\nAttacker."
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ポップソング",
+        "en": "Pop Song"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "味方あたっかー全体の\nHPを回復します。",
+        "en": "Restores HP for all ally\nAttackers."
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "アイドルソング",
+        "en": "Idol Song"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "敵単体に精神ダメージを与え、\n一定確率で「眠り」状態にします。",
+        "en": "Deals Mental damage to one enemy,\nwith a chance to inflict Sleep."
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "アップテンポダンス",
+        "en": "Up-Tempo Dance"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "敵単体に精神ダメージを与え、\n一定確率で【攻撃】(または【魅力】)\nを下げます。",
+        "en": "Deals Mental damage to one enemy,\nwith a chance to lower Attack\n(or Charm)."
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "くねくねダンス",
+        "en": "Wiggle Dance"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "味方あたっかー単体の\n【素早さ】を上げます。",
+        "en": "Raises Speed for one ally\nAttacker."
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "グルグルダンス",
+        "en": "Spin Dance"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "味方あたっかー単体の\n【回避率】を上げます。",
+        "en": "Raises Evasion for one ally\nAttacker."
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "ほんわかダンス",
+        "en": "Warm Dance"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "味方あたっかー単体の\n【防御】を上げます。",
+        "en": "Raises Defense for one ally\nAttacker."
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "もりあげダンス",
+        "en": "Hype Dance"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "味方あたっかー単体の\nクリスタルを回復します。",
+        "en": "Restores Crystal for one ally\nAttacker."
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "脚技ダンス",
+        "en": "Footwork Dance"
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "味方単体の【攻撃】(または【魅力】)\nを上げます。",
+        "en": "Raises Attack (or Charm)\nfor one ally."
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "冷たい視線",
+        "en": "Cold Stare"
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "敵単体に精神ダメージを与え、\n一定確率で「弱気」状態にします。",
+        "en": "Deals Mental damage to one enemy,\nwith a chance to inflict Timid."
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "戦術指南",
+        "en": "Tactical Guidance"
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "味方あたっかー単体の\n【命中率】【クリティカル率】を上げます。",
+        "en": "Raises Accuracy and Crit Rate\nfor one ally Attacker."
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "お掃除",
+        "en": "Cleaning"
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "味方あたっかー単体の\nクリスタルを回復し、\n状態異常を回復します。",
+        "en": "Restores Crystal and cures\nstatus ailments for one ally\nAttacker."
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "プレゼント",
+        "en": "Present"
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "味方あたっかー単体の\nクリスタルを回復し、\n「ヤル気」状態にします。",
+        "en": "Restores Crystal and grants\nMotivated to one ally Attacker."
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "プレゼント(裏)",
+        "en": "Present (Dark)"
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "敵単体に精神ダメージを与え、\n一定確率で「ショック」状態にします。",
+        "en": "Deals Mental damage to one enemy,\nwith a chance to inflict Shock."
+      },
+      {
+        "index": 46,
+        "id": 46,
+        "jp": "リーダーシップ",
+        "en": "Leadership"
+      },
+      {
+        "index": 47,
+        "id": 47,
+        "jp": "味方あたっかー単体の\n【攻撃】【素早さ】を上げます。",
+        "en": "Raises Attack and Speed for\none ally Attacker."
+      }
+    ]
+  },
+  "msg_skill_pole_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_skill_pole_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "獅子連撃",
+        "en": "Lion Flurry"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "疾風の舞",
+        "en": "Gale Dance"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ドラゴンライジング",
+        "en": "Dragon Rising"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "カラミティストーム",
+        "en": "Calamity Storm"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      }
+    ]
+  },
+  "msg_skill_rod_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_skill_rod_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "スイングヒット",
+        "en": "Swing Hit"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で【回避率】を下げます。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to lower Evasion."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "マジックロッド",
+        "en": "Magic Rod"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で【攻撃】を下げます。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to lower Attack."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "トルネードスピン",
+        "en": "Tornado Spin"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で【素早さ】を下げます。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to lower Speed."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ホーリークロス",
+        "en": "Holy Cross"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で【防御】を下げます。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to lower Defense."
+      }
+    ]
+  },
+  "msg_skill_special_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_skill_special_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "★RockShoot",
+        "en": "★RockShoot"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "Blade★Cannon",
+        "en": "Blade★Cannon"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "約束された勝利の剣",
+        "en": "Excalibur"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "全て遠き理想郷",
+        "en": "Avalon"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "DeadPain",
+        "en": "DeadPain"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で「耳鳴り」状態にします。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to inflict Ringing."
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "アクセルシューター",
+        "en": "Axel Shooter"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "スターライトブレイカー",
+        "en": "Starlight Breaker"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "プラズマランサー",
+        "en": "Plasma Lancer"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "サンダーフォール",
+        "en": "Thunder Fall"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で【回避率】を下げます。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to lower Evasion."
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "ダークダンス",
+        "en": "Dark Dance"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で【心】を下げます。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to lower Spirit."
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "エクスプロージョン",
+        "en": "Explosion"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "ゼロの覚醒",
+        "en": "Void Awakening"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で【命中率】を下げます。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to lower Accuracy."
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "ChainSaw",
+        "en": "ChainSaw"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で「泣く」状態にします。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to inflict Crying."
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "ガンド",
+        "en": "Gandr"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "宝石剣ゼルレッチ",
+        "en": "Jeweled Sword Zelretch"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "紅蓮の双翼",
+        "en": "Crimson Twin Wings"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "断罪",
+        "en": "Judgment"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "バリアブレイク",
+        "en": "Barrier Break"
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で【防御】を下げます。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to lower Defense."
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "元気うどん",
+        "en": "Energy Udon"
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "味方単体のHPを回復します。",
+        "en": "Restores HP for one ally."
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "ぐま子タイフーン",
+        "en": "Gumako Typhoon"
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "敵全体にHPダメージを与えます。",
+        "en": "Deals HP damage to all enemies."
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "マジカルシュート",
+        "en": "Magical Shoot"
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "破魔の閃光",
+        "en": "Exorcising Flash"
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "敵全体にHPダメージを与えます。",
+        "en": "Deals HP damage to all enemies."
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "時間操作",
+        "en": "Time Manipulation"
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 46,
+        "id": 46,
+        "jp": "霊符「夢想封印」",
+        "en": "Spirit Sign \"Fantasy Seal\""
+      },
+      {
+        "index": 47,
+        "id": 47,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 48,
+        "id": 48,
+        "jp": "「夢想天生」",
+        "en": "\"Fantasy Nature\""
+      },
+      {
+        "index": 49,
+        "id": 49,
+        "jp": "敵全体にHPダメージを与えます。",
+        "en": "Deals HP damage to all enemies."
+      },
+      {
+        "index": 50,
+        "id": 50,
+        "jp": "恋符「マスタースパーク」",
+        "en": "Love Sign \"Master Spark\""
+      },
+      {
+        "index": 51,
+        "id": 51,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で【攻撃】を下げます。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to lower Attack."
+      },
+      {
+        "index": 52,
+        "id": 52,
+        "jp": "神槍「スピア・ザ・グングニル」",
+        "en": "Divine Spear \"Spear the Gungnir\""
+      },
+      {
+        "index": 53,
+        "id": 53,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で「眠り」状態にします。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to inflict Sleep."
+      },
+      {
+        "index": 54,
+        "id": 54,
+        "jp": "一斉砲撃",
+        "en": "Full Barrage"
+      },
+      {
+        "index": 55,
+        "id": 55,
+        "jp": "敵全体にHPダメージを与えます。",
+        "en": "Deals HP damage to all enemies."
+      },
+      {
+        "index": 56,
+        "id": 56,
+        "jp": "コクレイ・ミサイル",
+        "en": "Kokurei Missile"
+      },
+      {
+        "index": 57,
+        "id": 57,
+        "jp": "敵全体にHPダメージを与え、\n一定確率で「耳鳴り」状態にします。",
+        "en": "Deals HP damage to all enemies,\nwith a chance to inflict Ringing."
+      },
+      {
+        "index": 58,
+        "id": 58,
+        "jp": "めがとん★はろうぃん",
+        "en": "Megaton★Halloween"
+      },
+      {
+        "index": 59,
+        "id": 59,
+        "jp": "敵全体にHPダメージを与え、\n一定確率で「ショック」状態にします。",
+        "en": "Deals HP damage to all enemies,\nwith a chance to inflict Shock."
+      },
+      {
+        "index": 60,
+        "id": 60,
+        "jp": "マジカルサーカス",
+        "en": "Magical Circus"
+      },
+      {
+        "index": 61,
+        "id": 61,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で「怒り」状態にします。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to inflict Rage."
+      },
+      {
+        "index": 62,
+        "id": 62,
+        "jp": "火剣フランベルジュ",
+        "en": "Flame Sword Flamberge"
+      },
+      {
+        "index": 63,
+        "id": 63,
+        "jp": "敵単体にHPダメージを与え、\nパラメーターアップ効果を解除します。",
+        "en": "Deals HP damage to one enemy\nand removes stat buffs."
+      },
+      {
+        "index": 64,
+        "id": 64,
+        "jp": "炎陣プロメテウス",
+        "en": "Flame Array Prometheus"
+      },
+      {
+        "index": 65,
+        "id": 65,
+        "jp": "敵全体にHPダメージを与え、\n一定確率で「弱気」状態にします。",
+        "en": "Deals HP damage to all enemies,\nwith a chance to inflict Timid."
+      },
+      {
+        "index": 66,
+        "id": 66,
+        "jp": "灼熱の視線",
+        "en": "Scorching Gaze"
+      },
+      {
+        "index": 67,
+        "id": 67,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で【防御】を下げます。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to lower Defense."
+      },
+      {
+        "index": 68,
+        "id": 68,
+        "jp": "破壊の幻影",
+        "en": "Phantom of Destruction"
+      },
+      {
+        "index": 69,
+        "id": 69,
+        "jp": "敵全体にHPダメージを与え、\n一定確率で「泣く」状態にします。",
+        "en": "Deals HP damage to all enemies,\nwith a chance to inflict Crying."
+      },
+      {
+        "index": 70,
+        "id": 70,
+        "jp": "ダンス",
+        "en": "Dance"
+      },
+      {
+        "index": 71,
+        "id": 71,
+        "jp": "味方単体のクリスタルを回復します。",
+        "en": "Restores Crystal for one ally."
+      },
+      {
+        "index": 72,
+        "id": 72,
+        "jp": "まごころ手料理",
+        "en": "Heartfelt Home Cooking"
+      },
+      {
+        "index": 73,
+        "id": 73,
+        "jp": "味方あたっかー単体の\nHPを回復します。",
+        "en": "Restores HP for one ally\nAttacker."
+      },
+      {
+        "index": 74,
+        "id": 74,
+        "jp": "魔眼",
+        "en": "Mystic Eyes"
+      },
+      {
+        "index": 75,
+        "id": 75,
+        "jp": "敵単体に精神ダメージを与え、\n一定確率で「泣く」状態にします。",
+        "en": "Deals Mental damage to one enemy,\nwith a chance to inflict Crying."
+      },
+      {
+        "index": 76,
+        "id": 76,
+        "jp": "団長命令",
+        "en": "Brigade Chief's Order"
+      },
+      {
+        "index": 77,
+        "id": 77,
+        "jp": "味方単体の【心】【運】を上げます。",
+        "en": "Raises Spirit and Luck for\none ally."
+      },
+      {
+        "index": 78,
+        "id": 78,
+        "jp": "ゴーイングマイウェイ",
+        "en": "Going My Way"
+      },
+      {
+        "index": 79,
+        "id": 79,
+        "jp": "味方あたっかー全体の\n【攻撃】【防御】を上げます。",
+        "en": "Raises Attack and Defense for\nall ally Attackers."
+      },
+      {
+        "index": 80,
+        "id": 80,
+        "jp": "情報操作",
+        "en": "Data Manipulation"
+      },
+      {
+        "index": 81,
+        "id": 81,
+        "jp": "味方単体の【攻撃】(または【魅力】)\n【素早さ】【心】を上げます。",
+        "en": "Raises Attack (or Charm), Speed,\nand Spirit for one ally."
+      },
+      {
+        "index": 82,
+        "id": 82,
+        "jp": "みくるビーム",
+        "en": "Mikuru Beam"
+      },
+      {
+        "index": 83,
+        "id": 83,
+        "jp": "味方あたっかー単体の\nクリスタルを回復し、\n状態異常を回復します。",
+        "en": "Restores Crystal and cures\nstatus ailments for one ally\nAttacker."
+      },
+      {
+        "index": 84,
+        "id": 84,
+        "jp": "未来ガジェット3号",
+        "en": "Future Gadget No. 3"
+      },
+      {
+        "index": 85,
+        "id": 85,
+        "jp": "敵単体に精神ダメージを与え、\nパラメータアップ効果を解除します。",
+        "en": "Deals Mental damage to one enemy\nand removes stat buffs."
+      },
+      {
+        "index": 86,
+        "id": 86,
+        "jp": "未来ガジェット4号",
+        "en": "Future Gadget No. 4"
+      },
+      {
+        "index": 87,
+        "id": 87,
+        "jp": "敵全体に精神ダメージを与え、\n一定確率で【命中率】【回避率】を\n下げます。",
+        "en": "Deals Mental damage to all enemies,\nwith a chance to lower Accuracy\nand Evasion."
+      },
+      {
+        "index": 88,
+        "id": 88,
+        "jp": "裁縫",
+        "en": "Sewing"
+      },
+      {
+        "index": 89,
+        "id": 89,
+        "jp": "味方あたっかー単体の\n【防御】【素早さ】【回避率】を上げます。",
+        "en": "Raises Defense, Speed, and\nEvasion for one ally Attacker."
+      },
+      {
+        "index": 90,
+        "id": 90,
+        "jp": "プリンセスライブ",
+        "en": "Princess Live"
+      },
+      {
+        "index": 91,
+        "id": 91,
+        "jp": "味方あたっかー全体の\nクリスタルを回復し、\n「ヤル気」状態にします。",
+        "en": "Restores Crystal and grants\nMotivated to all ally Attackers."
+      }
+    ]
+  },
+  "msg_skill_sword_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_skill_sword_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ソードスラッシュ",
+        "en": "Sword Slash"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "スラストチャージ",
+        "en": "Thrust Charge"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で【命中率】を下げます。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to lower Accuracy."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ソニックブームクロス",
+        "en": "Sonic Boom Cross"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "敵単体にHPダメージを与えます。",
+        "en": "Deals HP damage to one enemy."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "剣気一閃",
+        "en": "Blade Aura Flash"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で「ショック」状態にします。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to inflict Shock."
+      }
+    ]
+  },
+  "msg_skill_union_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_skill_union_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "フォースストライク",
+        "en": "Force Strike"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "敵全体にHPダメージを与え、\n一定確率で「弱気」状態にします。",
+        "en": "Deals HP damage to all enemies,\nwith a chance to inflict Timid."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "アヴソリュートカノン",
+        "en": "Absolute Cannon"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で「ショック」状態にします。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to inflict Shock."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "連符「陰陽スターマイン」",
+        "en": "Combo Sign \"Yin-Yang Star Mine\""
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "敵全体にHPダメージを与え、\n一定確率で「耳鳴り」状態にします。",
+        "en": "Deals HP damage to all enemies,\nwith a chance to inflict Ringing."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "フロイラインアタック",
+        "en": "Fraulein Attack"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "敵全体にHPダメージを与え、\n一定確率で【心】【運】を下げます。",
+        "en": "Deals HP damage to all enemies,\nwith a chance to lower Spirit\nand Luck."
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "超応援",
+        "en": "Super Cheer"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "味方あたっかー単体の\nHPとクリスタルを回復し、\n【素早さ】【運】を上げます。",
+        "en": "Restores HP and Crystal, and\nraises Speed and Luck for\none ally Attacker."
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "ほんわかクッキング",
+        "en": "Heartwarming Cooking"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "味方あたっかー全体の\nHP、状態異常、戦闘不能を\n回復します。",
+        "en": "Restores HP and cures status\nailments and KO for all ally\nAttackers."
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "魔力最大開放",
+        "en": "Full Magic Release"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "敵単体にHPダメージを与え、\n一定確率で【攻撃】【防御】\n【素早さ】を下げます。",
+        "en": "Deals HP damage to one enemy,\nwith a chance to lower Attack,\nDefense, and Speed."
+      }
+    ]
+  }
+}

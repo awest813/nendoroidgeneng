@@ -1,0 +1,24 @@
+# Retail game images, binaries, and extracted/rebuilt game assets (never commit)
+*.iso
+*.ISO
+*.cso
+*.CSO
+*.KPD
+*.kpd
+*.BIN
+*.bin
+*.xdelta
+
+# Build & local playtest artifacts
+en_patch/base/
+en_patch/build/
+en_patch/assets_audit/
+en_patch/assets_en/
+en_patch/playtest_shots/
+en_patch/playtest_shots_ng/
+en_patch/playtest_final/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/

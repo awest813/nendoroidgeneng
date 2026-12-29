@@ -1,0 +1,1602 @@
+[
+  {
+    "id": 2000,
+    "jp": "[TALK_L イリヤ]それが本当なら、わたしたちも\n笑顔のチカラから生まれたものって\nことになるでしょ?",
+    "en": "[TALK_L Illya]If that's true, then that means\nwe were also born from the\nPower of Smiles, right?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2001,
+    "jp": "[TALK_L 凛]笑顔のチカラがこの世界から流れ込んでいる\nとすると、この人形に向けられた笑顔が、\nわたしたちを形作ったと考えても\nおかしくないってことね。",
+    "en": "[TALK_L Rin]If the Power of Smiles flows in from\nthis world, then it wouldn't be strange\nto think the smiles directed at these\nfigures are what gave us form.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2002,
+    "jp": "[TALK_R フェイト]そう、言われると……",
+    "en": "[TALK_R Fate]Now that you mention it...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2003,
+    "jp": "[TALK_R ぐま子]この世界の人たちの笑顔のチカラで\nぐま子たちが生まれたなんて、素敵ぐま～!",
+    "en": "[TALK_R Gumako]Being born from the Power of Smiles\nof the people in this world is so\nwonderful, guma~!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2004,
+    "jp": "[TALK_L まゆり]本当に神様って感じだね。\nまゆしぃも感激だよ～!",
+    "en": "[TALK_L Mayuri]They really do feel like gods.\nMayushii is so moved~!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2005,
+    "jp": "[TALK_R ハルヒ]…ってことは、この世界には\nあたしたち全員分の人形が\nあるってことか……。\n聞き捨てならない話ね。",
+    "en": "[TALK_R Haruhi]...Wait, does that mean there are\nfigures of all of us somewhere in\nthis world...?\nI can't just ignore that.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 2006,
+    "jp": "[TALK_L ミルヒ]そして、[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]に利用されて、\n悪いことをしている……。\nいいえ、させられているんですね。",
+    "en": "[TALK_L Millhi]And they're being used by the\n[COL SYS_NAM]Negacrai Army[COL SYS_DEF] to do bad things...\nNo, they're being forced to do them.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 2007,
+    "jp": "[TALK_R なのは]お人形さんは、自分では動けないし、\n話せないかもしれないけど、\nきっと辛いと思う……。\n悲しいと思う……",
+    "en": "[TALK_R Nanoha]The figures might not be able to move\nor speak on their own, but I'm sure\nit hurts them...\nI'm sure it makes them sad...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 2008,
+    "jp": "[TALK_L ルイズ]そうよね。\nこれ以上、わたしたちの分身に\n辛いことはさせられないわ。",
+    "en": "[TALK_L Louise]You're right.\nWe can't let our other selves go\nthrough any more suffering.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 2009,
+    "jp": "[TALK_R セイバー]いきましょう。\n皆を助けに!",
+    "en": "[TALK_R Saber]Let us go.\nTo save everyone!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 2010,
+    "jp": "人形を操っていた[COL SYS_NAM]ネガクライ団[COL SYS_DEF]を\n追い払った[COL SYS_CHR]ライダー[COL SYS_DEF]たちは\n一度状況を伝えるためにみんなのもとへと戻ってきた。",
+    "en": "Having driven off the [COL SYS_NAM]Negacrai Gang[COL SYS_DEF]\nwho were controlling the figures,\n[COL SYS_CHR]Rider[COL SYS_DEF] and the others returned to\neveryone to report the situation.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2011,
+    "jp": "[TALK イリヤ]たしかに、こうやってひとりずつ\n解放していくんじゃ、埒があかないわね。",
+    "en": "[TALK Illya]At this rate, freeing them one by\none isn't going to get us anywhere.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2012,
+    "jp": "[TALK 紅莉栖]そうね。操られている人形たちを\n一度に解放できる方法でも\n見つけ出さないことには……",
+    "en": "[TALK Kurisu]Right. Unless we find a way to free\nall the controlled figures at once...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2013,
+    "jp": "[TALK ライダー]……。",
+    "en": "[TALK Rider]...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2014,
+    "jp": "[TALK 桜]大丈夫、ライダー?\n具合が悪そうだけど。",
+    "en": "[TALK Sakura]Are you okay, Rider?\nYou don't look so well.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2015,
+    "jp": "[TALK ライダー]すみません……。\nなんだか体がだるくて……",
+    "en": "[TALK Rider]My apologies...\nMy body just feels strangely heavy...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2016,
+    "jp": "[TALK ハルヒ]世界の危機なんだから、\n気合い入れないとダメじゃない。",
+    "en": "[TALK Haruhi]The world is in danger here!\nYou've gotta put some spirit into it!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2017,
+    "jp": "[TALK レミリア]私のような高貴な存在は、\n気合いで体力が回復するような\n大雑把な体にはできていないの。",
+    "en": "[TALK Remilia]A noble being like myself does not\nhave a crude body whose stamina\nrecovers through sheer spirit.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2018,
+    "jp": "[TALK まゆり]じゃあ～……。\n一度、戻ってみたらどうかな?",
+    "en": "[TALK Mayuri]Well then~...\nHow about heading back for a bit?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2019,
+    "jp": "[TALK ミルヒ]なるほど……。",
+    "en": "[TALK Millhi]I see...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2020,
+    "jp": "[TALK ミルヒ]お人形さんたちを通して、私たちの世界と\nこの世界が結ばれているのであれば、\n何かできることがあるかもしれませんね……",
+    "en": "[TALK Millhi]If our world and this world are\nconnected through the figures,\nthere might be something we can do\nfrom over there...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2021,
+    "jp": "[TALK なのは]そうだね!\nきっといい案が見つかるよ!",
+    "en": "[TALK Nanoha]That's right!\nI'm sure we'll come up with a great idea!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2022,
+    "jp": "[TALK セイバー][COL SYS_CHR]ネガクライ[COL SYS_DEF]の居所を探ることも\n続けた方がいいと思いますから、\n二手に別れて行動しましょう。",
+    "en": "[TALK Saber]We should also continue searching for\n[COL SYS_CHR]Negacrai[COL SYS_DEF]'s whereabouts, so let's\nsplit into two groups.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2023,
+    "jp": "[TALK ブラック★ロックシューター]了解。\nじゃあ、そういうことで。",
+    "en": "[TALK Black★Rock Shooter]Got it.\nThen that's the plan.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2024,
+    "jp": "こうして、ねんどろいどたちは\nねんどろわーるど、りあるわーるどの\nそれぞれで調査を進めることを決めた",
+    "en": "And so, the Nendoroids decided to\nconduct their investigations in both\nNendoro World and the Real World.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2025,
+    "jp": "[COL SYS_CHR]高町なのは[COL SYS_DEF]、[COL SYS_CHR]朝比奈みくる[COL SYS_DEF]、[COL SYS_CHR]長門有希[COL SYS_DEF]、\n[COL SYS_CHR]遠坂凛[COL SYS_DEF]、[COL SYS_CHR]ライダー[COL SYS_DEF]、[COL SYS_CHR]イリヤスフィール[COL SYS_DEF]、\n[COL SYS_CHR]レミリア・スカーレット[COL SYS_DEF]、[COL SYS_CHR]牧瀬紅莉栖[COL SYS_DEF]、",
+    "en": "[COL SYS_CHR]Nanoha Takamachi[COL SYS_DEF], [COL SYS_CHR]Mikuru Asahina[COL SYS_DEF], [COL SYS_CHR]Yuki Nagato[COL SYS_DEF],\n[COL SYS_CHR]Rin Tohsaka[COL SYS_DEF], [COL SYS_CHR]Rider[COL SYS_DEF], [COL SYS_CHR]Illyasviel[COL SYS_DEF],\n[COL SYS_CHR]Remilia Scarlet[COL SYS_DEF], [COL SYS_CHR]Kurisu Makise[COL SYS_DEF],",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2026,
+    "jp": "[COL SYS_CHR]ブラック★ロックシューター[COL SYS_DEF]、[COL SYS_CHR]ミルヒオーレ[COL SYS_DEF]が、\nねんどろわーるどに戻った",
+    "en": "[COL SYS_CHR]Black★Rock Shooter[COL SYS_DEF], and [COL SYS_CHR]Millhiore[COL SYS_DEF]\nreturned to Nendoro World.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 2027,
+    "jp": "姿を消した偽物のねんどろいど達を探して\n[COL SYS_CHR]霊夢[COL SYS_DEF]たちがたどり着いた場所は、",
+    "en": "Searching for the vanished fake\nNendoroids, [COL SYS_CHR]Reimu[COL SYS_DEF] and the others\narrived at...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 2028,
+    "jp": "[COL SYS_NAM]りある森[COL SYS_DEF]の地下に建造された\n広大な[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]の隠れ家\n[COL SYS_NAM]ネガクライ城[COL SYS_DEF]であった…。",
+    "en": "A massive [COL SYS_NAM]Negacrai Army[COL SYS_DEF] hideout\nbuilt beneath [COL SYS_NAM]Real Forest[COL SYS_DEF]:\n[COL SYS_NAM]Negacrai Castle[COL SYS_DEF]...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 2029,
+    "jp": "[TALK 霊夢][COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]、出てきなさい。",
+    "en": "[TALK Reimu][COL SYS_NAM]Negacrai Army[COL SYS_DEF], come on out!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 2030,
+    "jp": "[TALK 偽桜]砂糖と塩を入れ替えちゃう作戦は\n大成功だったわね!\n奴らの不味そうな顔は最高だったわ!",
+    "en": "[TALK Fake Sakura]That plan to swap the sugar and salt\nwas a huge success!\nThe grossed-out looks on their faces\nwere the best!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 2031,
+    "jp": "[TALK 偽桜]じゃあ、次は何をしてやろうかしら?",
+    "en": "[TALK Fake Sakura]So, what should we do to them next?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 2032,
+    "jp": "[TALK 偽ライダー]足元にバナナの皮を置いて\n転ばせるのはどうでしょう?",
+    "en": "[TALK Fake Rider]How about placing banana peels at\ntheir feet to make them slip?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 2033,
+    "jp": "[TALK 偽デッドマスター]時計の針を狂わせて、\n時間をわからなくするのも\n効果ありそうだわ。",
+    "en": "[TALK Fake Dead Master]Messing up the hands on their clocks\nso they can't tell the time sounds\npretty effective too.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 2034,
+    "jp": "[TALK 偽アルフ]色んなスイッチを勝手に入れるのも\n面白いと思うよ。",
+    "en": "[TALK Fake Arf]Flipping all kinds of switches on our\nown would be hilarious too!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 2035,
+    "jp": "[TALK_R 霊夢]くだらない話しあいをしているわね……",
+    "en": "[TALK_R Reimu]What a pointless discussion...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2036,
+    "jp": "[TALK_R ライダー]あれは、私の人形!?",
+    "en": "[TALK_R Rider]Is that my figure!?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2037,
+    "jp": "[TALK_L 偽ブラックゴールドソー]あらら。\n見つかっちゃったね。",
+    "en": "[TALK_L Fake Black Gold Saw]Oh dear.\nLooks like we've been found.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2038,
+    "jp": "[TALK_L 偽イリヤ]じゃあ、後は各自の自由ってことで。\n解散ね。",
+    "en": "[TALK_L Fake Illya]Well then, everyone's free to do\nwhatever they want. Dismissed!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2039,
+    "jp": "[TALK_R ライダー]あ!　待ちなさい!",
+    "en": "[TALK_R Rider]Ah! Wait right there!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2040,
+    "jp": "[TALK_R 霊夢]あ!　見つけた!",
+    "en": "[TALK_R Reimu]Ah! Found you!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2041,
+    "jp": "[TALK_L 偽ライダー]むむむ。しつこいですね。\n仕方ありません。\n相手になりましょう。",
+    "en": "[TALK_L Fake Rider]Hmph. How persistent.\nVery well.\nI shall be your opponent.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2042,
+    "jp": "[TALK_R ライダー]何を偉そうに!\n早くその体から出ていきなさい!",
+    "en": "[TALK_R Rider]Who do you think you are?!\nGet out of that body at once!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2043,
+    "jp": "[TALK_L モンスター]むむむ～!　仕方ねぇなぁ!\nまた別の体を探すか～!\n今度は何してやろうかな～。",
+    "en": "[TALK_L Monster]Grrr~! Fine, whatever!\nGuess I'll just find another body~!\nWhat should I do next~?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2044,
+    "jp": "[TALK_L モンスター]そうだ!\nいろんなリモコンを隠してやろう!",
+    "en": "[TALK_L Monster]I know!\nI'll hide all their TV remotes!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2045,
+    "jp": "[TALK_R 霊夢]まだ懲りてないのね?\n…って、行っちゃたわ。",
+    "en": "[TALK_R Reimu]Still haven't learned your lesson?\n...Wait, it got away.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2046,
+    "jp": "[TALK_L ライダー]これでは、また別の人形が\n狙われるだけですね……。\nどうにかしないと……",
+    "en": "[TALK_L Rider]At this rate, they'll just target\nanother figure...\nWe have to do something...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2047,
+    "jp": "[TALK_R デッドマスター]もしかして、笑顔のチカラが減少している\n影響が、現れてきたんじゃないかしら?",
+    "en": "[TALK_R Dead Master]Could the effects of the dwindling\nPower of Smiles already be starting\nto show?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2048,
+    "jp": "[TALK_L アルフ]あたしたちソックリの人形が\nこの世界の人たちに迷惑をかけているんだ。\n笑顔のチカラが減るどころか、\n憎しみのチカラに蝕まれてしまうかも……",
+    "en": "[TALK_L Arf]Lookalikes of us are causing trouble here. Forget losing the Power of Smiles--we might be corroded by the Power of Hatred instead...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2049,
+    "jp": "[TALK_R 凛]十分考えられるわね。\nこうなったら一刻も早く\n[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]をとめなくちゃ……!",
+    "en": "[TALK_R Rin]That's entirely possible.\nIn that case, we have to stop the\n[COL SYS_NAM]Negacrai Army[COL SYS_DEF] as soon as possible...!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2050,
+    "jp": "[TALK_L 霊夢]このまま全員体力切れで、\n世界も消滅ってことね。",
+    "en": "[TALK_L Reimu]If this keeps up, we'll all run out\nof stamina and our world will vanish.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2051,
+    "jp": "[TALK_R みくる]ふえぇぇぇ!\nそんなのイヤですぅ～!",
+    "en": "[TALK_R Mikuru]Fueeeeh!\nI don't want that to happen~!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2052,
+    "jp": "[TALK_L ブラックゴールドソー]とはいえ、どうするの?\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]の居所がわからない今、\n人形たちの悪事を止めるくらいしか\n対応策はないと思うんだけど。",
+    "en": "[TALK_L Black Gold Saw]Even so, what can we do?\nWith [COL SYS_CHR]Negacrai[COL SYS_DEF]'s whereabouts unknown,\nstopping the figures' mischief is\nabout all we can do right now.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2053,
+    "jp": "[TALK_R ルイズ]でも、このまま戦っていても、\n全ての人形を解放することは\n到底できそうもない……",
+    "en": "[TALK_R Louise]Still, if we just keep fighting like\nthis, there's no way we'll ever free\nall the figures...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2054,
+    "jp": "[TALK アルフ]人数が少なくなったもんだねぇ……",
+    "en": "[TALK Arf]Sure feels like our numbers have\ndwindled...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main04.kpd::ch05_realworld_main04/st09_s000.lbn"
+    ]
+  },
+  {
+    "id": 2055,
+    "jp": "[TALK ブラックゴールドソー]もしかして、あきらめムード?",
+    "en": "[TALK Black Gold Saw]Wait, are we getting into a\ngive-up mood here?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main04.kpd::ch05_realworld_main04/st09_s000.lbn"
+    ]
+  },
+  {
+    "id": 2056,
+    "jp": "[TALK セイバー]まさか。\nそんなことありません。",
+    "en": "[TALK Saber]Of course not.\nNothing of the sort.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main04.kpd::ch05_realworld_main04/st09_s000.lbn"
+    ]
+  },
+  {
+    "id": 2057,
+    "jp": "[TALK ルイズ]そうこなくっちゃ!\nわたしたちで世界を救ってみせましょう!",
+    "en": "[TALK Louise]That's the spirit!\nWe'll save the world ourselves!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main04.kpd::ch05_realworld_main04/st09_s000.lbn"
+    ]
+  },
+  {
+    "id": 2058,
+    "jp": "[TALK ぐま子]よーし!\n頑張るぐまよー!",
+    "en": "[TALK Gumako]All right!\nLet's give it our all, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main04.kpd::ch05_realworld_main04/st09_s000.lbn"
+    ]
+  },
+  {
+    "id": 2059,
+    "jp": "笑顔のチカラの減少は、\n容赦なくねんどろいどたちの\n体力を奪っていった……",
+    "en": "The decline in the Power of Smiles\nmercilessly drained the Nendoroids\nof their stamina...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main04.kpd::ch05_realworld_main04/st09_s010.lbn"
+    ]
+  },
+  {
+    "id": 2060,
+    "jp": "[COL SYS_CHR]涼宮ハルヒ[COL SYS_DEF]、[COL SYS_CHR]デッドマスター[COL SYS_DEF]、[COL SYS_CHR]博麗霊夢[COL SYS_DEF]、\n[COL SYS_CHR]霧雨魔理沙[COL SYS_DEF]、[COL SYS_CHR]椎名まゆり[COL SYS_DEF]、[COL SYS_CHR]間桐桜[COL SYS_DEF]は、\nねんどろわーるどに戻ることとなった。",
+    "en": "[COL SYS_CHR]Haruhi Suzumiya[COL SYS_DEF], [COL SYS_CHR]Dead Master[COL SYS_DEF], [COL SYS_CHR]Reimu Hakurei[COL SYS_DEF],\n[COL SYS_CHR]Marisa Kirisame[COL SYS_DEF], [COL SYS_CHR]Mayuri Shiina[COL SYS_DEF], and [COL SYS_CHR]Sakura Matou[COL SYS_DEF]\nhad to return to Nendoro World.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main04.kpd::ch05_realworld_main04/st09_s010.lbn"
+    ]
+  },
+  {
+    "id": 2061,
+    "jp": "[TALK_L 偽デッドマスター]あ。見つかった!",
+    "en": "[TALK_L Fake Dead Master]Oh. We've been spotted!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main04.kpd::ch05_realworld_main04/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2062,
+    "jp": "[TALK_R デッドマスター]またしても、人の体で\nみんなに迷惑をかけて……!\n許さないから!",
+    "en": "[TALK_R Dead Master]Using someone else's body to cause\ntrouble for everyone again...!\nI won't forgive you!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main04.kpd::ch05_realworld_main04/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2063,
+    "jp": "[TALK_L 偽桜]あはは。怒っているわよ。\n面白いわ。",
+    "en": "[TALK_L Fake Sakura]Ahaha! Look, she's mad.\nHow amusing!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main04.kpd::ch05_realworld_main04/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2064,
+    "jp": "[TALK_R 桜]笑い事じゃありません!",
+    "en": "[TALK_R Sakura]This is no laughing matter!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main04.kpd::ch05_realworld_main04/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2065,
+    "jp": "[TALK_L モンスター]くそ!　いい気になるなよ!\n代わりの体はどこにでもあるんだ。\nお前たちに負けることなどない!",
+    "en": "[TALK_L Monster]Damn it! Don't get cocky!\nThere are plenty of replacement bodies\neverywhere! We'll never lose to you!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main04.kpd::ch05_realworld_main04/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2066,
+    "jp": "[TALK_L モンスター]今度は全部のコンセントを\n抜いてやるぞー!",
+    "en": "[TALK_L Monster]Next time, I'm gonna unplug every\nsingle power cord!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main04.kpd::ch05_realworld_main04/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2067,
+    "jp": "[TALK_R デッドマスター]くっ……!\n逃げるのなら、ネガクライの居所を……!",
+    "en": "[TALK_R Dead Master]Ngh...!\nIf you're going to run, at least tell\nus where Negacrai is...!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main04.kpd::ch05_realworld_main04/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2068,
+    "jp": "[TALK ミルヒ]よかった!\n皆さんご無事だったんですね!",
+    "en": "[TALK Millhi]Thank goodness!\nYou're all safe!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s000.lbn"
+    ]
+  },
+  {
+    "id": 2069,
+    "jp": "[TALK ルイズ]それはこっちの台詞よ。\nみんなの調子はどうなの?",
+    "en": "[TALK Louise]That's our line.\nHow is everyone feeling?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s000.lbn"
+    ]
+  },
+  {
+    "id": 2070,
+    "jp": "[TALK フェイト][COL SYS_CHR]ネガクライ[COL SYS_DEF]のところまで\n案内してもらえるんでしょ?\nこれ以上休んでなんかいられない。",
+    "en": "[TALK Fate]They're going to guide us straight to\n[COL SYS_CHR]Negacrai[COL SYS_DEF], right?\nWe can't afford to rest any longer.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s000.lbn"
+    ]
+  },
+  {
+    "id": 2071,
+    "jp": "[TALK ライダー]ここで頑張らなければ、\n世界が消滅してしまうんですから。",
+    "en": "[TALK Rider]If we don't push through now,\nthe world will disappear.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s000.lbn"
+    ]
+  },
+  {
+    "id": 2072,
+    "jp": "[TALK 桜]あ!　あれ……!\n見てください!",
+    "en": "[TALK Sakura]Ah! Look over there...!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s000.lbn"
+    ]
+  },
+  {
+    "id": 2073,
+    "jp": "[TALK 霊夢]時空の裂け目?\n派手なことするわね。",
+    "en": "[TALK Reimu]A dimensional rift?\nHow flashy.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s000.lbn"
+    ]
+  },
+  {
+    "id": 2074,
+    "jp": "[TALK 魔理沙]あの向こうに、敵の大将がいるんだな!\n盛り上がってきたぜ!",
+    "en": "[TALK Marisa]So the big boss is waiting beyond\nthat, huh? Now I'm fired up!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s000.lbn"
+    ]
+  },
+  {
+    "id": 2075,
+    "jp": "[TALK レミリア]水浸しのところじゃないといいけど。",
+    "en": "[TALK Remilia]I just hope it's not flooded with\nwater over there.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s000.lbn"
+    ]
+  },
+  {
+    "id": 2076,
+    "jp": "[TALK なのは]じゃあ、行こう!\nみんなの笑顔を守るために。",
+    "en": "[TALK Nanoha]Let's go, then!\nTo protect everyone's smiles!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s000.lbn"
+    ]
+  },
+  {
+    "id": 2077,
+    "jp": "[TALK パプキーナ]パチパチパチー!\nよかったー。やる気になってくれて。",
+    "en": "[TALK Papkina]Clap, clap, clap~!\nOh good, you're all motivated!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2078,
+    "jp": "[TALK パプキーナ]あたしたちの出番がなくなるかと\n思っちゃった。",
+    "en": "[TALK Papkina]I was worried we wouldn't even get\nour turn to shine!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2079,
+    "jp": "[TALK モンスター]うわーっ!?\nなんだこりゃー!!!",
+    "en": "[TALK Monster]Whaaaat!?\nWhat the heck is this?!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2080,
+    "jp": "[TALK ???]ありがとうございます……。",
+    "en": "[TALK ???]Thank you so much...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2081,
+    "jp": "[TALK ルイズ]し、喋った!?",
+    "en": "[TALK Louise]I-It talked!?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2082,
+    "jp": "[TALK ???]あなたたちのおかげで、\nわたしたちは解放されました。",
+    "en": "[TALK ???]Thanks to all of you,\nwe've been set free.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2083,
+    "jp": "[TALK ???]こうして話すことができるのも、\nみんなの笑顔のチカラを\n送ってもらったからなんだよ。",
+    "en": "[TALK ???]We're only able to speak like this\nbecause you sent us everyone's\nPower of Smiles.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2084,
+    "jp": "[TALK セイバー]笑顔のチカラを?",
+    "en": "[TALK Saber]The Power of Smiles?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2085,
+    "jp": "[TALK ???]この魔法が消えない間に、\nやりたいことがあるの。",
+    "en": "[TALK ???]Before this magic fades,\nthere's something we want to do.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2086,
+    "jp": "[TALK ???]迷惑をかけた人々に\nお詫びをしたいんです。",
+    "en": "[TALK ???]We want to apologize to all the\npeople we caused trouble for.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2087,
+    "jp": "[TALK ブラックゴールドソー]お詫び?",
+    "en": "[TALK Black Gold Saw]Apologize?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2088,
+    "jp": "[TALK ???]こんな機会を与えてくれて、\n本当にありがとう!",
+    "en": "[TALK ???]Thank you so much for giving us\nthis chance!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2089,
+    "jp": "[TALK ぐま子]飛んでったぐま……!",
+    "en": "[TALK Gumako]They flew off, guma...!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2090,
+    "jp": "[TALK パプキーナ]な……、なにこれ……?\nどーゆーことなのーーーー!!!?",
+    "en": "[TALK Papkina]Wh-What is this...?\nWhat the heck is going oooon?!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2091,
+    "jp": "[TALK ルイズ]わたしたちの勝ちってことよ!\nあとは[COL SYS_CHR]ネガクライ[COL SYS_DEF]をとめるだけ。\nさあ、居場所を教えてもらうわよ。",
+    "en": "[TALK Louise]It means we win!\nNow all that's left is stopping\n[COL SYS_CHR]Negacrai[COL SYS_DEF].\nCome on, tell us where she is!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2092,
+    "jp": "[TALK パプキーナ]えー!?　そーゆーことなのーーー!!!?\nでもちょっとそれはどーかなー……?",
+    "en": "[TALK Papkina]Whaaat!? Is that how it is?!\nHmm, I dunno about telling you that...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2093,
+    "jp": "[TALK ネガクライ]もういい。",
+    "en": "[TALK Negacrai]That's enough.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2094,
+    "jp": "[TALK ブラックゴールドソー]この声は、[COL SYS_CHR]ネガクライ[COL SYS_DEF]!?",
+    "en": "[TALK Black Gold Saw]That voice... [COL SYS_CHR]Negacrai[COL SYS_DEF]!?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2095,
+    "jp": "[TALK ネガクライ]ここまで抗うとは想定外だった。\n楽しませてもらったぞ。",
+    "en": "[TALK Negacrai]I didn't expect you to resist this far.\nYou've certainly entertained me.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2096,
+    "jp": "[TALK ネガクライ]いいだろう。\nアタシのところまで案内してやる。",
+    "en": "[TALK Negacrai]Very well.\nI shall guide you straight to me.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2097,
+    "jp": "[TALK ネガクライ]あれだけ笑顔のチカラを使ったのだ。\nお前たちの存在もそう長くは\nもたないだろう。",
+    "en": "[TALK Negacrai]After spending that much Power of\nSmiles, your own existence won't last\nmuch longer anyway.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2098,
+    "jp": "[TALK ネガクライ]とめられるものなら、とめてみるがいい。\n待っているぞ。\nククククク……",
+    "en": "[TALK Negacrai]If you think you can stop me, then\ncome and try. I'll be waiting.\nHehehehe...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2099,
+    "jp": "[TALK パプキーナ]え!?　ええー……?\nあたしはどーすればいいんですかー?\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]様ー!?",
+    "en": "[TALK Papkina]Huh!? Whaaat...?\nWhat am I supposed to do now?!\nLady [COL SYS_CHR]Negacrai[COL SYS_DEF]?!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2100,
+    "jp": "[TALK アルフ]ついに決戦の時って感じだね!",
+    "en": "[TALK Arf]Feels like it's finally time for the\nfinal showdown!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2101,
+    "jp": "[TALK セイバー]その前に、みんなのところに戻りましょう。\n様子が気になります。",
+    "en": "[TALK Saber]Before that, let's return to everyone.\nI'm worried about how they're doing.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2102,
+    "jp": "[TALK ルイズ]そうね。\nこの状況も伝えた方が良さそうだし。",
+    "en": "[TALK Louise]Agreed.\nWe should update them on what\nhappened too.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2103,
+    "jp": "[TALK ぐま子]じゃあ、みんなに会いに行くぐま!",
+    "en": "[TALK Gumako]Then let's go see everyone, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 2104,
+    "jp": "[TALK_L 偽魔理沙]私たちの邪魔をしてるってのは、\nお前たちだろ!",
+    "en": "[TALK_L Fake Marisa]You're the ones who've been getting\nin our way, aren't you!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2105,
+    "jp": "[TALK_L 偽レミリア]憑依した人形と区別がつかないのに、\nよくわかったわねって思ったでしょ?\n私もよ。",
+    "en": "[TALK_L Fake Remilia]You're wondering how we could tell\nwhen we look identical to the\npossessed figures, right? Me too.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2106,
+    "jp": "[TALK_L 偽魔理沙]まとめてぶっ倒してやるぜー!",
+    "en": "[TALK_L Fake Marisa]I'll crush the whole lot of you at once!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2107,
+    "jp": "[TALK_L 偽魔理沙]負けちまったー!\n撤収ー!!!",
+    "en": "[TALK_L Fake Marisa]We lost!\nRetreat!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2108,
+    "jp": "[TALK_R ブラックゴールドソー]声をかける暇もなかった。",
+    "en": "[TALK_R Black Gold Saw]Didn't even get a chance to say a word.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2109,
+    "jp": "[TALK_R ルイズ]ぼやぼやしてないで、後を追わなきゃ!",
+    "en": "[TALK_R Louise]Don't just stand there! Go after them!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2110,
+    "jp": "[TALK_L 偽アルフ]お?\nここまで追いかけてくるとは\nホントにしつこいねぇ。",
+    "en": "[TALK_L Fake Arf]Oh?\nChasing us all the way out here?\nYou really are persistent.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2111,
+    "jp": "[TALK_L 偽ブラックゴールドソー]でも、フラフラじゃないか?\nそんな体で戦えるの?",
+    "en": "[TALK_L Fake Black Gold Saw]You're swaying on your feet, though.\nCan you even fight in that condition?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2112,
+    "jp": "[TALK_R ブラックゴールドソー]たしかにフラフラしてるけど、\nあんたと戦うには十分だね。",
+    "en": "[TALK_R Black Gold Saw]Sure, I'm a little wobbly, but it's\nmore than enough to take you on.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2113,
+    "jp": "[TALK_L 偽イリヤ]無理しちゃって、可哀想。\nわたしたちが楽にしてあげるわ。",
+    "en": "[TALK_L Fake Illya]Pushing yourselves so hard... how pitiful.\nWe'll put you out of your misery.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2114,
+    "jp": "[TALK_R ルイズ]甘く見てると、痛い目にあうんだからね!",
+    "en": "[TALK_R Louise]Underestimate us and you'll regret it!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2115,
+    "jp": "[TALK_R ブラックゴールドソー]なんとか勝てた、か……",
+    "en": "[TALK_R Black Gold Saw]Managed to win somehow...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2116,
+    "jp": "[TALK_L ルイズ]ふう。負けるわけにはいかないのよ……",
+    "en": "[TALK_L Louise]Phew. We can't afford to lose...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2117,
+    "jp": "[TALK_R アルフ]あ!　大丈夫かい?",
+    "en": "[TALK_R Arf]Whoa! Are you okay?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2118,
+    "jp": "[TALK_R セイバー]あ!　大丈夫ですか?",
+    "en": "[TALK_R Saber]Ah! Are you all right?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2119,
+    "jp": "[TALK_R ぐま子]ああっ!　大丈夫ぐまか?",
+    "en": "[TALK_R Gumako]Aah! Are you okay, guma?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2120,
+    "jp": "[TALK_L ルイズ]もちろんよ!",
+    "en": "[TALK_L Louise]Of course I am!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2121,
+    "jp": "[TALK_R アルフ]まだ、人形たちを一気に解放する\nいい方法は見つかってないみたいだし、\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]の居所を探さなきゃ……!",
+    "en": "[TALK_R Arf]Looks like we still haven't found a\nway to free all the figures at once,\nso we gotta find [COL SYS_CHR]Negacrai[COL SYS_DEF]...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2122,
+    "jp": "[TALK_L ルイズ]戻ったみんなも頑張ってるはずだし、\nあきらめるわけにはいかないわ!",
+    "en": "[TALK_L Louise]Everyone who went back is doing their\nbest too, so we can't give up!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2123,
+    "jp": "[TALK_R セイバー]世界を救うために!",
+    "en": "[TALK_R Saber]To save the world!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2124,
+    "jp": "[TALK_L ブラックゴールドソー]笑顔を取り戻すために。",
+    "en": "[TALK_L Black Gold Saw]To bring back everyone's smiles.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2125,
+    "jp": "[TALK_R ぐま子]頑張るぐま!",
+    "en": "[TALK_R Gumako]We'll do our best, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 2126,
+    "jp": "[TALK_R セイバー]そ、そんな……!\nこんな人数を……!",
+    "en": "[TALK_R Saber]N-No way...!\nThere are so many of them...!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2127,
+    "jp": "[TALK_L パプキーナ]ホントはもっと沢山いるのよー。\nそれで、色んなところで\nイタズラしまくってるの。",
+    "en": "[TALK_L Papkina]There are actually way more, you know!\nThey're out pulling pranks all over\nthe place right now!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2128,
+    "jp": "[TALK_R ルイズ]同じ人が何人もいるなんて、\n反則じゃない!?",
+    "en": "[TALK_R Louise]Having multiple copies of the same\nperson is totally cheating!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2129,
+    "jp": "[TALK_L パプキーナ]人形だしー。\nいっぱいいても変じゃないもーん。",
+    "en": "[TALK_L Papkina]They're figures, duh!\nNothing weird about having tons of 'em!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2130,
+    "jp": "[TALK_R ブラックゴールドソー]それだけ人気があるってことね。\n複雑な気持ちだわ。",
+    "en": "[TALK_R Black Gold Saw]Guess that just means we're popular.\nI have mixed feelings about this.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2131,
+    "jp": "[TALK_R ぐま子]ぐま子も沢山いるぐま!\nクラクラしてきたぐま……",
+    "en": "[TALK_R Gumako]There are so many Gumakos, guma!\nI'm getting dizzy, guma...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2132,
+    "jp": "[TALK_L パプキーナ]なになにー?\nもしかしてあきらめちゃう?\n降参して「許してー」とか言っちゃうー?",
+    "en": "[TALK_L Papkina]What's wrong~?\nGonna give up already?\nGonna surrender and beg 'Please forgive\nus~' or something?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2133,
+    "jp": "[TALK_R アルフ]降参、か……。\nさすがにこの人数差だもんね。\nどう考えても勝てっこないか……",
+    "en": "[TALK_R Arf]Surrender, huh...\nWith this huge gap in numbers,\nthere's really no way we can win...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2134,
+    "jp": "[TALK_L パプキーナ]だよねー。\nあきらめるのなら、あたしの言うとおりに\n謝ってもらおうかなー。\n先ずは、土下座してー!",
+    "en": "[TALK_L Papkina]Right?!\nIf you're giving up, then you'd better\napologize just like I say!\nFirst, get on your knees and grovel!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2135,
+    "jp": "[TALK_R ぐま子]あきらめないぐま!",
+    "en": "[TALK_R Gumako]We won't give up, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2136,
+    "jp": "[TALK_L パプキーナ]え?\n本気なの?",
+    "en": "[TALK_L Papkina]Huh?\nAre you serious?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2137,
+    "jp": "[TALK_R セイバー]もちろんです。\nあきらめるつもりなどありません。\nそれに、貴方に謝るつもりも。",
+    "en": "[TALK_R Saber]Of course.\nWe have no intention of giving up.\nNor any intention of apologizing to you.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2138,
+    "jp": "[TALK_R ブラックゴールドソー]ついでに、負けるつもりもないわよ。",
+    "en": "[TALK_R Black Gold Saw]And while we're at it, we have no\nintention of losing either.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2139,
+    "jp": "[TALK_L パプキーナ]ビックリだよー!\nこの状況でまだ勝てると思ってるんだー!\n無理だよ無理!　絶対に無理だってー!",
+    "en": "[TALK_L Papkina]Whoa, seriously?!\nYou still think you can win in this\nsituation?! No way, no way! Totally\nimpossible!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2140,
+    "jp": "[TALK_R ルイズ]うるさいうるさいうるさーい!\n無理でも何でもわたしたちは\n絶対にあきらめないわ!\nみんなのために!",
+    "en": "[TALK_R Louise]Shut up, shut up, shut uuuup!\nImpossible or not, we will NEVER give\nup! For everyone's sake!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2141,
+    "jp": "[TALK_R アルフ]…ってことだから、\nあんたたちにあきらめてもらうよ。",
+    "en": "[TALK_R Arf]...So yeah, that means you're the\nones who'll be giving up.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2142,
+    "jp": "[TALK_L パプキーナ]うわー、面白ーい!\nじゃあ、今すぐ泣かしちゃおーっと!\n全員、攻撃ー!!!",
+    "en": "[TALK_L Papkina]Ooh, this is hilarious!\nThen I'll make you cry right now!\nEveryone, attack!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2143,
+    "jp": "[TALK_R ルイズ]いくわよ、みんな!",
+    "en": "[TALK_R Louise]Here we go, everyone!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2144,
+    "jp": "[TALK_L セイバー]はい!",
+    "en": "[TALK_L Saber]Yes!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2145,
+    "jp": "[TALK_R アルフ]オッケー!",
+    "en": "[TALK_R Arf]Okay!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2146,
+    "jp": "[TALK_L ブラックゴールドソー]全員倒す!",
+    "en": "[TALK_L Black Gold Saw]Take them all down!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2147,
+    "jp": "[TALK_R ぐま子]負けないぐまー!!!",
+    "en": "[TALK_R Gumako]We won't lose, guma!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2148,
+    "jp": "[TALK_R セイバー]この光は!?",
+    "en": "[TALK_R Saber]What is this light!?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2149,
+    "jp": "[TALK_R ぐま子]もしかして、パワーアップするぐま!?",
+    "en": "[TALK_R Gumako]Are they powering up, guma!?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2150,
+    "jp": "[TALK_R ルイズ]この戦力差で、\nさらにパワーアップなんて……!",
+    "en": "[TALK_R Louise]Powering up on top of this huge\ngap in numbers...!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2151,
+    "jp": "[TALK_R アルフ]ヤバさもさらにアップだね……!",
+    "en": "[TALK_R Arf]Now the danger level just powered\nup too...!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2152,
+    "jp": "[TALK_R ブラックゴールドソー]ここまできたら覚悟を決めるしかない!",
+    "en": "[TALK_R Black Gold Saw]We've come this far - all we can do\nis steel ourselves!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 2153,
+    "jp": "[TALK_R ぐま子]あれ!?\n出てきたぐまよ!",
+    "en": "[TALK_R Gumako]Huh!?\nThey popped right out, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 2154,
+    "jp": "[TALK_L パプキーナ]なんなの、この光ー!?\n気持ち悪ーい!!!",
+    "en": "[TALK_L Papkina]What is this light?!\nIt feels so grooooss!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 2155,
+    "jp": "[TALK_R アルフ]あいつまで気持ち悪がっている?\n何が起きてるんだい!?",
+    "en": "[TALK_R Arf]Even she's freaked out by it?\nWhat's going on!?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 2156,
+    "jp": "[TALK_R セイバー]もしかして、戻ったみんなが\n何かしてくれたのかも……!",
+    "en": "[TALK_R Saber]Could it be that everyone who went\nback did something to help us...!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 2157,
+    "jp": "[TALK_R アルフ]そっか……。\nところで、人形たちが解放されたのは\nみんなの仕業だろ?\n何をやったんだい?",
+    "en": "[TALK_R Arf]I see...\nBy the way, you guys were the ones who\nfreed the figures, right?\nWhat did you do?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_04.lbn"
+    ]
+  },
+  {
+    "id": 2158,
+    "jp": "[TALK_L 長門]笑顔のチカラの流れを逆転させた。",
+    "en": "[TALK_L Nagato]We reversed the flow of the Power\nof Smiles.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_04.lbn"
+    ]
+  },
+  {
+    "id": 2159,
+    "jp": "[TALK_L 紅莉栖]あの人形たちが媒介となって、\n私たちの世界に笑顔のチカラを\n送っていることを\n利用させてもらったわけね。",
+    "en": "[TALK_L Kurisu]We took advantage of the fact that\nthose figures act as conduits sending\nthe Power of Smiles into our world.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_04.lbn"
+    ]
+  },
+  {
+    "id": 2160,
+    "jp": "[TALK_L イリヤ]笑顔のチカラが神殿に集まる流れを\n逆転させれば、人形たちにチカラを\n送ることができるんじゃないかって\n思いついたのよ。",
+    "en": "[TALK_L Illya]I figured if we reversed the flow of\nthe Power of Smiles gathering at the\ntemple, we could send power back to\nthe figures instead.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_04.lbn"
+    ]
+  },
+  {
+    "id": 2161,
+    "jp": "[TALK_L 凛]膨大なチカラが必要になりそう\nだったから、人をいっぱい集めたのよ。",
+    "en": "[TALK_L Rin]It looked like we'd need a huge amount\nof power, so we gathered tons of people.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_04.lbn"
+    ]
+  },
+  {
+    "id": 2162,
+    "jp": "[TALK_R ブラックゴールドソー]さっぱりわからないけど、\nまあいいか。",
+    "en": "[TALK_R Black Gold Saw]I don't really get it, but whatever works.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_04.lbn"
+    ]
+  },
+  {
+    "id": 2163,
+    "jp": "[TALK_L まゆり]みんなでお祈りしたんだよ。\n「お人形さんたちを助けて」って。",
+    "en": "[TALK_L Mayuri]We all prayed together!\n'Please save the figures!'",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_05.lbn"
+    ]
+  },
+  {
+    "id": 2164,
+    "jp": "[TALK_R セイバー]みんなの祈りに世界が応えて、\n人形たちが解放されたわけですね。\nなんにせよ、よかったです。",
+    "en": "[TALK_R Saber]So the world answered everyone's\nprayers and freed the figures.\nIn any case, I'm truly glad.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_05.lbn"
+    ]
+  },
+  {
+    "id": 2165,
+    "jp": "[TALK_L ハルヒ]あたしが祈ったんだもの、\n解放されて当然!",
+    "en": "[TALK_L Haruhi]Well of course they were freed - I was\nthe one praying!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_05.lbn"
+    ]
+  },
+  {
+    "id": 2166,
+    "jp": "[TALK_L ハルヒ]さぁ～～～、この調子で\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]の野望を叩き潰すわよ!",
+    "en": "[TALK_L Haruhi]Now~~~, let's keep this momentum going\nand crush [COL SYS_CHR]Negacrai[COL SYS_DEF]'s ambitions!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_05.lbn"
+    ]
+  },
+  {
+    "id": 2167,
+    "jp": "[TALK_R ぐま子][COL SYS_CHR]ネガクライ[COL SYS_DEF]ちゃんは、\nみんなを案内してくれるって\n言ってたぐまよ。",
+    "en": "[TALK_R Gumako][COL SYS_CHR]Negacrai[COL SYS_DEF]-chan said she'd guide\neveryone straight to her, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_05.lbn"
+    ]
+  },
+  {
+    "id": 2168,
+    "jp": "[TALK_L みくる]なんだか怖いですねぇ……",
+    "en": "[TALK_L Mikuru]That sounds kinda scary...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_05.lbn"
+    ]
+  },
+  {
+    "id": 2169,
+    "jp": "[TALK_R デッドマスター]今は他に方法もないし、\n誘いに乗るしかなさそうね。",
+    "en": "[TALK_R Dead Master]We don't have any other leads right\nnow, so we'll just have to accept her\ninvitation.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_05.lbn"
+    ]
+  },
+  {
+    "id": 2170,
+    "jp": "[TALK_L ブラック★ロックシューター]でも、案内ってどうするんだろう?",
+    "en": "[TALK_L Black★Rock Shooter]Wait, how is she going to guide us?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_05.lbn"
+    ]
+  },
+  {
+    "id": 2171,
+    "jp": "[TALK イセコッツ]遊びは、ここまでだぜェッ!!!",
+    "en": "[TALK Isecotz]Playtime is OVER!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/st10_s002.lbn"
+    ]
+  },
+  {
+    "id": 2172,
+    "jp": "[TALK_R ブラック★ロックシューター]ああっ!　この声は……",
+    "en": "[TALK_R Black★Rock Shooter]Ah! That voice...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2173,
+    "jp": "[TALK_R セイバー]あ!　この声は……!",
+    "en": "[TALK_R Saber]Ah! That voice...!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2174,
+    "jp": "[TALK_R デッドマスター]この声は……!",
+    "en": "[TALK_R Dead Master]That voice...!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2175,
+    "jp": "[TALK_R なのは]あ!　この声は!",
+    "en": "[TALK_R Nanoha]Ah! That voice!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2176,
+    "jp": "[TALK_R フェイト]この声は……?",
+    "en": "[TALK_R Fate]That voice...?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2177,
+    "jp": "[TALK_R ライダー]この声は……?",
+    "en": "[TALK_R Rider]That voice...?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2178,
+    "jp": "[TALK_R ルイズ]あ!　この声は!",
+    "en": "[TALK_R Louise]Ah! That voice!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2179,
+    "jp": "[TALK_R ブラックゴールドソー]この声は……",
+    "en": "[TALK_R Black Gold Saw]That voice...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2180,
+    "jp": "[TALK_R 凛]この声って……!",
+    "en": "[TALK_R Rin]Isn't that voice...!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2181,
+    "jp": "[TALK_R ぐま子]あ。この声って……",
+    "en": "[TALK_R Gumako]Oh! That voice is...",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2182,
+    "jp": "[TALK_R アルフ]ああっ!　この声!",
+    "en": "[TALK_R Arf]Aah! That voice!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2183,
+    "jp": "[TALK_R 霊夢]何?　うるさいわね。",
+    "en": "[TALK_R Reimu]What? Keep it down already.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2184,
+    "jp": "[TALK_R 魔理沙]お!　何か出てきたぞ!",
+    "en": "[TALK_R Marisa]Oh! Something's coming out!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2185,
+    "jp": "[TALK_R レミリア]なんなの?　この下品な声……",
+    "en": "[TALK_R Remilia]What is that vulgar voice...?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2186,
+    "jp": "[TALK_R ブラック★シューター]また行っちゃったか……。\nま、[COL SYS_CHR]ネガクライ[COL SYS_DEF]のところへ急ごう!",
+    "en": "[TALK_R Black★Rock Shooter]They ran off again...\nWell, let's hurry to [COL SYS_CHR]Negacrai[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2187,
+    "jp": "[TALK_R セイバー]では、気を取り直して、\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]のところへ急ぎましょう。",
+    "en": "[TALK_R Saber]Now then, let's refocus and hurry\nto [COL SYS_CHR]Negacrai[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2188,
+    "jp": "[TALK_R デッドマスター]そろそろ、あの人も出てきそうね……。\n先を急ぎましょう……!",
+    "en": "[TALK_R Dead Master]She'll probably be showing up soon...\nLet's hurry ahead...!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2189,
+    "jp": "[TALK_R なのは]最後は息ぴったりだったね。\n…なんて感心してないで\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]ちゃんのところへ急ごう!",
+    "en": "[TALK_R Nanoha]They were totally in sync at the end!\n...Wait, no time to be impressed!\nLet's hurry to [COL SYS_CHR]Negacrai[COL SYS_DEF]-chan!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2190,
+    "jp": "[TALK_R フェイト]自称[COL SYS_NAM]四天王[COL SYS_DEF]も片付いたし、\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]のところへ急ごう。",
+    "en": "[TALK_R Fate]Now that the self-proclaimed [COL SYS_NAM]Four Heavenly Kings[COL SYS_DEF]\nare dealt with, let's hurry to [COL SYS_CHR]Negacrai[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2191,
+    "jp": "[TALK_R ライダー]では、気を取り直して、\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]のところへ急ぎましょう。",
+    "en": "[TALK_R Rider]Now then, let's refocus and hurry\nto [COL SYS_CHR]Negacrai[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2192,
+    "jp": "[TALK_R ルイズ]雑魚は放っておいて、\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]のところへ急ぎましょう。",
+    "en": "[TALK_R Louise]Forget those small fry - let's hurry\non over to [COL SYS_CHR]Negacrai[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2193,
+    "jp": "[TALK_R ブラックゴールドソー]雑魚も片付いたことだし、\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]のところへ急ごうか。",
+    "en": "[TALK_R Black Gold Saw]Small fry are taken care of.\nShall we hurry to [COL SYS_CHR]Negacrai[COL SYS_DEF]?",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2194,
+    "jp": "[TALK_R 凛]やればできるじゃない……、\n…なんて感心してないで\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]のところへ急ぎましょう。",
+    "en": "[TALK_R Rin]Well, they can pull it together when\nthey try... Wait, no time to admire\nthem! Let's hurry to [COL SYS_CHR]Negacrai[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2195,
+    "jp": "[TALK_R ぐま子]最後は息ぴったりだったぐま!\n…なんて言ってないで、\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]ちゃんのところへ急ぐぐま!",
+    "en": "[TALK_R Gumako]They were totally in sync at the end,\nguma! ...Wait, no time for that!\nLet's hurry to [COL SYS_CHR]Negacrai[COL SYS_DEF]-chan, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2196,
+    "jp": "[TALK_R アルフ]さて、気を取り直して、\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]のところへ急ぐよ!",
+    "en": "[TALK_R Arf]Alright, let's refocus and hurry\nover to [COL SYS_CHR]Negacrai[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2197,
+    "jp": "[TALK_R 霊夢]口程にもない[COL SYS_NAM]四天王[COL SYS_DEF]だったわね。\n早くボスに会いたいものだわ。",
+    "en": "[TALK_R Reimu]All talk, no bite - some [COL SYS_NAM]Four Heavenly Kings[COL SYS_DEF].\nLet's go meet the boss already.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2198,
+    "jp": "[TALK_R 魔理沙][COL SYS_NAM]四天王[COL SYS_DEF]を撃破だぜ!\n次はとうとうボスキャラか!?",
+    "en": "[TALK_R Marisa]The [COL SYS_NAM]Four Heavenly Kings[COL SYS_DEF] are down!\nIs it finally time for the boss?!",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 2199,
+    "jp": "[TALK_R レミリア]あんな雑魚では話にならないわ。\n早くボスのところへ行きましょう。",
+    "en": "[TALK_R Remilia]Small fry like them aren't even worth\nmentioning. Let's head to the boss.",
+    "files": [
+      "pkdata/script/main_scenario/ch05_realworld_main06.kpd::ch05_realworld_main06/talk_00.lbn"
+    ]
+  }
+]

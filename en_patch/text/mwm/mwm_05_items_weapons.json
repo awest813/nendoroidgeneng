@@ -1,0 +1,2738 @@
+{
+  "msg_gun_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_gun_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "★RockCannon",
+        "en": "★RockCannon"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "ほむら専用銃",
+        "en": "Homura's Gun"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "マキシム機関銃",
+        "en": "Maxim Machine Gun"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "ハンドガン",
+        "en": "Handgun"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "リボルバー",
+        "en": "Revolver"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "レーザーガン",
+        "en": "Laser Gun"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "トイガン",
+        "en": "Toy Gun"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "ドライヤーカノン",
+        "en": "Hairdryer Cannon"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "ショットガン",
+        "en": "Shotgun"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "リボルバーカノン",
+        "en": "Revolver Cannon"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "リボルバーカノン改",
+        "en": "Revolver Cannon+"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "リボルバーカノン禁",
+        "en": "Forbidden Rev. Cannon"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "インジェクトガン",
+        "en": "Inject Gun"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "インジェクトガンα",
+        "en": "Inject Gun Alpha"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "インジェクトガンΩ",
+        "en": "Inject Gun Omega"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "水鉄砲",
+        "en": "Water Gun"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ピンクの水鉄砲",
+        "en": "Pink Water Gun"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "青の水鉄砲",
+        "en": "Blue Water Gun"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "しょう油ガン",
+        "en": "Soy Sauce Gun"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "しょう油ガン・熟",
+        "en": "Aged Soy Sauce Gun"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "しょう油ガン・極",
+        "en": "Master Soy Sauce Gun"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "ぞうさんじょうろ・緑",
+        "en": "Elephant Watering Can (G)"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "ぞうさんじょうろ・赤",
+        "en": "Elephant Watering Can (R)"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "ぞうさんじょうろ・青",
+        "en": "Elephant Watering Can (B)"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "サブマシンガン",
+        "en": "Submachine Gun"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "サブマシンガンG",
+        "en": "Submachine Gun G"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "サブマシンガンA",
+        "en": "Submachine Gun A"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "携行式グレネード",
+        "en": "Hand Grenade Launcher"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "携行式グレネードO",
+        "en": "Hand Grenade Launcher O"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "携行式グレネードB",
+        "en": "Hand Grenade Launcher B"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "バスターグレネード",
+        "en": "Buster Grenade"
+      }
+    ]
+  },
+  "msg_gun_exp_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_gun_exp_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "毎秒20発の岩石を発射する、ブラック★ロックシューター専用の大砲。",
+        "en": "Black★Rock Shooter's personal cannon. Fires 20 rocks per second."
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "マグナム弾を連射する事ができる、大口径のハンドガン。",
+        "en": "A large-caliber handgun capable of rapid-firing magnum rounds."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "大多数との戦闘用に開発された機関銃。",
+        "en": "A machine gun developed for fighting large groups of enemies."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "最も簡単な作りの自動拳銃。扱いやすさがウリの一つ。",
+        "en": "A simple automatic pistol prized for how easy it is to handle."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "大口径のハンドガン。威力は抜群。",
+        "en": "A large-caliber handgun with outstanding stopping power."
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "レーザーを発射する銃。どんな技術で作られたかは企業秘密…。",
+        "en": "A gun that fires lasers. The technology behind it is a trade secret..."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "見た目はおもちゃだが、光線も放てる立派な銃器。",
+        "en": "Looks like a toy, but it's a real weapon that fires energy beams."
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "改造されたドライヤー。熱風から髪をいたわる温風まで、温度の調整が可能。",
+        "en": "A modified hairdryer with adjustable heat, from scorching blasts to gentle warm air."
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "至近距離で真価を発揮する散弾銃。扱いには注意が必要。",
+        "en": "A shotgun that shines at point-blank range. Handle with care."
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "連射が可能なグレネードランチャー。辺りを焦土にするほどの破壊力。",
+        "en": "A rapid-fire grenade launcher powerful enough to scorch the surroundings."
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "連射が可能なグレネードランチャー。辺りを焦土にするほどの破壊力。",
+        "en": "A rapid-fire grenade launcher powerful enough to scorch the surroundings."
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "連射が可能なグレネードランチャー。辺りを焦土にするほどの破壊力。",
+        "en": "A rapid-fire grenade launcher powerful enough to scorch the surroundings."
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "注射器型の巨大な銃。癒しと破壊を同時にもたらす。",
+        "en": "A giant syringe-shaped gun that brings healing and destruction at once."
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "注射器型の巨大な銃。癒しと破壊を同時にもたらす。",
+        "en": "A giant syringe-shaped gun that brings healing and destruction at once."
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "注射器型の巨大な銃。癒しと破壊を同時にもたらす。",
+        "en": "A giant syringe-shaped gun that brings healing and destruction at once."
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "武器用に改良された水鉄砲。水遊びでの使用は厳禁。",
+        "en": "A water gun modified for combat. Strictly forbidden for water fights."
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "武器用に改良された水鉄砲。水遊びでの使用は厳禁。",
+        "en": "A water gun modified for combat. Strictly forbidden for water fights."
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "武器用に改良された水鉄砲。水遊びでの使用は厳禁。",
+        "en": "A water gun modified for combat. Strictly forbidden for water fights."
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "しょう油の入った不思議な銃。冷奴も一瞬で粉々にする、はた迷惑な威力を持つ。",
+        "en": "A strange gun filled with soy sauce. Strong enough to shatter chilled tofu in an instant."
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "しょう油の入った不思議な銃。冷奴も一瞬で粉々にする、はた迷惑な威力を持つ。",
+        "en": "A strange gun filled with soy sauce. Strong enough to shatter chilled tofu in an instant."
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "しょう油の入った不思議な銃。冷奴も一瞬で粉々にする、はた迷惑な威力を持つ。",
+        "en": "A strange gun filled with soy sauce. Strong enough to shatter chilled tofu in an instant."
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "じょうろ型の銃。花に水をあげることも出来ます。",
+        "en": "A watering can-shaped gun. You can also use it to water flowers."
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "じょうろ型の銃。花に水をあげることも出来ます。",
+        "en": "A watering can-shaped gun. You can also use it to water flowers."
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "じょうろ型の銃。花に水をあげることも出来ます。",
+        "en": "A watering can-shaped gun. You can also use it to water flowers."
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "高速で弾を連射する銃。高い制圧力で相手を圧倒する。",
+        "en": "A rapid-fire gun that overwhelms foes with high suppressive power."
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "より安定した攻撃が可能になった改良型サブマシンガン。",
+        "en": "An improved submachine gun that delivers steadier attacks."
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "新素材を用いて製造された最新型サブマシンガン。",
+        "en": "A cutting-edge submachine gun crafted from new materials."
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "当たると爆発する弾を放つ携行型の大砲。",
+        "en": "A portable cannon that fires shells which explode on impact."
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "当たると爆発する弾を放つ携行型の大砲。",
+        "en": "A portable cannon that fires shells which explode on impact."
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "当たると爆発する弾を放つ携行型の大砲。",
+        "en": "A portable cannon that fires shells which explode on impact."
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "強力な爆弾を連射することができる、反則級のグレネードランチャー。",
+        "en": "An absurdly strong grenade launcher capable of rapid-firing heavy bombs."
+      }
+    ]
+  },
+  "msg_item_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_item_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "元気カプセル",
+        "en": "Energy Capsule"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "元気カプセルX",
+        "en": "Energy Capsule X"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "元気カプセルSP",
+        "en": "Energy Capsule SP"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "元気ボトル",
+        "en": "Energy Bottle"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "元気ボトルEX",
+        "en": "Energy Bottle EX"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ハートクッキー",
+        "en": "Heart Cookie"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ハートクッキーSP",
+        "en": "Heart Cookie SP"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "奇跡のうどん",
+        "en": "Miracle Udon"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "復活ショコラ",
+        "en": "Revive Gateau"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "特級復活ショコラ",
+        "en": "Supreme Revive Gateau"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "オレンジドロップ",
+        "en": "Orange Drop"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "イチゴドロップ",
+        "en": "Strawberry Drop"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "レモンドロップ",
+        "en": "Lemon Drop"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "パインドロップ",
+        "en": "Pineapple Drop"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "ミントドロップ",
+        "en": "Mint Drop"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "ミラクルドロップ",
+        "en": "Miracle Drop"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ゴウワンせんべい",
+        "en": "Might Cracker"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "ウルワシせんべい",
+        "en": "Beauty Cracker"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "テッペキせんべい",
+        "en": "Iron Cracker"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "シップウせんべい",
+        "en": "Gale Cracker"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "セイシンせんべい",
+        "en": "Spirit Cracker"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "カイウンせんべい",
+        "en": "Fortune Cracker"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "カイシンせんべい",
+        "en": "Focus Cracker"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "シンガンせんべい",
+        "en": "True-Sight Cracker"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "ホンロウせんべい",
+        "en": "Evasion Cracker"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "体の丸薬",
+        "en": "Vitality Pill"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "力の丸薬",
+        "en": "Strength Pill"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "美の丸薬",
+        "en": "Beauty Pill"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "守の丸薬",
+        "en": "Guard Pill"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "速の丸薬",
+        "en": "Speed Pill"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "心の丸薬",
+        "en": "Mind Pill"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "運の丸薬",
+        "en": "Luck Pill"
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "ゴキゲンプリン",
+        "en": "Happy Pudding"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "ゴキゲンムース",
+        "en": "Happy Mousse"
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "ゴキゲンババロア",
+        "en": "Happy Bavarian"
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "ゴキゲンゼリー",
+        "en": "Happy Jelly"
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "魔除けのコロン",
+        "en": "Warding Cologne"
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "魔寄せのコロン",
+        "en": "Luring Cologne"
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "渡り鳥のお札",
+        "en": "Migratory Talisman"
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "カゲロウ石",
+        "en": "Mirage Stone"
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "ラッキーカード",
+        "en": "Lucky Card"
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "ナリッジカード",
+        "en": "Knowledge Card"
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "学生証",
+        "en": "Student ID"
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "ペンダント",
+        "en": "Pendant"
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "鬼のツノ",
+        "en": "Oni Horn"
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "ウマミダケ",
+        "en": "Umami Mushroom"
+      },
+      {
+        "index": 46,
+        "id": 46,
+        "jp": "星印のカギ",
+        "en": "Star Key"
+      },
+      {
+        "index": 47,
+        "id": 47,
+        "jp": "黄金のエンピツ",
+        "en": "Golden Pencil"
+      },
+      {
+        "index": 48,
+        "id": 48,
+        "jp": "白銀リンゴの種",
+        "en": "Silver Apple Seed"
+      },
+      {
+        "index": 49,
+        "id": 49,
+        "jp": "スターエメラルド",
+        "en": "Star Emerald"
+      },
+      {
+        "index": 50,
+        "id": 50,
+        "jp": "イニシエの土器",
+        "en": "Ancient Pottery"
+      },
+      {
+        "index": 51,
+        "id": 51,
+        "jp": "ナナイロアゲハ",
+        "en": "Rainbow Swallowtail"
+      },
+      {
+        "index": 52,
+        "id": 52,
+        "jp": "カードキー",
+        "en": "Card Key"
+      },
+      {
+        "index": 53,
+        "id": 53,
+        "jp": "パワーストーン",
+        "en": "Power Stone"
+      },
+      {
+        "index": 54,
+        "id": 54,
+        "jp": "ナゾの秘宝",
+        "en": "Mysterious Treasure"
+      },
+      {
+        "index": 55,
+        "id": 55,
+        "jp": "松の書",
+        "en": "Pine Scroll"
+      },
+      {
+        "index": 56,
+        "id": 56,
+        "jp": "竹の書",
+        "en": "Bamboo Scroll"
+      },
+      {
+        "index": 57,
+        "id": 57,
+        "jp": "梅の書",
+        "en": "Plum Scroll"
+      }
+    ]
+  },
+  "msg_item_exp_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_item_exp_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "飲むとすこし元気が出てくるカプセル。\n味方1人のHPを少し回復する。",
+        "en": "A capsule that gives a little boost of energy.\nRestores a small amount of HP to 1 ally."
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "飲むと元気が出てくるカプセル。\n味方1人のHPを中くらい回復する。",
+        "en": "A capsule that restores your energy.\nRestores a moderate amount of HP to 1 ally."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "飲むとすごく元気が出てくるカプセル。\n味方1人のHPをすごく回復する。",
+        "en": "A capsule bursting with energy.\nRestores a large amount of HP to 1 ally."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "飲むと元気が出てくる飲み物。\n味方全員のHPを中くらい回復する。",
+        "en": "A refreshing energy drink.\nRestores a moderate amount of HP to all allies."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "飲むとすごく元気が出てくる飲み物。\n味方全員のHPを全回復する。",
+        "en": "A super-charged energy drink.\nFully restores HP to all allies."
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "食べると気力がわくクッキー。\n味方1人のクリスタルを1つ回復する。",
+        "en": "A cookie that lifts your spirits.\nRestores 1 Crystal to 1 ally."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "食べるとすごく気力がわくクッキー。\n味方1人のクリスタルを3つ回復する。",
+        "en": "A cookie that fills you with vigor.\nRestores 3 Crystals to 1 ally."
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "麺、ダシ、具、全てが完璧なうどん。\n味方1人のHPを全回復し、\nクリスタルを3つ回復する。",
+        "en": "Udon with perfect noodles, broth, and toppings.\nFully restores 1 ally's HP\nand restores 3 Crystals."
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "町一番のパティシエが作ったケーキ。\n味方1人の戦闘不能を回復する。",
+        "en": "A cake baked by the town's best patissier.\nRevives 1 KO'd ally."
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "世界一のパティシエが作ったケーキ。\n味方1人の戦闘不能を回復して、\nHPを全回復する。",
+        "en": "A cake baked by the world's best patissier.\nRevives 1 KO'd ally\nwith full HP."
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "味方1人の怒り状態を回復する、\nオレンジ味のドロップ。",
+        "en": "An orange-flavored drop\nthat cures 1 ally's Anger."
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "味方1人の泣く状態を回復する、\nイチゴ味のドロップ。",
+        "en": "A strawberry-flavored drop\nthat cures 1 ally's Crying."
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "味方1人の眠り状態を回復する、\nレモン味のドロップ。",
+        "en": "A lemon-flavored drop\nthat cures 1 ally's Sleep."
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "味方1人の耳鳴り状態を回復する、\nパイン味のドロップ。",
+        "en": "A pineapple-flavored drop\nthat cures 1 ally's Ringing Ears."
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "味方1人のショック状態を回復する、\nミント味のドロップ。",
+        "en": "A mint-flavored drop\nthat cures 1 ally's Shock."
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "味方1人の全ての状態異常を\n回復する、色んな味がするドロップ。",
+        "en": "A multi-flavored drop that cures\nall status ailments on 1 ally."
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "食べると力がみなぎるせんべい。\n戦闘中、味方1人の攻撃力をアップする。",
+        "en": "A rice cracker brimming with power.\nBoosts 1 ally's Attack in battle."
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "食べるとキレイになれるせんべい。\n戦闘中、味方1人の魅力をアップする。",
+        "en": "A rice cracker that makes you shine.\nBoosts 1 ally's Charm in battle."
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "食べると頑丈になるせんべい。\n戦闘中、味方1人の防御力をアップする。",
+        "en": "A rice cracker that toughens you up.\nBoosts 1 ally's Defense in battle."
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "食べると足が速くなるせんべい。\n戦闘中、味方1人の素早さをアップする。",
+        "en": "A rice cracker that makes you swift.\nBoosts 1 ally's Agility in battle."
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "食べると心が落ち着くせんべい。\n戦闘中、味方1人の心をアップする。",
+        "en": "A rice cracker that calms the heart.\nBoosts 1 ally's Mind in battle."
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "食べると運気が上がるせんべい。\n戦闘中、味方1人の運をアップする。",
+        "en": "A rice cracker that brings good fortune.\nBoosts 1 ally's Luck in battle."
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "食べると集中できるせんべい。\n戦闘中、味方1人のクリティカル率を\nアップする。",
+        "en": "A rice cracker that sharpens focus.\nBoosts 1 ally's Critical rate\nin battle."
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "食べると精神が\n研ぎ澄まされるせんべい。\n戦闘中、味方1人の命中率をアップする。",
+        "en": "A rice cracker that hones\nyour senses.\nBoosts 1 ally's Accuracy in battle."
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "食べると敵の動きが\n見えるようになるせんべい。\n戦闘中、味方1人の回避率をアップする。",
+        "en": "A rice cracker that lets you read\nenemy moves.\nBoosts 1 ally's Evasion in battle."
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "飲むと体力がつく薬。\n味方1人のHP最大値をアップする。",
+        "en": "A pill that builds stamina.\nPermanently raises 1 ally's Max HP."
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "飲むと力がつく薬。\n味方1人の力をアップする。",
+        "en": "A pill that builds muscle.\nPermanently raises 1 ally's Strength."
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "飲むと可愛さに磨きがかかる薬。\n味方1人の可愛さをアップする。",
+        "en": "A pill that polishes your charm.\nPermanently raises 1 ally's Cuteness."
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "飲むと頑丈になる薬。\n味方1人の頑丈さをアップする。",
+        "en": "A pill that toughens your body.\nPermanently raises 1 ally's Vitality."
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "飲むと身体が軽くなる薬。\n味方1人の素早さをアップする。",
+        "en": "A pill that makes you light on your feet.\nPermanently raises 1 ally's Agility."
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "飲むと心が落ち着く薬。\n味方1人の心をアップする。",
+        "en": "A pill that steadies the spirit.\nPermanently raises 1 ally's Mind."
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "飲むと運気が上がる薬。\n味方1人の運をアップする。",
+        "en": "A pill that boosts your fortune.\nPermanently raises 1 ally's Luck."
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "まろやかな味が魅力のスイーツ。\n味方1人のゴキゲン度を、ちょっとアップする。",
+        "en": "A sweet treat with a rich, mellow flavor.\nSlightly raises 1 ally's Mood."
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "なめらかな味が魅力のスイーツ。\n味方1人のゴキゲン度を、そこそこアップする。",
+        "en": "A sweet treat with a smooth texture.\nModerately raises 1 ally's Mood."
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "とろける味が魅力のスイーツ。\n味方1人のゴキゲン度を、かなりアップする。",
+        "en": "A sweet treat that melts in your mouth.\nGreatly raises 1 ally's Mood."
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "さわやかな味が魅力のスイーツ。\n味方1人のゴキゲン度を、ぐーんとアップする。",
+        "en": "A sweet treat with a refreshing taste.\nMassively raises 1 ally's Mood."
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "邪気を払う効果がある香水。\n少しの間、敵と遭遇しなくなる。",
+        "en": "A perfume that wards off evil.\nPrevents enemy encounters for a short time."
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "邪気を集める効果がある香水。\n少しの間、敵と遭遇しやすくなる。",
+        "en": "A perfume that attracts evil.\nIncreases enemy encounters for a short time."
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "ダンジョンの入口に一瞬で移動する。\n旅に出る際は1枚はもっておきたいお札。",
+        "en": "Warps you instantly to the dungeon entrance.\nA must-have talisman for any adventure."
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "戦闘から安全に逃げられる不思議な石。\nただし、効かない敵もいるので注意。 ",
+        "en": "A mysterious stone for safely fleeing battle.\nNote: Does not work on some enemies."
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "戦闘後に貰えるお金が2倍になる、\nありがたーいカード。",
+        "en": "A wonderful card that doubles\nmoney earned after battle."
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "戦闘後に貰える経験値が2倍になる、\nねがったりかなったりなカード。",
+        "en": "A dream-come-true card that doubles\nEXP earned after battle."
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "ねんどろ学園の学生証。",
+        "en": "A Nendoro Academy student ID card."
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "赤い宝石が目立つアクセサリ。",
+        "en": "An accessory featuring a striking red gem."
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "煎じて飲めば病気がなおると\n言われている。",
+        "en": "Said to cure any illness when\nbrewed into a decoction."
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "旨味成分が普通のキノコの\n100倍はある、幻のキノコ。",
+        "en": "A legendary mushroom with 100 times\nthe umami of an ordinary mushroom."
+      },
+      {
+        "index": 46,
+        "id": 46,
+        "jp": "星の印が入ったカギ。",
+        "en": "A key engraved with a star mark."
+      },
+      {
+        "index": 47,
+        "id": 47,
+        "jp": "純金製のエンピツ。\n鑑賞用で実際には使えない。",
+        "en": "A pencil made of pure gold.\nFor display only; cannot actually write."
+      },
+      {
+        "index": 48,
+        "id": 48,
+        "jp": "伝説の果物「白銀リンゴ」の種。",
+        "en": "A seed of the legendary Silver Apple."
+      },
+      {
+        "index": 49,
+        "id": 49,
+        "jp": "星の形をしたエメラルド。\n森の生命力が生んだ宝石。",
+        "en": "A star-shaped emerald\nborn from the forest's life force."
+      },
+      {
+        "index": 50,
+        "id": 50,
+        "jp": "古代の文明が使ったといわれる土器。",
+        "en": "Earthenware said to have been used by an ancient civilization."
+      },
+      {
+        "index": 51,
+        "id": 51,
+        "jp": "見る角度によって色が変わる、\n宝石と同じ位の価値の蝶。",
+        "en": "A butterfly whose color shifts with the angle.\nAs valuable as a precious gem."
+      },
+      {
+        "index": 52,
+        "id": 52,
+        "jp": "アジトのある部屋に入るために\n必要となるカードキー。",
+        "en": "A card key required to enter\na certain room in the hideout."
+      },
+      {
+        "index": 53,
+        "id": 53,
+        "jp": "どこかの次元にあるといわれる、\n幻の宝石。",
+        "en": "A legendary gem said to exist\nin another dimension."
+      },
+      {
+        "index": 54,
+        "id": 54,
+        "jp": "海賊たちが持つ、\n怪しげな光を放つ宝石。",
+        "en": "A gem held by pirates that\nemits an eerie glow."
+      },
+      {
+        "index": 55,
+        "id": 55,
+        "jp": "セクシーなくのいち、\nお松が持つ秘伝書。",
+        "en": "A secret scroll held by Omatsu,\nthe sexy kunoichi."
+      },
+      {
+        "index": 56,
+        "id": 56,
+        "jp": "おてんばなくのいち、\nお竹が持つ秘伝書。",
+        "en": "A secret scroll held by Otake,\nthe tomboyish kunoichi."
+      },
+      {
+        "index": 57,
+        "id": 57,
+        "jp": "クールなくのいち、\nお梅が持つ秘伝書。",
+        "en": "A secret scroll held by Oume,\nthe cool kunoichi."
+      }
+    ]
+  },
+  "msg_martialarts_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_martialarts_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "素手",
+        "en": "Bare Hands"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "杭",
+        "en": "Dagger"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "ダブルドラゴン",
+        "en": "Double Dragon"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "ドリルグラブ",
+        "en": "Drill Glove"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ビッグフィスト",
+        "en": "Big Fist"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "パペットハンド",
+        "en": "Puppet Hand"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "アイアンクロー",
+        "en": "Iron Claw"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "ホーンフィスト",
+        "en": "Horn Fist"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "トゲトゲグローブ",
+        "en": "Spiked Glove"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "レッドグローブ",
+        "en": "Red Glove"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "ブルーグローブ",
+        "en": "Blue Glove"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ブラックグローブ",
+        "en": "Black Glove"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ボンボン",
+        "en": "Pom-Poms"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "赤のボンボン",
+        "en": "Red Pom-Poms"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "青のボンボン",
+        "en": "Blue Pom-Poms"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "白のネコハンド",
+        "en": "White Cat Paws"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "赤のネコハンド",
+        "en": "Red Cat Paws"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "緑のネコハンド",
+        "en": "Green Cat Paws"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "ドーナツグラブ",
+        "en": "Donut Glove"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "ドーナツグラブ・黄",
+        "en": "Donut Glove (Yellow)"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "ドーナツグラブ・黒",
+        "en": "Donut Glove (Black)"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "洗濯ばさみ",
+        "en": "Clothespin"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "洗濯ばさみ・ピンク",
+        "en": "Clothespin (Pink)"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "洗濯ばさみ・緑",
+        "en": "Clothespin (Green)"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "アダーガ",
+        "en": "Adaga"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "黄金のアダーガ",
+        "en": "Golden Adaga"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "漆黒のアダーガ",
+        "en": "Jet-Black Adaga"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "だるまグラブ・望",
+        "en": "Daruma Glove (Hope)"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "だるまグラブ・祈",
+        "en": "Daruma Glove (Prayer)"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "だるまグラブ・願",
+        "en": "Daruma Glove (Wish)"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "カボチャグローブ",
+        "en": "Pumpkin Glove"
+      }
+    ]
+  },
+  "msg_martialarts_exp_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_martialarts_exp_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "何も装備をしていない状態の拳。",
+        "en": "Fighting bare-handed with no weapon equipped."
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "突き刺す事に重きをおいた、ライダー専用の武器。",
+        "en": "Rider's personal weapon, built for piercing strikes."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "カンフーマスターが使用した、双龍を模した篭手。",
+        "en": "Twin dragon gauntlets once wielded by a kung fu master."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "貫通性能とロマンを併せ持ったドリル型グラブ。",
+        "en": "Drill-shaped gloves combining piercing power with pure romance."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "拳型のグローブ。巨人になった気分でパンチを放てます。",
+        "en": "Giant fist gloves that let you punch like a titan."
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "人形の形をした篭手。寂しい時は話し相手になってくれる。",
+        "en": "Puppet-shaped gauntlets. Great company when you're feeling lonely."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "鋭い鉄爪のついた篭手。ガラスを引っ掻くと、ご近所迷惑になるので止めましょう。",
+        "en": "Gauntlets with razor-sharp iron claws. Please don't scratch glass - it bothers the neighbors."
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "動物の角を模した格闘武器。打撃の勢いそのままに相手を突き刺す。",
+        "en": "Fist weapons shaped like animal horns that skewer foes on impact."
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "一撃で岩石を粉々にできる、ちょっと危ない格闘武器。",
+        "en": "Somewhat dangerous fist weapons able to smash boulders in one blow."
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "パンチを放ったときの衝撃から拳を守る、ボクサーの必需品。",
+        "en": "A boxer's essential gear, shielding the fists from punch impact."
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "パンチを放ったときの衝撃から拳を守る、ボクサーの必需品。",
+        "en": "A boxer's essential gear, shielding the fists from punch impact."
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "パンチを放ったときの衝撃から拳を守る、ボクサーの必需品。",
+        "en": "A boxer's essential gear, shielding the fists from punch impact."
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "一見やわらかそうだが、戦闘用に改造されたポンポン。",
+        "en": "They look soft and fluffy, but they've been modified for combat."
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "一見やわらかそうだが、戦闘用に改造されたポンポン。",
+        "en": "They look soft and fluffy, but they've been modified for combat."
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "一見やわらかそうだが、戦闘用に改造されたポンポン。",
+        "en": "They look soft and fluffy, but they've been modified for combat."
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "ネコの手を模した格闘武器。プニプニした肉球で殴られると、ちょっと気持ちイイ?",
+        "en": "Cat paw fist weapons. Getting hit by squishy paw pads might actually feel nice?"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ネコの手を模した格闘武器。プニプニした肉球で殴られると、ちょっと気持ちイイ?",
+        "en": "Cat paw fist weapons. Getting hit by squishy paw pads might actually feel nice?"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "ネコの手を模した格闘武器。プニプニした肉球で殴られると、ちょっと気持ちイイ?",
+        "en": "Cat paw fist weapons. Getting hit by squishy paw pads might actually feel nice?"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "手に装着できる大きなドーナツ。殴ってよし、食べてよしの万能武器。",
+        "en": "Giant wearable donuts. Punch with them or eat them - truly versatile!"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "手に装着できる大きなドーナツ。殴ってよし、食べてよしの万能武器。(クリーム味)",
+        "en": "Giant wearable donuts. Punch with them or eat them - truly versatile! (Cream flavor)"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "手に装着できる大きなドーナツ。殴ってよし、食べてよしの万能武器。(チョコ味)",
+        "en": "Giant wearable donuts. Punch with them or eat them - truly versatile! (Chocolate flavor)"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "巨大な洗濯ばさみ型の武器。挟まれたら痛いどころではない。",
+        "en": "Giant clothespin weapons. Getting pinched by these goes way beyond painful."
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "巨大な洗濯ばさみ型の武器。挟まれたら痛いどころではない。",
+        "en": "Giant clothespin weapons. Getting pinched by these goes way beyond painful."
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "巨大な洗濯ばさみ型の武器。挟まれたら痛いどころではない。",
+        "en": "Giant clothespin weapons. Getting pinched by these goes way beyond painful."
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "異国の兵士が生んだ武器。手甲と短剣の特徴を併せ持つ。",
+        "en": "A foreign soldier's weapon combining a gauntlet and a dagger."
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "異国の兵士が生んだ武器。手甲と短剣の特徴を併せ持つ。",
+        "en": "A foreign soldier's weapon combining a gauntlet and a dagger."
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "異国の兵士が生んだ武器。手甲と短剣の特徴を併せ持つ。",
+        "en": "A foreign soldier's weapon combining a gauntlet and a dagger."
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "ご利益がありそうなグラブ。勝利を祈りつつ、相手に打ち込もう。",
+        "en": "Lucky gloves that seem blessed. Pray for victory as you strike!"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "ご利益がありそうなグラブ。勝利を祈りつつ、相手に打ち込もう。",
+        "en": "Lucky gloves that seem blessed. Pray for victory as you strike!"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "ご利益がありそうなグラブ。勝利を祈りつつ、相手に打ち込もう。",
+        "en": "Lucky gloves that seem blessed. Pray for victory as you strike!"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "かわいさの中に威力を秘めた、カボチャ型のグローブ。",
+        "en": "Pumpkin-shaped gloves hiding real power behind a cute look."
+      }
+    ]
+  },
+  "msg_pole_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_pole_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "DeadScythe",
+        "en": "DeadScythe"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "バルディッシュ",
+        "en": "Bardiche"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "スピア・ザ・グングニル",
+        "en": "Spear the Gungnir"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "ハルバート",
+        "en": "Halberd"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "鬼の金棒",
+        "en": "Oni Iron Club"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "10tハンマー",
+        "en": "10t Hammer"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "耳かき",
+        "en": "Ear Pick"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "エレキギター",
+        "en": "Electric Guitar"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "青龍偃月刀",
+        "en": "Green Dragon Crescent"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "キンピカハンマー",
+        "en": "Shiny Gold Hammer"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "道路標識",
+        "en": "Road Sign"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ピコピコハンマー",
+        "en": "Toy Squeaky Hammer"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ピコピコハンマー青",
+        "en": "Blue Squeaky Hammer"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "蛇のぬいぐるみ",
+        "en": "Plush Snake"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "赤蛇のぬいぐるみ",
+        "en": "Red Plush Snake"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "黒蛇のぬいぐるみ",
+        "en": "Black Plush Snake"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "歯ブラシ・柔らかい",
+        "en": "Toothbrush (Soft)"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "歯ブラシ・ふつう",
+        "en": "Toothbrush (Medium)"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "歯ブラシ・かたい",
+        "en": "Toothbrush (Hard)"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "ピンクのデッキブラシ",
+        "en": "Pink Deck Brush"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "緑のデッキブラシ",
+        "en": "Green Deck Brush"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "赤のデッキブラシ",
+        "en": "Red Deck Brush"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "こん棒(銅像)",
+        "en": "Club (Bronze Statue)"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "薙刀",
+        "en": "Naginata"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "山伏の薙刀",
+        "en": "Yamabushi Naginata"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "夜叉の薙刀",
+        "en": "Yasha Naginata"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "棍",
+        "en": "Bo Staff"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "硬木の棍",
+        "en": "Hardwood Staff"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "霊樹の棍",
+        "en": "Spirit Tree Staff"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "トライデント",
+        "en": "Trident"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "トライデント・銀",
+        "en": "Silver Trident"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "トライデント・紫",
+        "en": "Purple Trident"
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "ドッペルDeadScythe",
+        "en": "Doppel DeadScythe"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "ドッペルバルディッシュ",
+        "en": "Doppel Bardiche"
+      }
+    ]
+  },
+  "msg_pole_exp_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_pole_exp_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "複数の敵も一気になぎ払うことができる、デッドマスター専用の鎌。",
+        "en": "Dead Master's personal scythe, capable of mowing down multiple foes at once."
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "フェイト専用のインテリジェントデバイス。近接戦闘に特化している。",
+        "en": "Fate's personal Intelligent Device, specialized for close-quarters combat."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "レミリアの武器。この槍を向けた軍勢には必ず勝利をもたらすともいわれている。",
+        "en": "Remilia's weapon. Said to guarantee victory to any army it is pointed toward."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "槍と斧の複合武器。状況に応じた用途の広さが特徴的なポールウェポンの完成形。",
+        "en": "A spear-and-axe hybrid. The ultimate versatile polearm for any situation."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "鬼といえばコレ!　ちょっと重たいが威力は抜群。",
+        "en": "The classic oni weapon! A bit heavy, but packs an incredible wallop."
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "10tと書かれた巨大ハンマー。本当に10tなのかは不明。",
+        "en": "A giant hammer labeled '10t'. Whether it really weighs 10 tons is unknown."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "お土産用の大きな耳かき。堅い木でできており、振りまわすと棍としても使える。",
+        "en": "A giant souvenir ear pick made of hardwood. Doubles as a sturdy staff."
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "多彩な音を奏でる楽器。いっぱい振り回して戦いを盛り上げよう!",
+        "en": "An instrument with rich sound. Swing it around to pump up the battle!"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "古の武将が愛用した武器。使いこなせば、一騎当千も夢じゃない。",
+        "en": "A legendary general's polearm. Master it and you can take on a thousand foes."
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "イセコッツが愛用するハンマー。見た目が金でも軽がると振り回せる。",
+        "en": "Isecotz's favorite hammer. Looks solid gold, yet swings effortlessly."
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "どこかに立っていた標識が、何故かそのまま武器に…",
+        "en": "A road sign from somewhere that somehow became a weapon..."
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "見た目はおもちゃのハンマー。でも威力は十分。",
+        "en": "Looks like a toy hammer, but packs plenty of punch."
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "見た目はおもちゃのハンマー。でも威力は十分。",
+        "en": "Looks like a toy hammer, but packs plenty of punch."
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "ぬいぐるみ型の長柄武器。見た目にだまされたら、いたい目をみる。",
+        "en": "A plush snake polearm. Underestimate its cute look and you'll regret it."
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "ぬいぐるみ型の長柄武器。見た目にだまされたら、いたい目をみる。",
+        "en": "A plush snake polearm. Underestimate its cute look and you'll regret it."
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "ぬいぐるみ型の長柄武器。見た目にだまされたら、いたい目をみる。",
+        "en": "A plush snake polearm. Underestimate its cute look and you'll regret it."
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "毛先の柔らかい大きな歯ブラシ。歯茎の弱い方へ。",
+        "en": "A giant toothbrush with soft bristles. Ideal for sensitive gums."
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "毛先の柔らかさはふつうな大きな歯ブラシ。迷ったらお使い下さい。",
+        "en": "A giant toothbrush with medium bristles. Great if you're not sure which to pick."
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "毛先がかたい大きな歯ブラシ。しっかりと汚れを落としたい方へ。",
+        "en": "A giant toothbrush with hard bristles. For those who want a deep clean."
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "床を掃除しながら戦える、とってもクリーンな武器。",
+        "en": "A super-clean weapon that scrubs the floor while you fight."
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "床を掃除しながら戦える、とってもクリーンな武器。",
+        "en": "A super-clean weapon that scrubs the floor while you fight."
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "床を掃除しながら戦える、とってもクリーンな武器。",
+        "en": "A super-clean weapon that scrubs the floor while you fight."
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "こん棒(銅像)",
+        "en": "Club (Bronze Statue)"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "和風の長柄武器。力のない者でも威力の高い一撃を放てる。",
+        "en": "A traditional Japanese polearm that lets even slight fighters land heavy blows."
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "山で厳しい修行を積む山伏が持つ、霊験あらたかな薙刀。",
+        "en": "A sacred naginata carried by mountain ascetics after rigorous training."
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "かつて国々を荒らしまわった鬼神が所持していた薙刀。",
+        "en": "A naginata once wielded by a fierce demon god who ravaged the land."
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "木を丸く削って作られた棒状の武器。武術の使い手は、これを自在に扱う。",
+        "en": "A rounded wooden staff that martial artists wield with total mastery."
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "硬木から作られた棍。武器の強度と威力が増している。",
+        "en": "A staff carved from hardwood for enhanced strength and impact."
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "霊樹より作られた棍。使用者に神聖な力を宿すと言われている。",
+        "en": "A staff carved from a spirit tree, said to grant holy power to its wielder."
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "海神が愛用したといわれる三又の槍。",
+        "en": "A three-pronged spear said to be favored by the god of the sea."
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "海神が愛用したといわれる三又の槍。",
+        "en": "A three-pronged spear said to be favored by the god of the sea."
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "海神が愛用したといわれる三又の槍。",
+        "en": "A three-pronged spear said to be favored by the god of the sea."
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "ドッペルデッドマスターのDeadScythe。",
+        "en": "Doppel Dead Master's DeadScythe."
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "ドッペルフェイトのバルディッシュ。",
+        "en": "Doppel Fate's Bardiche."
+      }
+    ]
+  },
+  "msg_rod_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_rod_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "レイジングハート",
+        "en": "Raising Heart"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "マジカルタクト",
+        "en": "Magical Wand"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "おはらい棒",
+        "en": "Purification Rod"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "指差し棒",
+        "en": "Pointer Stick"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "おたま",
+        "en": "Ladle"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "魔女っ子ステッキ",
+        "en": "Magical Girl Stick"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "三色団子",
+        "en": "Tri-Color Dango"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "軍師の羽扇",
+        "en": "Strategist's Fan"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "スマイリーメイス",
+        "en": "Smiley Mace"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "巫女鈴",
+        "en": "Shrine Bell"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "イチゴキャンディ",
+        "en": "Strawberry Candy"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "サイダーキャンディ",
+        "en": "Cider Candy"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "メロンキャンディ",
+        "en": "Melon Candy"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "魔法の杖・ビギナー",
+        "en": "Magic Staff (Beginner)"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "魔法の杖・マスター",
+        "en": "Magic Staff (Master)"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "魔法の杖・ベテラン",
+        "en": "Magic Staff (Veteran)"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "ピンクのマイク",
+        "en": "Pink Mic"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "青のマイク",
+        "en": "Blue Mic"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "黄色のマイク",
+        "en": "Yellow Mic"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "鉛筆ロッド",
+        "en": "Pencil Rod"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "鉛筆ロッド・青",
+        "en": "Pencil Rod (Blue)"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "鉛筆ロッド・黒",
+        "en": "Pencil Rod (Black)"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "赤いキノコ",
+        "en": "Red Mushroom"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "青いキノコ",
+        "en": "Blue Mushroom"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "緑のキノコ",
+        "en": "Green Mushroom"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "スターロッド",
+        "en": "Star Rod"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "ブルースターロッド",
+        "en": "Blue Star Rod"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "ブラックスターロッド",
+        "en": "Black Star Rod"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "ドクロステッキ",
+        "en": "Skull Staff"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "ドクロステッキ・紫",
+        "en": "Skull Staff (Purple)"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "ドクロステッキ・赤",
+        "en": "Skull Staff (Red)"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "魔法のほうき",
+        "en": "Magic Broom"
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "ドッペル魔法のほうき",
+        "en": "Doppel Magic Broom"
+      }
+    ]
+  },
+  "msg_rod_exp_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_rod_exp_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "なのは専用のインテリジェントデバイス。砲撃魔法に特化している。",
+        "en": "Nanoha's personal Intelligent Device, specialized for bombardment magic."
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "魔力と集中力を高めるために必要な、ルイズ専用の杖。",
+        "en": "Louise's personal wand, essential for boosting magic power and focus."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "霊夢専用のおはらい棒。霊力を高める力を持つ。",
+        "en": "Reimu's personal purification rod, imbued with spiritual power."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "大きな指が付いた差し棒。これを使えばどこを差しているかが一目瞭然。",
+        "en": "A pointer stick with a giant finger. Makes it crystal clear what you're pointing at."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "キッチン用具を武器に改造した物。旅する料理人は持っておきたい品の一つ。",
+        "en": "A kitchen utensil modified for battle. A must-have for traveling chefs."
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "魔法少女のお約束武器。愛のパワーで魔法の力が増幅される。",
+        "en": "The classic magical girl weapon. Amplifies magic with the power of love."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "外はもっちり、中はあんこがびっしりのよだれが出そうな、巨大な三色団子。",
+        "en": "A mouthwatering giant tri-color dango, chewy outside and stuffed with sweet bean paste."
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "古の軍師が好んで使った扇。この扇を使って風の向きを自在に操ったという。",
+        "en": "A feathered fan favored by ancient tacticians, said to command the winds."
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "笑顔の神を信仰する、聖職者が扱ったと伝えられる武器。",
+        "en": "A weapon said to be wielded by clerics who worship the God of Smiles."
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "巫女が神々への舞を行う際に用いる鈴。魔を祓い、清める力がある。",
+        "en": "Bells used by shrine maidens in sacred dances to purify and ward off evil."
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "キャンディ型の杖。なめるとイチゴの味がする!?",
+        "en": "A candy-shaped staff. Does it taste like strawberry if you lick it?!"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "キャンディ型の杖。なめるとサイダーの味がする!?",
+        "en": "A candy-shaped staff. Does it taste like soda if you lick it?!"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "キャンディ型の杖。なめるとメロンの味がする!?",
+        "en": "A candy-shaped staff. Does it taste like melon if you lick it?!"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "魔法初心者用の杖。魔力のコントロールを学ぶのに便利。",
+        "en": "A staff for magic beginners. Handy for practicing mana control."
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "魔法上級者用の杖。杖の宝玉にも高い魔力が宿る。",
+        "en": "A staff for advanced mages. Its jewel holds immense magical power."
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "魔法を極めた賢者が愛用する杖。",
+        "en": "A staff favored by sages who have mastered the arcane arts."
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "アイドル御用達のマイク。勝利の歌は私にお任せ!",
+        "en": "An idol's signature microphone. Leave the victory song to me!"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "アイドル御用達のマイク。勝利の歌は私にお任せ!",
+        "en": "An idol's signature microphone. Leave the victory song to me!"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "アイドル御用達のマイク。勝利の歌は私にお任せ!",
+        "en": "An idol's signature microphone. Leave the victory song to me!"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "鉛筆型の杖。戦いで学んだことは、忘れずに書いて覚えよう。",
+        "en": "A pencil-shaped staff. Be sure to write down everything you learn in battle."
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "鉛筆型の杖。戦いで学んだことは、忘れずに書いて覚えよう。",
+        "en": "A pencil-shaped staff. Be sure to write down everything you learn in battle."
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "鉛筆型の杖。戦いで学んだことは、忘れずに書いて覚えよう。",
+        "en": "A pencil-shaped staff. Be sure to write down everything you learn in battle."
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "産地不明の巨大なキノコ。成分が不明なので、お腹がすいても食べないように!",
+        "en": "A giant mushroom of unknown origin. Don't eat it even if you're starving!"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "産地不明の巨大なキノコ。成分が不明なので、お腹がすいても食べないように!",
+        "en": "A giant mushroom of unknown origin. Don't eat it even if you're starving!"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "産地不明の巨大なキノコ。成分が不明なので、お腹がすいても食べないように!",
+        "en": "A giant mushroom of unknown origin. Don't eat it even if you're starving!"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "流れ星が先端についた杖。ロマンチックなパワーで魔法の力が増幅される。",
+        "en": "A staff topped with a shooting star. Romantic power amplifies its magic."
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "流れ星が先端についた杖。ロマンチックなパワーで魔法の力が増幅される。",
+        "en": "A staff topped with a shooting star. Romantic power amplifies its magic."
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "流れ星が先端についた杖。ロマンチックなパワーで魔法の力が増幅される。",
+        "en": "A staff topped with a shooting star. Romantic power amplifies its magic."
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "不気味なドクロが先端にある杖。妖しい儀式の際に、必ず使われるらしい。",
+        "en": "A staff topped with an eerie skull. Rumored to be used in dark rituals."
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "不気味なドクロが先端にある杖。妖しい儀式の際に、必ず使われるらしい。",
+        "en": "A staff topped with an eerie skull. Rumored to be used in dark rituals."
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "不気味なドクロが先端にある杖。妖しい儀式の際に、必ず使われるらしい。",
+        "en": "A staff topped with an eerie skull. Rumored to be used in dark rituals."
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "魔理沙専用のほうき。魔法使いといえばコレ!な逸品。",
+        "en": "Marisa's personal broom. The quintessential item for any witch."
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "ドッペル魔理沙の魔法のほうき。",
+        "en": "Doppel Marisa's Magic Broom."
+      }
+    ]
+  },
+  "msg_sword_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_sword_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "BlackBlade",
+        "en": "BlackBlade"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "エクスカリバー",
+        "en": "Excalibur"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "KingSaw",
+        "en": "KingSaw"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "ゼルレッチ",
+        "en": "Zelretch"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "竹刀",
+        "en": "Bamboo Sword"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ボーンブレイド",
+        "en": "Bone Blade"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ひかりのつるぎ",
+        "en": "Sword of Light"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "ヘヴィアクス",
+        "en": "Heavy Axe"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "三角定規",
+        "en": "Set Square"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "七支刀",
+        "en": "Seven-Branched Sword"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "ノコギリソード",
+        "en": "Saw Sword"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ハリセン",
+        "en": "Paper Fan"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "熱血ハリセン",
+        "en": "Fiery Paper Fan"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "金ピカハリセン",
+        "en": "Golden Paper Fan"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "お祭りうちわ・赤",
+        "en": "Festival Fan (Red)"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "お祭りうちわ・青",
+        "en": "Festival Fan (Blue)"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "お祭りうちわ・黄",
+        "en": "Festival Fan (Yellow)"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "パラソルソード・緑",
+        "en": "Parasol Sword (Green)"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "パラソルソード・橙",
+        "en": "Parasol Sword (Orange)"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "パラソルソード・紫",
+        "en": "Parasol Sword (Purple)"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "名刀・おちばぎり",
+        "en": "Master Blade Ochibagiri"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "妖刀・よいやみ",
+        "en": "Cursed Blade Yoiyami"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "霊刀・あかつき",
+        "en": "Spirit Blade Akatsuki"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "クレイモア",
+        "en": "Claymore"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "魔剣ベルセルク",
+        "en": "Demon Blade Berserk"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "エンシェントブレイド",
+        "en": "Ancient Blade"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "レイピア",
+        "en": "Rapier"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "グリーンレイピア",
+        "en": "Green Rapier"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "レッドレイピア",
+        "en": "Red Rapier"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "青竜刀",
+        "en": "Blue Dragon Saber"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "青竜刀・空",
+        "en": "Blue Dragon Saber (Sky)"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "青竜刀・天",
+        "en": "Blue Dragon Saber (Heaven)"
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "ドッペルKingSaw",
+        "en": "Doppel KingSaw"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "火剣フランベルジュ",
+        "en": "Flamberge"
+      }
+    ]
+  },
+  "msg_sword_exp_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_sword_exp_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "鋭い切れ味が持ち味のブラック★ロックシューター専用の刀。",
+        "en": "Black★Rock Shooter's personal katana, prized for its razor-sharp edge."
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "魔力を「光」に変換し究極の斬撃として放つ、セイバー専用の聖剣。",
+        "en": "Saber's holy sword. Converts mana into light for the ultimate slash."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "一振りで鋼鉄を真っ二つにする、ブラックゴールドソー専用の巨大な剣。",
+        "en": "Black Gold Saw's massive sword, able to cleave steel in two with one swing."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "凛専用の巨大な力を秘めた宝石剣。",
+        "en": "Rin's personal Jeweled Sword, concealing immense power."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "剣術練習用の竹刀。戦闘にも充分使える、職人入魂の逸品。",
+        "en": "A practice bamboo sword crafted with care - more than sturdy enough for battle."
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "巨大な動物の骨でできた武器。これで殴られたら、いたいじゃすまない。",
+        "en": "A weapon made from a giant beast's bone. Getting hit by this really hurts."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "伝説の勇者になれる…気がする剣。七色に輝きます。(※要・電池2本)",
+        "en": "A sword that makes you feel like a legendary hero. Glows in 7 colors! (2 batteries req.)"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "戦闘用の斧。持ってるだけでも迫力が出ます。",
+        "en": "A battle axe. Just holding it gives you an intimidating presence."
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "巨大な定規。測量や勉強にも使える便利アイテム。",
+        "en": "A giant triangle ruler. Handy for both measuring and studying."
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "古き神々によって地上にもたらされたという、七つの刀身を持つ剣。",
+        "en": "A seven-bladed sword said to have been gifted to the earth by ancient gods."
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "ノコギリを改良してできた武器。戦闘も日曜大工もお手の物。",
+        "en": "A weapon modified from a saw. Great for both combat and DIY projects."
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "戦闘用のハリセン。相方へのツッコミも可能。",
+        "en": "A combat paper fan. Also great for delivering comedic slaps to your partner."
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "熱いツッコミを放てるようになるハリセン。相方をより活かすことができる。",
+        "en": "A paper fan for fiery comebacks. Really brings out the best in your partner."
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "伝説のハリセン。ひと振りで感動と笑いの嵐を巻き起こす。",
+        "en": "A legendary paper fan. One swing whips up a storm of laughter and tears."
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "お祭り用の団扇。これで戦えば、味方の気持ちも高まる!?",
+        "en": "A festival fan. Fighting with it might even raise your allies' spirits?!"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "お祭り用の団扇。これで戦えば、味方の気持ちも高まる!?",
+        "en": "A festival fan. Fighting with it might even raise your allies' spirits?!"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "お祭り用の団扇。これで戦えば、味方の気持ちも高まる!?",
+        "en": "A festival fan. Fighting with it might even raise your allies' spirits?!"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "カラフルなパラソル。開けばレース場の華になる。",
+        "en": "A colorful parasol. Open it up and become the star of the racetrack."
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "カラフルなパラソル。開けばレース場の華になる。",
+        "en": "A colorful parasol. Open it up and become the star of the racetrack."
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "カラフルなパラソル。開けばレース場の華になる。",
+        "en": "A colorful parasol. Open it up and become the star of the racetrack."
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "風で流れされてきた落ち葉を、触れただけで真っ二つにしたという名刀。",
+        "en": "A famed katana said to cleave windblown falling leaves on mere contact."
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "夜の闇を集めて打たれたといわれる妖刀。異様な切れ味と不思議な力を持つ。",
+        "en": "A cursed blade forged from the darkness of night, with an uncanny edge."
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "太陽を崇拝する一族が、献上品として打った神秘の刀。",
+        "en": "A mystic katana forged as an offering by a sun-worshipping clan."
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "戦闘用の大剣。見た目より軽くて、扱いやすい。",
+        "en": "A combat greatsword. Lighter and easier to handle than it looks."
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "狂戦士の力を秘めた魔剣。ひと振りで周囲に無差別な破壊を振りまく。",
+        "en": "A demon blade housing a berserker's fury, dealing indiscriminate ruin."
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "古の技法で鍛えられた剣。悠久の時を経ても、その威力は失われていない。",
+        "en": "A sword forged by ancient techniques. Ages later, its might remains undimmed."
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "突くことに特化した細剣。その洗練されたデザインは騎士道精神の象徴である。",
+        "en": "A slender blade built for thrusting. Its sleek form embodies chivalry."
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "突くことに特化した細剣。その洗練されたデザインは騎士道精神の象徴である。",
+        "en": "A slender blade built for thrusting. Its sleek form embodies chivalry."
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "突くことに特化した細剣。その洗練されたデザインは騎士道精神の象徴である。",
+        "en": "A slender blade built for thrusting. Its sleek form embodies chivalry."
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "片刃で湾曲した刀。重量と遠心力が伴った斬撃の威力は侮れない。",
+        "en": "A curved single-edged blade whose weight and spin pack devastating slashes."
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "片刃で湾曲した刀。重量と遠心力が伴った斬撃の威力は侮れない。",
+        "en": "A curved single-edged blade whose weight and spin pack devastating slashes."
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "片刃で湾曲した刀。重量と遠心力が伴った斬撃の威力は侮れない。",
+        "en": "A curved single-edged blade whose weight and spin pack devastating slashes."
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "ブラックゴールドソー(ドッペル)の武器。",
+        "en": "Black Gold Saw (Doppel)'s weapon."
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "禍々しい威力を秘めた細剣。これで貫けないものはないといわれる。",
+        "en": "A slender blade brimming with sinister power, said to pierce anything."
+      }
+    ]
+  }
+}

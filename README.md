@@ -1,0 +1,40 @@
+# Nendoroid Generation (PSP / ULJS-00441) — English Translation Patch
+
+Complete English translation toolchain, script database, and localized UI asset generators for **Nendoroid Generation** (`ULJS-00441`, PlayStation Portable).
+
+> **Note:** This repository contains **only** original translation text, Python tooling, and asset generation scripts. No copyrighted game files, ISOs, or retail assets are included. You must supply your own legally dumped `Nendoroid Generation (Japan).iso` (`ULJS-00441`).
+
+## Features
+- **100% Script & Table Translation (`8,113` unique strings)**:
+  - All `144` `.mwm` (`MWMS` UTF-16LE) message tables (`4,974` entries: menus, items, weapons, outfits, skills, enemies, missions, battle barks, BGM, staffroll)
+  - All `1,681` `.lbn` (Lua 5.1 UTF-8 bytecode) story, sub-mission, battle, and Nendoroid Channel scripts (`3,139` unique strings / `15,170` occurrences)
+  - `147` hardcoded UTF-8 strings in decrypted `EBOOT.BIN` (PSP system/save/DLC dialogs, save file metadata, episode titles, character names, dance songs/stages)
+- **28 Localized Visual Assets** (generated from your ISO during build):
+  - All `15` full-screen battle tutorial cards (`battle/tex/tutorial/tu_*.gim`)
+  - English **NENDOROID GENERATION** Title Screen Logo & Title Menu (`ti_logo01.ana`)
+  - Localized Boot-Up Notice Screen (`ti_logo00.ana`)
+  - World Map / Intermission area labels (`im/im_command.ana`)
+  - Menu/Shop role & tab sprites (`menu.ana`, `shop.ana`), Battle HUD (`bt_moji.ana`, `result.ana`, `bt_main.ana`, `mi_clear.ana`, `fd_menu.ana`)
+  - PSP XMB `ICON0.PNG`, `PIC1.PNG`, and English `PARAM.SFO` title
+- **Native Proportional Font & Tag-Safe Auto-Wrapping**: Uses `pkdata/font_00.kpd::fontlayout_00.flo` metrics with tag-safe pixel wrapping (`385 px`, `0` broken tags, `0` missing glyphs).
+
+## Quick Start
+1. Place your unmodified `Nendoroid Generation (Japan).iso` (`ULJS-00441`) in the repository root.
+2. *(Optional, for `EBOOT.BIN` boot/save dialogs)* Place your PPSSPP-dumped decrypted `EBOOT.BIN` at `en_patch/base/EBOOT_decrypted.BIN`.
+3. Install Python dependencies (`Python 3.10+`):
+   ```powershell
+   pip install pillow numpy
+   ```
+4. Validate translations and build the patched ISO:
+   ```powershell
+   python en_patch/tools/validate_text.py
+   python en_patch/build_patch.py
+   python en_patch/tools/verify_iso.py
+   ```
+5. Boot `Nendoroid Generation (Japan) [EN].iso` in **PPSSPP** or on CFW PSP.
+   - **Important:** Do **not** enable in-game "Data Install" (it installs the untranslated PGD-encrypted `INSDIR/DATAPACK.KPD` to Memory Stick).
+
+## Repository Layout
+- `en_patch/build_patch.py` — End-to-end patch & ISO builder
+- `en_patch/tools/` — `kpd_tool.py` (`DPLK`), `iso_tool.py`, `mwm_tool.py` (`MWMS`), `lbn_tool.py` (Lua 5.1 bytecode), `gim_tool.py` (PSP GIM/`@ANA`), `font_tool.py` (`FTLO`), `sfo_tool.py`, `eboot_tool.py`, asset generators, and QA/verification scripts
+- `en_patch/text/` — `glossary.json`, `mwm/*.json`, and `lbn/*.json` translation databases

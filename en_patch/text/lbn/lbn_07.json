@@ -1,0 +1,1606 @@
+[
+  {
+    "id": 1400,
+    "jp": "[TALK 紅莉栖]そういわれたら、私も行かざるを\n得ないわね……。",
+    "en": "[TALK Kurisu]When you put it like that,\nI suppose I have no choice but to go too...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 1401,
+    "jp": "[TALK イリヤ]じゃあ、4人で行きましょう!",
+    "en": "[TALK Illya]Alright then, let's head out, the four of us!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 1402,
+    "jp": "[COL SYS_CHR]牧瀬紅莉栖[COL SYS_DEF]、[COL SYS_CHR]イリヤスフィール[COL SYS_DEF]、\n[COL SYS_CHR]フェイト[COL SYS_DEF]、[COL SYS_CHR]セイバー[COL SYS_DEF]、\n[COL SYS_CHR]朝比奈みくる[COL SYS_DEF]が仲間になった!",
+    "en": "[COL SYS_CHR]Kurisu Makise[COL SYS_DEF], [COL SYS_CHR]Illyasviel[COL SYS_DEF],\n[COL SYS_CHR]Fate[COL SYS_DEF], [COL SYS_CHR]Saber[COL SYS_DEF], and\n[COL SYS_CHR]Mikuru Asahina[COL SYS_DEF] joined the party!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 1403,
+    "jp": "[TALK みくる]この先が[COL SYS_NAM]聖樹[COL SYS_DEF]です。\nえっと、[COL SYS_CHR]セイバー[COL SYS_DEF]さんと[COL SYS_CHR]牧瀬[COL SYS_DEF]さんは……?",
+    "en": "[TALK Mikuru]The [COL SYS_NAM]Sacred Tree[COL SYS_DEF] is just up ahead.\nUm, where are [COL SYS_CHR]Saber[COL SYS_DEF] and [COL SYS_CHR]Makise[COL SYS_DEF]...?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 1404,
+    "jp": "[TALK セイバー]やめてください、[COL SYS_CHR]フェイト[COL SYS_DEF]!",
+    "en": "[TALK Saber]Please stop, [COL SYS_CHR]Fate[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 1405,
+    "jp": "[TALK なのは][COL SYS_CHR]フェイト[COL SYS_DEF]……?\n今、[COL SYS_CHR]フェイト[COL SYS_DEF]って……!",
+    "en": "[TALK Nanoha][COL SYS_CHR]Fate[COL SYS_DEF]...?\nDid she just say [COL SYS_CHR]Fate[COL SYS_DEF]...?!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 1406,
+    "jp": "[TALK フェイト]…………",
+    "en": "[TALK Fate].........",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 1407,
+    "jp": "こうして、みんなで[COL SYS_NAM]聖樹[COL SYS_DEF]に祈りを捧げ、\n[COL SYS_CHR]桜[COL SYS_DEF]の求める美味しい果物を手に入れることに\n成功した。",
+    "en": "And so, everyone prayed together at the\n[COL SYS_NAM]Sacred Tree[COL SYS_DEF] and obtained the delicious\nfruit [COL SYS_CHR]Sakura[COL SYS_DEF] was looking for.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 1408,
+    "jp": "[TALK_R ルイズ]さあ、ちゃっちゃと[COL SYS_NAM]聖樹[COL SYS_DEF]にたどり着いて、\n実を手に入れるわよ!",
+    "en": "[TALK_R Louise]Alright, let's get to the [COL SYS_NAM]Sacred Tree[COL SYS_DEF]\non the double and grab that fruit!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1409,
+    "jp": "[TALK_L 桜]はい。\nよろしくお願いしますね、[COL SYS_CHR]ルイズ[COL SYS_DEF]さん。",
+    "en": "[TALK_L Sakura]Yes!\nThank you for your help, [COL SYS_CHR]Louise[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1410,
+    "jp": "[TALK_L なのは]多分、この辺りにも[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]が\nいるだろうから、気をつけて行こうね。",
+    "en": "[TALK_L Nanoha]The [COL SYS_NAM]Negacrai Army[COL SYS_DEF] is probably around\nhere too, so let's be careful.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1411,
+    "jp": "[TALK_L みくる]ふえぇ～ん!\n助けてくださぁ～い!",
+    "en": "[TALK_L Mikuru]Fueeeh~!\nSomebody help meee~!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1412,
+    "jp": "[TALK_R ルイズ]…って、言ってるそばから\n事件発生よ!",
+    "en": "[TALK_R Louise]...Speak of the devil,\ntrouble's already here!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1413,
+    "jp": "[TALK_L みくる]ふえ～……。\nありがとうございましたぁ。",
+    "en": "[TALK_L Mikuru]Fueh~...\nThank you so much~!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1414,
+    "jp": "[TALK_R ルイズ]あなた、ここで何をしていたの?",
+    "en": "[TALK_R Louise]What were you doing out here?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1415,
+    "jp": "[TALK_L みくる]ふえ? わたしですかぁ?\nわたしは、[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]から\n[COL SYS_NAM]聖樹[COL SYS_DEF]を守るために来たんですけど、\n色々あって、ピンチになってしまって……",
+    "en": "[TALK_L Mikuru]Fueh? Me?\nI came to protect the [COL SYS_NAM]Sacred Tree[COL SYS_DEF] from the\n[COL SYS_NAM]Negacrai Army[COL SYS_DEF], but things went wrong\nand we got into a huge pinch...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1416,
+    "jp": "[TALK_R 桜][COL SYS_NAM]聖樹[COL SYS_DEF]が狙われているんですか!?\n大変ですね!　急がなきゃ!",
+    "en": "[TALK_R Sakura]They're targeting the [COL SYS_NAM]Sacred Tree[COL SYS_DEF]?!\nThat's terrible! We have to hurry!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1417,
+    "jp": "[TALK_R ルイズ]でも[COL SYS_NAM]聖樹[COL SYS_DEF]って、[COL SYS_NAM]聖石[COL SYS_DEF]と同じように\n悪い人には触れることさえ\nできないんじゃないかしら?",
+    "en": "[TALK_R Louise]Wait, isn't the [COL SYS_NAM]Sacred Tree[COL SYS_DEF] just like the\n[COL SYS_NAM]Sacred Stone[COL SYS_DEF], where bad guys can't even\ntouch it?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1418,
+    "jp": "[TALK_L みくる]それが、[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]は、\n強力な助っ人さんを\n用意していたんです……!",
+    "en": "[TALK_L Mikuru]Well, the [COL SYS_NAM]Negacrai Army[COL SYS_DEF] brought along\na really, really strong helper...!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1419,
+    "jp": "[TALK_R ルイズ]助っ人?\n何よそれ?",
+    "en": "[TALK_R Louise]A helper?\nWhat's that supposed to mean?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1420,
+    "jp": "[TALK_R なのは]もしかして、また誰かが\n体を操られちゃってるのかもしれないね……",
+    "en": "[TALK_R Nanoha]Don't tell me someone else's body\nis being controlled again...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1421,
+    "jp": "[TALK_L みくる]と、とにかく、[COL SYS_CHR]セイバー[COL SYS_DEF]さんたちが\nピンチなんです……!\nお願いです。助けてもらえないでしょうか?",
+    "en": "[TALK_L Mikuru]A-Anyway, [COL SYS_CHR]Saber[COL SYS_DEF] and the others\nare in big trouble...!\nPlease, won't you help them?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1422,
+    "jp": "[TALK_R 桜]安心してください。\nわたしたちも[COL SYS_NAM]聖樹[COL SYS_DEF]に用があるんです。\nさあ、急いで行きましょう!",
+    "en": "[TALK_R Sakura]Don't worry!\nWe have business at the [COL SYS_NAM]Sacred Tree[COL SYS_DEF] too.\nLet's hurry!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1423,
+    "jp": "[TALK_R 桜]ああっ!　[COL SYS_NAM]聖樹[COL SYS_DEF]が!",
+    "en": "[TALK_R Sakura]Ah! The [COL SYS_NAM]Sacred Tree[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1424,
+    "jp": "[TALK_L 紅莉栖]お願い!　もうやめて、[COL SYS_CHR]フェイト[COL SYS_DEF]!",
+    "en": "[TALK_L Kurisu]Please! Stop this already, [COL SYS_CHR]Fate[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1425,
+    "jp": "[TALK_R みくる]ふえぇ～ん!　大丈夫ですか?\n[COL SYS_CHR]セイバー[COL SYS_DEF]さん!　[COL SYS_CHR]牧瀬[COL SYS_DEF]さん!",
+    "en": "[TALK_R Mikuru]Fueeeh~! Are you okay,\n[COL SYS_CHR]Saber[COL SYS_DEF]? [COL SYS_CHR]Makise[COL SYS_DEF]?!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1426,
+    "jp": "[TALK_L セイバー]すみません……!\n私としたことが、油断しました……\nこのままでは、[COL SYS_NAM]聖樹[COL SYS_DEF]が……!",
+    "en": "[TALK_L Saber]Forgive me...!\nI let my guard down...\nAt this rate, the [COL SYS_NAM]Sacred Tree[COL SYS_DEF] will...!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1427,
+    "jp": "[TALK_R ルイズ]あの子……、[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]に\n憑依されているのね……。\n許せない……!",
+    "en": "[TALK_R Louise]She's... being possessed by the\n[COL SYS_NAM]Negacrai Army[COL SYS_DEF]...\nUnforgivable...!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1428,
+    "jp": "[TALK_R なのは][COL SYS_CHR]フェイト[COL SYS_DEF]ちゃん……!\nすぐに元に戻してみせるから、\nちょっとだけ我慢しててね!",
+    "en": "[TALK_R Nanoha][COL SYS_CHR]Fate[COL SYS_DEF]...!\nI'll bring you right back to normal,\nso just hang in there a little longer!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1429,
+    "jp": "[TALK_L フェイト]わざわざ仲間を連れてきたの?\nじゃあ、相手をしてあげなきゃ……。",
+    "en": "[TALK_L Fate]You went out of your way to bring allies?\nThen I'll just have to deal with you...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1430,
+    "jp": "[TALK_R なのは]違うよ!　わたしたちは仲間じゃない!\n友達だよ!\n[COL SYS_CHR]フェイト[COL SYS_DEF]ちゃんを返して!",
+    "en": "[TALK_R Nanoha]No! We're not just allies!\nWe're friends!\nGive [COL SYS_CHR]Fate[COL SYS_DEF] back!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1431,
+    "jp": "[TALK_R 桜]これ以上、好きにはさせませんよ!\n[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]!",
+    "en": "[TALK_R Sakura]We won't let you have your way\nany longer, [COL SYS_NAM]Negacrai Army[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1432,
+    "jp": "[TALK_L ???]また負けたー……!\nせっかく[COL SYS_NAM]四天王[COL SYS_DEF]に復活したのに、\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]様に叱られちゃうよー!",
+    "en": "[TALK_L ???]I lost again...!\nI finally made it back into the\n[COL SYS_NAM]Four Heavenly Kings[COL SYS_DEF], and now Lord [COL SYS_CHR]Negacrai[COL SYS_DEF]\nis gonna scold me!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1433,
+    "jp": "[TALK_R 桜]で、出てきましたよ!\nあの子が取り憑いていたんですか!?",
+    "en": "[TALK_R Sakura]Sh-She popped out!\nShe was the one possessing her?!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1434,
+    "jp": "[TALK_R 紅莉栖]あの人、前に[COL SYS_NAM]聖樹[COL SYS_DEF]を切ろうとしたやつだわ!",
+    "en": "[TALK_R Kurisu]Hey, she's the one who tried to cut down\nthe [COL SYS_NAM]Sacred Tree[COL SYS_DEF] before!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1435,
+    "jp": "[TALK_R セイバー]一度ならず二度までとは……!\nどこまでもしつこい!",
+    "en": "[TALK_R Saber]Not just once, but twice...!\nHow persistent can you be?!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1436,
+    "jp": "[TALK_L パプキーナ][COL SYS_CHR]ネガクライ[COL SYS_DEF]様のためだしー!\n[COL SYS_CHR]パプキーナ[COL SYS_DEF]ちゃんは頑張り屋さんなのだ!",
+    "en": "[TALK_L Papkina]It's all for Lord [COL SYS_CHR]Negacrai[COL SYS_DEF]!\n[COL SYS_CHR]Papkina[COL SYS_DEF] is a hard worker, you know!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1437,
+    "jp": "[TALK_R なのは]大丈夫、[COL SYS_CHR]フェイト[COL SYS_DEF]ちゃん!",
+    "en": "[TALK_R Nanoha]Are you okay, [COL SYS_CHR]Fate[COL SYS_DEF]?!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1438,
+    "jp": "[TALK_L フェイト]うん……。ありがとう……。\n少し、ぼんやりしてるけど……、\n大丈夫……。",
+    "en": "[TALK_L Fate]Yeah... Thank you...\nMy head feels a little hazy, but...\nI'm alright...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1439,
+    "jp": "[TALK_L パプキーナ]まったくもー!\nどうして邪魔ばっかりするのー!?\nムカつくんだけどー!",
+    "en": "[TALK_L Papkina]Ugh, seriously!\nWhy do you guys ALWAYS get in my way?!\nYou're making me mad!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1440,
+    "jp": "[TALK_R フェイト]腹が立っているのは、私も同じ……!",
+    "en": "[TALK_R Fate]You're not the only one who's angry...!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1441,
+    "jp": "[TALK_L パプキーナ]ちょっとー!　危ないじゃないのー!",
+    "en": "[TALK_L Papkina]Hey! Watch it, that's dangerous!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1442,
+    "jp": "[TALK_L パプキーナ]なんかテンション下がっちゃった。\n帰ろーっと!",
+    "en": "[TALK_L Papkina]Ugh, you totally killed my vibe.\nI'm outta here!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1443,
+    "jp": "[TALK_L なのは][COL SYS_CHR]フェイト[COL SYS_DEF]ちゃん!\nしっかりして!",
+    "en": "[TALK_L Nanoha][COL SYS_CHR]Fate[COL SYS_DEF]!\nStay with me!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1444,
+    "jp": "[TALK_R フェイト]ごめんなさい……。\n少し、休ませて……",
+    "en": "[TALK_R Fate]I'm sorry...\nLet me rest for a bit...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1445,
+    "jp": "[TALK_R ルイズ]大したもんね、[COL SYS_CHR]フェイト[COL SYS_DEF]って。\n学園まで運んであげましょう。",
+    "en": "[TALK_R Louise]That [COL SYS_CHR]Fate[COL SYS_DEF] is something else.\nLet's carry her back to the academy.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1446,
+    "jp": "[TALK_L 桜]あ!\nその前に、[COL SYS_NAM]聖樹の実[COL SYS_DEF]を手に入れないと。\n確か、お祈りをするんでしたよね。",
+    "en": "[TALK_L Sakura]Oh! Before that, we still need to get\nthe [COL SYS_NAM]Sacred Tree Fruit[COL SYS_DEF].\nWe have to pray for it, right?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1447,
+    "jp": "[TALK_R セイバー]みなさん、[COL SYS_NAM]聖樹の実[COL SYS_DEF]を採りにきたのですか。\nならば、お手伝いしましょう。",
+    "en": "[TALK_R Saber]You came here for the [COL SYS_NAM]Sacred Tree Fruit[COL SYS_DEF]?\nThen allow us to help as well.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1448,
+    "jp": "[TALK_R 紅莉栖]そうね、みんなで祈りましょう。\nそして、みんなで帰りましょう。",
+    "en": "[TALK_R Kurisu]Yes, let's all pray together.\nThen we can all head back.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1449,
+    "jp": "[TALK_R イリヤ]ありがとう、みんな。\nとても美味しそうなケーキだわ。\n一緒に食べましょう。",
+    "en": "[TALK_R Illya]Thank you, everyone.\nWhat a delicious-looking cake!\nLet's eat it together.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 1450,
+    "jp": "[TALK_L ぐま子]わーい!\n仲直りのケーキぐまー!",
+    "en": "[TALK_L Gumako]Yay!\nIt's a makeup cake, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 1451,
+    "jp": "[TALK_R セイバー]本当ですか!\nでは、遠慮なくいただきます!",
+    "en": "[TALK_R Saber]Really?!\nThen I won't hold back - let's dig in!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 1452,
+    "jp": "[TALK_L ブラック★ロックシューター]食いつき早っ!",
+    "en": "[TALK_L Black★Rock Shooter]Whoa, that was fast!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 1453,
+    "jp": "[TALK_R ブラックゴールドソー]うかうかしていたら全部食べられて\nしまいそうね。",
+    "en": "[TALK_R Black Gold Saw]If we don't hurry, she's going to eat\nthe whole thing herself.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 1454,
+    "jp": "[TALK_L 紅莉栖]そういえば、随分とケーキを\n我慢してたもんね。",
+    "en": "[TALK_L Kurisu]Come to think of it, she has been\nholding back on cake for quite a while.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 1455,
+    "jp": "[TALK_R ハルヒ]あたしが手伝ったケーキだから\n味は保証付きよ!\n[COL SYS_CHR]みくる[COL SYS_DEF]ちゃん、お茶をお願い。",
+    "en": "[TALK_R Haruhi]I helped make this cake, so its taste\nis guaranteed! [COL SYS_CHR]Mikuru[COL SYS_DEF], tea please!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 1456,
+    "jp": "[TALK_L みくる]あ、はぁい!",
+    "en": "[TALK_L Mikuru]O-Oh, right away!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 1457,
+    "jp": "[TALK_L 長門]…。",
+    "en": "[TALK_L Nagato]...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 1458,
+    "jp": "[TALK_R ライダー]許してもらえてよかったですね、[COL SYS_CHR]サクラ[COL SYS_DEF]。",
+    "en": "[TALK_R Rider]I'm glad she forgave you, [COL SYS_CHR]Sakura[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 1459,
+    "jp": "[TALK_L 桜]ありがとう。\nこれもみなさんのおかげです。",
+    "en": "[TALK_L Sakura]Thank you.\nIt's all thanks to everyone's help.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_03.lbn"
+    ]
+  },
+  {
+    "id": 1460,
+    "jp": "[TALK_R ミルヒ][COL SYS_CHR]イリヤ[COL SYS_DEF]さんも元気になって\nよかったですね、[COL SYS_CHR]ルイズ[COL SYS_DEF]さん。",
+    "en": "[TALK_R Millhi]Isn't it wonderful that [COL SYS_CHR]Illya[COL SYS_DEF] is\nfeeling better, [COL SYS_CHR]Louise[COL SYS_DEF]?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_04.lbn"
+    ]
+  },
+  {
+    "id": 1461,
+    "jp": "[TALK_L ルイズ]べ、別に、あの子のために\n頑張ったんじゃないし……。",
+    "en": "[TALK_L Louise]I-It's not like I worked hard\nfor her sake or anything...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_04.lbn"
+    ]
+  },
+  {
+    "id": 1462,
+    "jp": "[TALK_R なのは][COL SYS_CHR]フェイト[COL SYS_DEF]ちゃんも一緒に食べよう。\nとっても甘くて元気が出るよ。",
+    "en": "[TALK_R Nanoha]Let's eat together too, [COL SYS_CHR]Fate[COL SYS_DEF].\nIt's super sweet and will cheer you right up!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_04.lbn"
+    ]
+  },
+  {
+    "id": 1463,
+    "jp": "[TALK_L フェイト]そうね。\nいただくわ。",
+    "en": "[TALK_L Fate]Sure.\nI'll have some.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_04.lbn"
+    ]
+  },
+  {
+    "id": 1464,
+    "jp": "[TALK_R アルフ]あたしが持ってきてあげるよ。",
+    "en": "[TALK_R Arf]I'll go grab a slice for you.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/talk_04.lbn"
+    ]
+  },
+  {
+    "id": 1465,
+    "jp": "[TALK 魔理沙]ちょっとそこのお前たち!",
+    "en": "[TALK Marisa]Hey, you guys right there!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 1466,
+    "jp": "[TALK セイバー]な、なんですか?\nはっ!　もしかして貴方……",
+    "en": "[TALK Saber]Y-Yes, what is it?\nWait! Could you be...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 1467,
+    "jp": "[TALK イリヤ][COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]に憑依されてる?",
+    "en": "[TALK Illya]Possessed by the [COL SYS_NAM]Negacrai Army[COL SYS_DEF]?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 1468,
+    "jp": "[TALK 魔理沙]わかってる。みなまで言うな。\nお前らもアレだろ。\nなんだかおかしくなってるんだよな?",
+    "en": "[TALK Marisa]I know, say no more.\nYou guys are acting weird too,\naren't ya?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 1469,
+    "jp": "[TALK 紅莉栖]ちょっ!?\n違うわよ。勘違い!",
+    "en": "[TALK Kurisu]Hey, wait!\nNo, we're not! You've got the wrong idea!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 1470,
+    "jp": "[TALK 魔理沙]いいぜ。\n私が正気に戻してやる!",
+    "en": "[TALK Marisa]Don't sweat it.\nI'll knock some sense back into ya!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 1471,
+    "jp": "[TALK フェイト]話を聞かない人だ。",
+    "en": "[TALK Fate]She doesn't listen at all.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 1472,
+    "jp": "[TALK 魔理沙]なんだよ!　お前ら、\nおかしくなってなかったのかよ!\nそういうことは先に言ってくれよな!",
+    "en": "[TALK Marisa]What the heck?! You guys weren't\nacting weird at all!\nWhy didn't ya say so sooner?!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 1473,
+    "jp": "[TALK 紅莉栖]言ったわよ!\n話を聞かなかったのはそっちじゃない!",
+    "en": "[TALK Kurisu]We DID tell you!\nYou're the one who wouldn't listen!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 1474,
+    "jp": "[TALK セイバー]行ってしまいましたね……",
+    "en": "[TALK Saber]She ran off...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 1475,
+    "jp": "[TALK イリヤ]なんだったの、あの子……",
+    "en": "[TALK Illya]What was her deal...?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 1476,
+    "jp": "[TALK フェイト]先を急ごう。",
+    "en": "[TALK Fate]Let's hurry onward.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s001.lbn"
+    ]
+  },
+  {
+    "id": 1477,
+    "jp": "[TALK フェイト]これが[COL SYS_NAM]聖石[COL SYS_DEF]ね。\n破壊して持ち帰ればいいの?",
+    "en": "[TALK Fate]So this is the [COL SYS_NAM]Sacred Stone[COL SYS_DEF].\nDo we break a piece off to take back?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s005.lbn"
+    ]
+  },
+  {
+    "id": 1478,
+    "jp": "[TALK 紅莉栖]待った。\nこれは、この世界を支えている\n笑顔のチカラが結晶化したものよ。",
+    "en": "[TALK Kurisu]Hold on.\nThis is the crystallized power of smiles\nthat supports this entire world.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s005.lbn"
+    ]
+  },
+  {
+    "id": 1479,
+    "jp": "[TALK 紅莉栖]物理的に破壊する必要はないわ。",
+    "en": "[TALK Kurisu]There's no need to physically destroy it.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s005.lbn"
+    ]
+  },
+  {
+    "id": 1480,
+    "jp": "[TALK イリヤ]そうよ。\nまずは笑顔のチカラを受け入れること。\nそして、願いを伝えるの……",
+    "en": "[TALK Illya]That's right.\nFirst, accept the power of smiles.\nThen, convey your wish to it...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s005.lbn"
+    ]
+  },
+  {
+    "id": 1481,
+    "jp": "[TALK セイバー][COL SYS_NAM]聖樹[COL SYS_DEF]に祈るのと同じことですね。\nならば、消えない落書きを消したいと\n願えば……",
+    "en": "[TALK Saber]Just like praying to the [COL SYS_NAM]Sacred Tree[COL SYS_DEF].\nSo if we wish to erase that\npermanent graffiti...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s005.lbn"
+    ]
+  },
+  {
+    "id": 1482,
+    "jp": "[TALK 紅莉栖][COL SYS_NAM]聖石[COL SYS_DEF]が応えてくれるはず……。\n自らの姿を変えて……",
+    "en": "[TALK Kurisu]The [COL SYS_NAM]Sacred Stone[COL SYS_DEF] should answer us...\nby changing its own shape...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s005.lbn"
+    ]
+  },
+  {
+    "id": 1483,
+    "jp": "[TALK フェイト]本当だ!\n形が変わった!",
+    "en": "[TALK Fate]It really did!\nIt changed shape!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s005.lbn"
+    ]
+  },
+  {
+    "id": 1484,
+    "jp": "[TALK 紅莉栖]聖なる消しゴム……じゃないわね、\n[COL SYS_NAM]消しイシ[COL SYS_DEF]ってところかしら。",
+    "en": "[TALK Kurisu]A sacred eraser... well, not rubber,\nso more like a [COL SYS_NAM]Stone Eraser[COL SYS_DEF], I guess.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s005.lbn"
+    ]
+  },
+  {
+    "id": 1485,
+    "jp": "[TALK イリヤ]この聖なる[COL SYS_NAM]消しイシ[COL SYS_DEF]があれば、\nどんな落書きでも消えるはずよ。",
+    "en": "[TALK Illya]With this sacred [COL SYS_NAM]Stone Eraser[COL SYS_DEF],\nwe should be able to erase any graffiti.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s005.lbn"
+    ]
+  },
+  {
+    "id": 1486,
+    "jp": "[TALK セイバー]では、早く学園に戻りましょう!",
+    "en": "[TALK Saber]Then let us hurry back to the academy!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/st02_s005.lbn"
+    ]
+  },
+  {
+    "id": 1487,
+    "jp": "[TALK_R セイバー]まだこの辺りには\n[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]が潜んでいるようですね。",
+    "en": "[TALK_R Saber]It appears the [COL SYS_NAM]Negacrai Army[COL SYS_DEF] is still\nlurking around here.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1488,
+    "jp": "[TALK_L イリヤ]それはよかったわ。\n体を乗っ取られた憂さを晴らさせて\nもらえそうね。",
+    "en": "[TALK_L Illya]How convenient.\nLooks like I can vent some frustration\nfor them possessing my body.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1489,
+    "jp": "[TALK_R 紅莉栖]その言い方、ちょっと怖いわよ。",
+    "en": "[TALK_R Kurisu]The way you say that is kinda scary...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1490,
+    "jp": "[TALK_L フェイト]おしゃべりしてないで、\n早く[COL SYS_NAM]聖石[COL SYS_DEF]を手に入れよう。",
+    "en": "[TALK_L Fate]Less chatting, more moving.\nLet's hurry and get the [COL SYS_NAM]Sacred Stone[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1491,
+    "jp": "[TALK_R セイバー]そうですね。行きましょう!",
+    "en": "[TALK_R Saber]Indeed. Let us go!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main07.kpd::ch04_nendoworld_main07/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1492,
+    "jp": "開かない…。\nカギがかかっているみたいだ。\n",
+    "en": "It won't open...\nLooks like it's locked.\n",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s000.lbn",
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s004.lbn",
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s009.lbn"
+    ]
+  },
+  {
+    "id": 1493,
+    "jp": "[TALK 生徒]こんにちは！\n[COL SYS_NAM]ねんどろ学園[COL SYS_DEF]にようこそ！",
+    "en": "[TALK Student]Hello!\nWelcome to [COL SYS_NAM]Nendoro Academy[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 1494,
+    "jp": "[TALK 生徒]あなたの衣装、素敵ですね！\nわたしもそんな服きてみたいなー。",
+    "en": "[TALK Student]Your outfit is so cute!\nI'd love to wear clothes like that too~!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 1495,
+    "jp": "[TALK 生徒]こんにちは！",
+    "en": "[TALK Student]Hello!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s000.lbn"
+    ]
+  },
+  {
+    "id": 1496,
+    "jp": "[TALK ハルヒ]ついに手に入ったのね、[COL SYS_NAM]聖ケシ[COL SYS_DEF]が!\n試しにそこの落書き、消してみるわよ!",
+    "en": "[TALK Haruhi]We finally got the [COL SYS_NAM]Sacred Eraser[COL SYS_DEF]!\nLet's test it on the graffiti right there!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 1497,
+    "jp": "[TALK イリヤ]わざわざ手に入れてきたのに、\n妙な略し方しないでよ。",
+    "en": "[TALK Illya]We went through all that trouble to get it,\nso don't give it a weird nickname!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 1498,
+    "jp": "[TALK セイバー]じゃあ、消してみましょう。\nケシケシ、と……。",
+    "en": "[TALK Saber]Let us try erasing it, then.\nScrub, scrub...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 1499,
+    "jp": "[TALK 紅莉栖]へえ!　綺麗に消えたじゃない!\n大成功よ!",
+    "en": "[TALK Kurisu]Whoa! It came right off, spotless!\nTotal success!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 1500,
+    "jp": "[TALK ブラック★ロックシューター]じゃあ、みんなで落書きを消しに行こう!",
+    "en": "[TALK Black★Rock Shooter]Alright, let's all go erase the graffiti!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s001.lbn"
+    ]
+  },
+  {
+    "id": 1501,
+    "jp": "[TALK 生徒]なにかおもしろい事おこらないかなー。\nたとえば、怪しい事件とか…！",
+    "en": "[TALK Student]I wish something exciting would happen...\nLike a mysterious incident or something!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 1502,
+    "jp": "[TALK 生徒]気持ちが高ぶると、身体にそれが表れるよね！\nなんかこう…。力があふれてくる感じ！！！",
+    "en": "[TALK Student]When your emotions run high, it shows in\nyour body, right? Like... power just\noverflowing from within!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 1503,
+    "jp": "[TALK 生徒]え？　言ってる意味がわかんない？\n要するに、気持ちで強くなれるってことだよ！",
+    "en": "[TALK Student]Huh? You don't get what I mean?\nBasically, your feelings make you stronger!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 1504,
+    "jp": "[TALK 生徒]よいこは定規を振りましたらいけないんだよ？\nなんだか…そんな人がいるけど…。\n危ないんだからねっ！",
+    "en": "[TALK Student]Good kids shouldn't swing rulers around,\nyou know? Even if... someone here does...\nIt's dangerous!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 1505,
+    "jp": "[TALK 生徒]こんにちは！　今日もいい天気ですね！\n元気ですか？　わたしは元気です！",
+    "en": "[TALK Student]Hello! Lovely weather today, isn't it?\nAre you feeling great? I sure am!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s004.lbn"
+    ]
+  },
+  {
+    "id": 1506,
+    "jp": "[TALK 生徒]今日の運勢は最悪って\nわたしの第６感がささやいてるわ…！",
+    "en": "[TALK Student]My sixth sense is whispering that my luck\ntoday is the absolute worst...!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 1507,
+    "jp": "[TALK 生徒]この子、さっき階段でコケちゃったんだって、\n運が悪いというより、ドジなだけじゃ…。",
+    "en": "[TALK Student]She just tripped on the stairs earlier.\nThat's less bad luck and more just\nbeing clumsy...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s006.lbn"
+    ]
+  },
+  {
+    "id": 1508,
+    "jp": "[TALK 生徒]お腹空いた…。こんなにお腹すくと…。\n勉強に集中できない…。",
+    "en": "[TALK Student]I'm so hungry... When I'm this hungry...\nI can't focus on studying...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s009.lbn",
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st00_s009.lbn"
+    ]
+  },
+  {
+    "id": 1509,
+    "jp": "[TALK 生徒][COL SYS_NAM]元気カプセル[COL SYS_DEF]って知ってる？\n疲れている時にこれを使うと、体力が回復するんだよ。",
+    "en": "[TALK Student]Do you know about [COL SYS_NAM]Energy Capsules[COL SYS_DEF]?\nUse one when you're tired to recover\nyour stamina!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s009.lbn",
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st00_s009.lbn"
+    ]
+  },
+  {
+    "id": 1510,
+    "jp": "[TALK ブラック★ロックシューター]や、やったぁ!\n戻ってる!　笑顔に戻ってるよ!",
+    "en": "[TALK Black★Rock Shooter]W-We did it!\nIt's back! Its smile is back!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s014.lbn"
+    ]
+  },
+  {
+    "id": 1511,
+    "jp": "[TALK ハルヒ]あたしたちの勝利ね!",
+    "en": "[TALK Haruhi]Victory is ours!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s014.lbn"
+    ]
+  },
+  {
+    "id": 1512,
+    "jp": "[TALK アルフ]やっと一件落着か。\nここまで長かったねぇ。",
+    "en": "[TALK Arf]Case closed at last, huh?\nSure took us long enough.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s014.lbn"
+    ]
+  },
+  {
+    "id": 1513,
+    "jp": "[TALK イリヤ]どこがよ!　全然落着してないわ。\nわたしの体に取り憑いた不届き者を\n野放しにはできないわ。",
+    "en": "[TALK Illya]What do you mean, case closed?!\nI'm not letting the jerk who possessed\nmy body run around free!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s014.lbn"
+    ]
+  },
+  {
+    "id": 1514,
+    "jp": "[TALK ブラックゴールドソー]私も同意見ね。\n借りはキッチリ返しておきたいわ。",
+    "en": "[TALK Black Gold Saw]I agree.\nI'd like to pay them back in full.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s014.lbn"
+    ]
+  },
+  {
+    "id": 1515,
+    "jp": "[TALK みくる]ふえぇ～。\nこ、怖いです～。",
+    "en": "[TALK Mikuru]Fueeh~...\nTh-That's scary~...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/st00_s014.lbn"
+    ]
+  },
+  {
+    "id": 1516,
+    "jp": "[TALK_R ぐま子]これで落書きは全部消えたぐまね!\nみんな、お疲れ様ぐま!",
+    "en": "[TALK_R Gumako]That's all the graffiti erased, guma!\nGreat job, everyone, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1517,
+    "jp": "[TALK_L アルフ]あとは、[COL SYS_NAM]笑顔の像[COL SYS_DEF]が元に戻っているか\nどうかだね……。",
+    "en": "[TALK_L Arf]Now we just have to see if the\n[COL SYS_NAM]Statue of Smiles[COL SYS_DEF] went back to normal...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1518,
+    "jp": "[TALK_R ルイズ]これで戻ってなければ、\nただじゃおかないんだから!",
+    "en": "[TALK_R Louise]If it didn't go back to normal after all\nthat, someone's gonna pay!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1519,
+    "jp": "[TALK_L ミルヒ]これだけ頑張ったんですもの、\nきっと大丈夫ですよ。",
+    "en": "[TALK_L Millhi]After how hard we all worked,\nI'm sure it'll be fine!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1520,
+    "jp": "[TALK_R ブラックゴールドソー]論より証拠。\n確認といかない?",
+    "en": "[TALK_R Black Gold Saw]Seeing is believing.\nShall we go check?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1521,
+    "jp": "[TALK_R ライダー]果たして、[COL SYS_NAM]笑顔の像[COL SYS_DEF]は元に戻っているの\nでしょうか……。",
+    "en": "[TALK_R Rider]I wonder if the [COL SYS_NAM]Statue of Smiles[COL SYS_DEF]\nhas truly returned to normal...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1522,
+    "jp": "[TALK_L 長門]結果発表。",
+    "en": "[TALK_L Nagato]Moment of truth.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1523,
+    "jp": "[TALK_R なのは]みんなにヒドイことをする[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]を\n放っておくわけにはいかない、\n…ってことだよね?",
+    "en": "[TALK_R Nanoha]So we can't just leave the [COL SYS_NAM]Negacrai Army[COL SYS_DEF]\nalone while they keep doing awful things\nto everyone... right?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1524,
+    "jp": "[TALK_L フェイト]そのとおり。\nこのままでは被害者が増える一方だ。",
+    "en": "[TALK_L Fate]Exactly.\nIf we do nothing, there'll only be\nmore victims.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1525,
+    "jp": "[TALK_R ルイズ]要するに、[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]を\nみんなやっつけるってことね!",
+    "en": "[TALK_R Louise]In other words, we're going to beat up\nthe entire [COL SYS_NAM]Negacrai Army[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1526,
+    "jp": "[TALK_L ミルヒ]みんなというのは、ちょっと\nやりすぎかと……",
+    "en": "[TALK_L Millhi]All of them might be a bit much...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1527,
+    "jp": "[TALK_R セイバー][COL SYS_NAM]ネガクライ[COL SYS_DEF]という者が統率している\n軍団のようですから、なによりも\nその者と話がしたいですね。",
+    "en": "[TALK_R Saber]Since this army is led by someone named\n[COL SYS_NAM]Negacrai[COL SYS_DEF], above all else,\nI wish to speak with them directly.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1528,
+    "jp": "[TALK_L 桜]それじゃ、みんなで手分けして\nその[COL SYS_NAM]ネガクライ[COL SYS_DEF]さんを探しませんか?",
+    "en": "[TALK_L Sakura]Then why don't we split up and search\nfor this [COL SYS_NAM]Negacrai[COL SYS_DEF]?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1529,
+    "jp": "[TALK_R ぐま子]わかったぐま!\n[COL SYS_NAM]ネガクライ[COL SYS_DEF]を探すぐまー!",
+    "en": "[TALK_R Gumako]Got it, guma!\nLet's go find [COL SYS_NAM]Negacrai[COL SYS_DEF], guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1530,
+    "jp": "[TALK_L 紅莉栖][COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]か……。\n彼らの正体もよくわかってないのよね。\nいったい何者なのかしら……。",
+    "en": "[TALK_L Kurisu]The [COL SYS_NAM]Negacrai Army[COL SYS_DEF], huh...\nWe still don't even know who they really are.\nJust what are they...?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1531,
+    "jp": "[TALK_R ぐま子]そういえば、[COL SYS_NAM]洞窟[COL SYS_DEF]で\n[COL SYS_NAM]スゴイ光[COL SYS_DEF]を見たって話を聞いたぐま。",
+    "en": "[TALK_R Gumako]Oh, come to think of it, I heard someone\nsaw an [COL SYS_NAM]Amazing Light[COL SYS_DEF] in the [COL SYS_NAM]Cave[COL SYS_DEF], guma.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1532,
+    "jp": "[TALK_R ぐま子]もしかしてあれも、[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]と\n何か関係があったかもぐま……。",
+    "en": "[TALK_R Gumako]Maybe that has something to do with\nthe [COL SYS_NAM]Negacrai Army[COL SYS_DEF], guma...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1533,
+    "jp": "[TALK_L 紅莉栖]ふむん。興味深いわね。\n行ってみない、[COL SYS_CHR]ぐま子[COL SYS_DEF]?",
+    "en": "[TALK_L Kurisu]Hmm, intriguing.\nWant to go check it out, [COL SYS_CHR]Gumako[COL SYS_DEF]?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1534,
+    "jp": "[TALK_R ぐま子]もちろん行くぐま!",
+    "en": "[TALK_R Gumako]Of course, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main08.kpd::ch04_nendoworld_main08/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 1535,
+    "jp": "[TALK 紅莉栖]というわけで、[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]というのは、\nこの箱のようなものに乗って、\nこの世界にやってきたみたいなの。",
+    "en": "[TALK Kurisu]So in short, the [COL SYS_NAM]Negacrai Army[COL SYS_DEF] seems\nto have arrived in this world inside\nthis box-like object.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 1536,
+    "jp": "[TALK ハルヒ]やってきたってどこから?\n別の世界から!?",
+    "en": "[TALK Haruhi]Arrived from where?!\nAnother world?!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 1537,
+    "jp": "[TALK 紅莉栖]それはまだわからないけど。\nいま重要なのは、箱に沢山ついていた\nシールの方よ。",
+    "en": "[TALK Kurisu]We don't know that yet.\nWhat matters right now are all these\nseals stuck to the box.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 1538,
+    "jp": "[TALK 紅莉栖][COL SYS_CHR]ネガクライ[COL SYS_DEF]を封印していたシールだもの、",
+    "en": "[TALK Kurisu]Since these seals were holding [COL SYS_CHR]Negacrai[COL SYS_DEF]\nback,",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 1539,
+    "jp": "[TALK 紅莉栖]詳しく解析すれば、\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]軍団をおとなしくさせる方法が\nわかるかもしれないわ。",
+    "en": "[TALK Kurisu]if we analyze them thoroughly, we might\nfind a way to stop the [COL SYS_CHR]Negacrai[COL SYS_DEF] Army!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st00_s012.lbn"
+    ]
+  },
+  {
+    "id": 1540,
+    "jp": "[TALK ぐま子]えーっと……。\n光を見たって話を聞いたのは、\nこの辺りだったぐま……",
+    "en": "[TALK Gumako]Let's see...\nI heard the light was spotted right around\nhere, guma...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 1541,
+    "jp": "[TALK 紅莉栖]ちょっと、何この妙な像は!?\n誰が作ったのよ?",
+    "en": "[TALK Kurisu]Wait, what is this bizarre statue?!\nWho even made this?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 1542,
+    "jp": "[TALK ぐま子]この間はなかったぐま。\nちょっと怖いぐまー……",
+    "en": "[TALK Gumako]It wasn't here last time, guma.\nIt's kinda creepy, guma...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 1543,
+    "jp": "[TALK 雑魚モンスター]おいやめろ!\n無茶するな!!!",
+    "en": "[TALK Minion]Hey, knock it off!\nDon't do anything crazy!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st02_s000.lbn"
+    ]
+  },
+  {
+    "id": 1544,
+    "jp": "[TALK まゆり]トゥットゥルー♪\nここが[COL SYS_CHR]ネガクライ[COL SYS_DEF]が復活した場所なのです。",
+    "en": "[TALK Mayuri]Tuturu~! This is the spot where\n[COL SYS_CHR]Negacrai[COL SYS_DEF] was revived!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st02_s012.lbn"
+    ]
+  },
+  {
+    "id": 1545,
+    "jp": "[TALK 紅莉栖]ここが……!",
+    "en": "[TALK Kurisu]So this is the place...!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st02_s012.lbn"
+    ]
+  },
+  {
+    "id": 1546,
+    "jp": "[TALK 紅莉栖]…って、ここにも妙な像があるのか。\nとりあえず、アレを壊してから\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]の手がかりを探しましょうか。",
+    "en": "[TALK Kurisu]...Wait, there's another weird statue here.\nLet's smash that thing first, then look for\nclues about [COL SYS_CHR]Negacrai[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st02_s012.lbn"
+    ]
+  },
+  {
+    "id": 1547,
+    "jp": "[TALK ???]とりあえず、なんて軽い気持ちで、\n大事な像を壊されてたまるもんですかーッ!",
+    "en": "[TALK ???]Don't you dare smash my precious statue\nso casually like that!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st02_s012.lbn"
+    ]
+  },
+  {
+    "id": 1548,
+    "jp": "[TALK 紅莉栖]これはなんだろう?\n大事なものが入ってたっぽいけど……",
+    "en": "[TALK Kurisu]What is this?\nLooks like something important was\nkept inside...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st02_s012.lbn"
+    ]
+  },
+  {
+    "id": 1549,
+    "jp": "[TALK 凛]大事なもの、か……。\nそれに[COL SYS_CHR]ネガクライ[COL SYS_DEF]が封印されていたのよ。",
+    "en": "[TALK Rin]Something important, huh...\nThat's what [COL SYS_CHR]Negacrai[COL SYS_DEF] was sealed inside.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st02_s012.lbn"
+    ]
+  },
+  {
+    "id": 1550,
+    "jp": "[TALK まゆり]まゆしぃがシールを剥がしたら\n出てきちゃったの……。\nごめんなさい……",
+    "en": "[TALK Mayuri]He popped out when Mayushii peeled off\nthe seal...\nI'm so sorry...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st02_s012.lbn"
+    ]
+  },
+  {
+    "id": 1551,
+    "jp": "[TALK ぐま子][COL SYS_CHR]まゆり[COL SYS_DEF]ちゃんは悪くないぐま!\n謝らなくてもいいぐまよ!",
+    "en": "[TALK Gumako]It's not your fault, [COL SYS_CHR]Mayuri[COL SYS_DEF], guma!\nYou don't have to apologize, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st02_s012.lbn"
+    ]
+  },
+  {
+    "id": 1552,
+    "jp": "[TALK 紅莉栖]そうよ。\n大切な手がかりを教えてもらった\nみたいだし。",
+    "en": "[TALK Kurisu]That's right.\nIn fact, you just gave us a huge clue.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st02_s012.lbn"
+    ]
+  },
+  {
+    "id": 1553,
+    "jp": "[TALK まゆり]大切な手がかり?",
+    "en": "[TALK Mayuri]A huge clue?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st02_s012.lbn"
+    ]
+  },
+  {
+    "id": 1554,
+    "jp": "[TALK 紅莉栖]このシールよ。\n一度、学園に戻りましょう。",
+    "en": "[TALK Kurisu]This seal.\nLet's head back to the academy for now.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/st02_s012.lbn"
+    ]
+  },
+  {
+    "id": 1555,
+    "jp": "[TALK_L 雑魚モンスター]うおー!　お前らマジかよー!?\nなに壊してンだ、バカー!!!",
+    "en": "[TALK_L Minion]Whoa! Are you guys for real?!\nWhat the heck are you smashing, idiots!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1556,
+    "jp": "[TALK_R 凛]うるさい!\nこんな気持ちの悪い像を\n勝手に並べさせるもんですか!",
+    "en": "[TALK_R Rin]Shut up!\nLike I'm gonna let you just line up\nthese creepy statues everywhere!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1557,
+    "jp": "[TALK_R まゆり]でもね……、壊しちゃうのは\nちょっと悪いかもしれないかなって、\nまゆしぃは思うんだ……",
+    "en": "[TALK_R Mayuri]Wait... Mayushii thinks maybe it's a little\nmean to break them...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1558,
+    "jp": "[TALK_L 雑魚モンスター]いまお前いいこと言った!\nそーだ!　壊しちゃダメだぞー!",
+    "en": "[TALK_L Minion]Now she's talking sense!\nYeah! Don't break 'em!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1559,
+    "jp": "[TALK_R 凛]放っておいたらこの辺り一面、\n気色の悪い像だらけになっちゃうのよ?\n撤去しなくちゃいけないの!",
+    "en": "[TALK_R Rin]If we leave them alone, this whole place\nwill be packed with hideous statues!\nWe HAVE to get rid of them!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1560,
+    "jp": "[TALK_R まゆり]辺り一面……?\nそれは大変だよぉ!\nやっぱり撤去しなくちゃ!",
+    "en": "[TALK_R Mayuri]Packed with them...?\nOh no, that's terrible!\nWe definitely have to get rid of them!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1561,
+    "jp": "[TALK_L 雑魚モンスター]切り替え早えな、オイ!?",
+    "en": "[TALK_L Minion]Hey, talk about a quick flip-flop?!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1562,
+    "jp": "[TALK_L 紅莉栖][COL SYS_CHR]まゆり[COL SYS_DEF]じゃない?\nこんなところで何をやってるの?",
+    "en": "[TALK_L Kurisu]Isn't that [COL SYS_CHR]Mayuri[COL SYS_DEF]?\nWhat are you doing in a place like this?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1563,
+    "jp": "[TALK_R まゆり]あ、[COL SYS_CHR]紅莉栖[COL SYS_DEF]ちゃんに[COL SYS_CHR]ぐま子[COL SYS_DEF]ちゃん!\nトゥットゥルー♪",
+    "en": "[TALK_R Mayuri]Oh, [COL SYS_CHR]Kurisu[COL SYS_DEF] and [COL SYS_CHR]Gumako[COL SYS_DEF]!\nTuturu~!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1564,
+    "jp": "[TALK_R まゆり]まゆしぃは[COL SYS_CHR]凛[COL SYS_DEF]ちゃんと、\nこの変な像を壊しているのです!",
+    "en": "[TALK_R Mayuri]Mayushii and [COL SYS_CHR]Rin[COL SYS_DEF] are busy smashing\nthese weird statues!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1565,
+    "jp": "[TALK_L 雑魚モンスター]せっかく苦労して置いたのに\n壊すなって言ってるんだよ!!!",
+    "en": "[TALK_L Minion]I told you to stop breaking what we\nworked so hard to set up!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1566,
+    "jp": "[TALK_R 紅莉栖]なるほど。\nこの妙な像はあなたたちが置いたのね。\nじゃあ、私たちも一緒に壊しましょう!",
+    "en": "[TALK_R Kurisu]I see. So you're the ones who put these\ncreepy statues here.\nThen we'll help smash them too!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1567,
+    "jp": "[TALK_R ぐま子]了解ぐまー!",
+    "en": "[TALK_R Gumako]Roger that, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1568,
+    "jp": "[TALK_R 凛]手を貸してくれるのね。\n助かるわ。ありがとう。\nさあ、粗大ゴミを撤去しましょう!",
+    "en": "[TALK_R Rin]You'll lend a hand? Thanks, that helps!\nAlright, let's take out this bulky trash!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1569,
+    "jp": "[TALK_L 雑魚モンスター]だから壊すなって言ってるだろ!?\n言うこと聞けよコラーッ!!!",
+    "en": "[TALK_L Minion]I SAID STOP BREAKING THEM!\nLISTEN TO ME, DAMMIT!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1570,
+    "jp": "[TALK_L 雑魚モンスター]お前ら許さねぇからなー!\n痛い目にあいたくなかったら、\n早く帰った方がいいぞー!",
+    "en": "[TALK_L Minion]You're gonna pay for this!\nIf you don't wanna get hurt,\nyou'd better scram right now!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1571,
+    "jp": "[TALK_R 凛]誰が帰るもんですか!\nそっちこそ、こんな不細工な像、\n全部壊してあげるから覚悟なさい!",
+    "en": "[TALK_R Rin]Like we'd ever run!\nYOU'D better brace yourself, 'cause we're\nsmashing every last ugly statue here!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1572,
+    "jp": "[TALK_L まゆり][COL SYS_CHR]凛[COL SYS_DEF]ちゃんかっこいいー!",
+    "en": "[TALK_L Mayuri][COL SYS_CHR]Rin[COL SYS_DEF] is so cool~!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1573,
+    "jp": "[TALK_L ぐま子]ぐま子も負けていられないぐま!\n頑張るぐまー!",
+    "en": "[TALK_L Gumako]Gumako won't lose either, guma!\nLet's do this, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1574,
+    "jp": "[TALK_R 凛]そういえばあなたたち、ここへは何か\n用があって来たんじゃないの?\nそっちは大丈夫?",
+    "en": "[TALK_R Rin]By the way, didn't you two come here\nfor something else? Is that okay?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1575,
+    "jp": "[TALK_L 紅莉栖]私たちはあいつら[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]の\n秘密を探りに来たの。\nそのついでだし、気にしないで。",
+    "en": "[TALK_L Kurisu]We came to investigate the secrets of the\n[COL SYS_NAM]Negacrai Army[COL SYS_DEF], so this is right on the way.\nDon't worry about it.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1576,
+    "jp": "[TALK_R まゆり][COL SYS_CHR]ネガクライ[COL SYS_DEF]って……、\nまゆしぃが復活させちゃった人だよね……。\n大変なことしちゃった……",
+    "en": "[TALK_R Mayuri][COL SYS_CHR]Negacrai[COL SYS_DEF]... that's the guy\nMayushii accidentally revived...\nI did something terrible...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1577,
+    "jp": "[TALK_L 紅莉栖][COL SYS_CHR]ネガクライ[COL SYS_DEF]を、復活……!?\nど、どういうことなの、[COL SYS_CHR]まゆり[COL SYS_DEF]!?",
+    "en": "[TALK_L Kurisu]You revived [COL SYS_CHR]Negacrai[COL SYS_DEF]...?!\nWh-What do you mean, [COL SYS_CHR]Mayuri[COL SYS_DEF]?!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1578,
+    "jp": "[TALK_R 凛][COL SYS_CHR]まゆり[COL SYS_DEF]は騙されたのよ!\n何も悪くはないわ。\n気にすることなんてない。",
+    "en": "[TALK_R Rin][COL SYS_CHR]Mayuri[COL SYS_DEF] was tricked!\nShe didn't do anything wrong.\nDon't let it bother you.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1579,
+    "jp": "[TALK_L ぐま子]何があったぐまか?\n詳しく説明して欲しいぐま。",
+    "en": "[TALK_L Gumako]What happened, guma?\nTell us everything, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1580,
+    "jp": "[TALK_R 凛]わかったわ……",
+    "en": "[TALK_R Rin]Alright...",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1581,
+    "jp": "[TALK_L ぐま子]つまり、[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]に体を乗っ取られた\n[COL SYS_CHR]デッドマスター[COL SYS_DEF]ちゃんが、[COL SYS_CHR]ネガクライ[COL SYS_DEF]を\n復活させたってことぐまね!",
+    "en": "[TALK_L Gumako]So [COL SYS_CHR]Dead Master[COL SYS_DEF], who was possessed\nby the [COL SYS_NAM]Negacrai Army[COL SYS_DEF], was the one who\nrevived [COL SYS_CHR]Negacrai[COL SYS_DEF], guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1582,
+    "jp": "[TALK_L 紅莉栖][COL SYS_CHR]ネガクライ[COL SYS_DEF]を封印していたものが\n気になるわね……。\n調べれば、何かわかるかもしれない。",
+    "en": "[TALK_L Kurisu]I'm curious about whatever was sealing\n[COL SYS_CHR]Negacrai[COL SYS_DEF] away...\nIf we examine it, we might learn something.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1583,
+    "jp": "[TALK_L 紅莉栖][COL SYS_CHR]ネガクライ[COL SYS_DEF]が復活した場所まで、\n案内してもらえないかしら。",
+    "en": "[TALK_L Kurisu]Could you show us the spot where\n[COL SYS_CHR]Negacrai[COL SYS_DEF] was revived?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1584,
+    "jp": "[TALK_R 凛]お安い御用よ。\n出来の悪い像を壊しながらでよければ、\nだけどね。",
+    "en": "[TALK_R Rin]Easy enough.\nAs long as you don't mind smashing\nthese awful statues along the way.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 1585,
+    "jp": "[TALK_R ぐま子]像とそっくりな人が出てきたぐま!?",
+    "en": "[TALK_R Gumako]Someone who looks just like the statue\npopped out, guma?!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1586,
+    "jp": "[TALK_L ビステリー]そうよ!　それはわたしの像!\n[COL SYS_NAM]ネガクライ軍団四天王[COL SYS_DEF]がひとり、\n[COL SYS_CHR]ビステリー[COL SYS_DEF]様の像よ!",
+    "en": "[TALK_L Bistery]That's right! That's MY statue!\nThe statue of [COL SYS_CHR]Bistery[COL SYS_DEF], one of the\n[COL SYS_NAM]Four Heavenly Kings of the Negacrai Army[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1587,
+    "jp": "[TALK_L ビステリー]ちょっと目を離した隙に、\n大暴れしてくれちゃって!\n像は壊すものじゃなくて、\n崇め奉るものよ!!!",
+    "en": "[TALK_L Bistery]I take my eyes off you for one second\nand you go on a rampage! Statues are\nfor worshiping, not smashing!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1588,
+    "jp": "[TALK_R 凛]冗談じゃないわ!\nこんな不気味なもの、\n誰が崇め奉るもんですか!",
+    "en": "[TALK_R Rin]Give me a break!\nWho on earth would worship something\nthis creepy?!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1589,
+    "jp": "[TALK_L ビステリー]不気味だからいいんじゃないのよ!\nこれを見てあんたたちがイヤーな気分に\nなれば、[COL SYS_CHR]ネガクライ[COL SYS_DEF]様もお喜びになるのよ!",
+    "en": "[TALK_L Bistery]Being creepy is the whole point!\nWhen you see it and feel super grossed out,\nLord [COL SYS_CHR]Negacrai[COL SYS_DEF] gets thrilled!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1590,
+    "jp": "[TALK_R ぐま子]みんなを嫌な気分にさせるために\n作られた像なんて、\nやっぱりダメだと思うぐまー!",
+    "en": "[TALK_R Gumako]A statue made just to make everyone feel\nawful is definitely a no-go, guma!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1591,
+    "jp": "[TALK_L ビステリー]あんたの意見なんて聞いちゃいないわ!\n黙って言うこと聞きなさい!",
+    "en": "[TALK_L Bistery]Nobody asked for your opinion!\nJust shut up and do as I say!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1592,
+    "jp": "[TALK_R 凛]そんなの、もちろんお断りよ!",
+    "en": "[TALK_R Rin]Naturally, we refuse!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1593,
+    "jp": "[TALK_R 凛]どう、わかった?\nあなたの言うことなんて\nわたしたちは聞かないって。",
+    "en": "[TALK_R Rin]Get it now?\nWe're never going to listen to a word\nyou say!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1594,
+    "jp": "[TALK_R 紅莉栖]じゃあ、とりあえず……。\nあの像を壊しちゃいましょうか?",
+    "en": "[TALK_R Kurisu]Now then...\nShall we smash that statue?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1595,
+    "jp": "[TALK_L ビステリー]ムキーッ!!!\nそんなことさせるかってのー!!!",
+    "en": "[TALK_L Bistery]Gyaaah!!!\nLike I'll ever let you do that!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1596,
+    "jp": "[TALK_R ぐま子]あの人、まだやる気ぐま!\nどうするぐま!?",
+    "en": "[TALK_R Gumako]She's still ready to fight, guma!\nWhat do we do, guma?!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1597,
+    "jp": "[TALK_R 紅莉栖][COL SYS_CHR]まゆり[COL SYS_DEF]、そこの柱を押してみて。",
+    "en": "[TALK_R Kurisu][COL SYS_CHR]Mayuri[COL SYS_DEF], push that pillar right there.",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1598,
+    "jp": "[TALK_L まゆり]柱を?\nこうかな?",
+    "en": "[TALK_L Mayuri]This pillar?\nLike this?",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 1599,
+    "jp": "[TALK_R 紅莉栖]みんな、さがって!",
+    "en": "[TALK_R Kurisu]Everyone, stand back!",
+    "files": [
+      "pkdata/script/main_scenario/ch04_nendoworld_main09.kpd::ch04_nendoworld_main09/talk_01.lbn"
+    ]
+  }
+]

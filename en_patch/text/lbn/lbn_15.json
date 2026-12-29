@@ -1,0 +1,1119 @@
+[
+  {
+    "id": 3000,
+    "jp": "[TALK 生徒]森の宝石って呼ばれてる、\n[COL SYS_NAM]ナナイロアゲハ[COL SYS_DEF]を集めてきて欲しいの。\nお願いします!",
+    "en": "[TALK Student]Could you collect some [COL SYS_NAM]Rainbow Swallowtails[COL SYS_DEF],\nthe ones they call the jewels of the\nforest? Please!",
+    "files": [
+      "pkdata/script/sub_mission/submission47.kpd::submission47/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3001,
+    "jp": "[COL SYS_NAM]ナナイロアゲハ[COL SYS_DEF]を手に入れた!",
+    "en": "Obtained [COL SYS_NAM]Rainbow Swallowtail[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/sub_mission/submission47.kpd::submission47/st01_s000.lbn",
+      "pkdata/script/sub_mission/submission47.kpd::submission47/st01_s001.lbn",
+      "pkdata/script/sub_mission/submission47.kpd::submission47/st01_s002.lbn"
+    ]
+  },
+  {
+    "id": 3002,
+    "jp": "[TALK 生徒]あなたが依頼を受けてくれた人ね。\nありがとう!",
+    "en": "[TALK Student]You're the one who took my request,\nright? Thank you!",
+    "files": [
+      "pkdata/script/sub_mission/submission48.kpd::submission48/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3003,
+    "jp": "[TALK 生徒]実は、せっかく収穫した[COL SYS_NAM]ウマミダケ[COL SYS_DEF]を\n[COL SYS_NAM]マネキン[COL SYS_DEF]が持って行っちゃったの。",
+    "en": "[TALK Student]Actually, [COL SYS_NAM]Mannequins[COL SYS_DEF] made off with\nthe [COL SYS_NAM]Umami Mushrooms[COL SYS_DEF] I worked so\nhard to harvest.",
+    "files": [
+      "pkdata/script/sub_mission/submission48.kpd::submission48/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3004,
+    "jp": "[TALK 生徒]おねがい!\n取りかえしてきて!",
+    "en": "[TALK Student]Please!\nGet them back for me!",
+    "files": [
+      "pkdata/script/sub_mission/submission48.kpd::submission48/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3005,
+    "jp": "[TALK 生徒]取りかえしてきてほしい[COL SYS_NAM]ウマミダケ[COL SYS_DEF]は\n全部で3つよ。",
+    "en": "[TALK Student]There are 3 [COL SYS_NAM]Umami Mushrooms[COL SYS_DEF] in total\nto get back.",
+    "files": [
+      "pkdata/script/sub_mission/submission48.kpd::submission48/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3006,
+    "jp": "[TALK 生徒]わたしは[COL SYS_NAM]マネキン[COL SYS_DEF]が森の外に出ないよう\n見張ってるから!\nよろしくね。",
+    "en": "[TALK Student]I'll keep watch so the [COL SYS_NAM]Mannequins[COL SYS_DEF]\ndon't escape the forest!\nI'm counting on you.",
+    "files": [
+      "pkdata/script/sub_mission/submission48.kpd::submission48/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3007,
+    "jp": "[TALK 生徒]わぁ、取り返してくれたの!?\nマネキンったらこまったものよね…。\nとにかく、ありがとね!",
+    "en": "[TALK Student]Whoa, you got them back?!\nThose mannequins are such a pain...\nAnyway, thanks a bunch!",
+    "files": [
+      "pkdata/script/sub_mission/submission48.kpd::submission48/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3008,
+    "jp": "[TALK 生徒][COL SYS_NAM]マネキン[COL SYS_DEF]が持って行った\n[COL SYS_NAM]ウマミダケ[COL SYS_DEF]は\n全部で3つよ。",
+    "en": "[TALK Student]The [COL SYS_NAM]Mannequins[COL SYS_DEF] stole 3\n[COL SYS_NAM]Umami Mushrooms[COL SYS_DEF] in total.",
+    "files": [
+      "pkdata/script/sub_mission/submission48.kpd::submission48/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3009,
+    "jp": "[TALK 生徒]がんばって!",
+    "en": "[TALK Student]Good luck!",
+    "files": [
+      "pkdata/script/sub_mission/submission48.kpd::submission48/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3010,
+    "jp": "[TALK 生徒]あ、よかったー。\n依頼受けてくれたのね!",
+    "en": "[TALK Student]Oh, thank goodness!\nYou took my request!",
+    "files": [
+      "pkdata/script/sub_mission/submission49.kpd::submission49/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3011,
+    "jp": "[TALK 生徒]この森って大きくて珍しいものばかりでしょ？\nだから、友達と3人でピクニックに来たんだけど\nはぐれちゃって…。",
+    "en": "[TALK Student]This forest is huge and full of rare\nstuff, right? So my two friends and I\ncame for a picnic, and we got\nseparated...",
+    "files": [
+      "pkdata/script/sub_mission/submission49.kpd::submission49/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3012,
+    "jp": "[TALK 生徒]木や草が大きいから\n2人とも全然見つからないのよねー。",
+    "en": "[TALK Student]The trees and grass are so tall that\nI can't find either of them at all!",
+    "files": [
+      "pkdata/script/sub_mission/submission49.kpd::submission49/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3013,
+    "jp": "[TALK 生徒]おねがい!\n探してきてくれない?",
+    "en": "[TALK Student]Please!\nCould you go look for them?",
+    "files": [
+      "pkdata/script/sub_mission/submission49.kpd::submission49/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3014,
+    "jp": "[TALK 生徒]私と同じブレザーを着てるから\nすぐにわかると思うわ。\nよろしくね!",
+    "en": "[TALK Student]They're wearing the same blazer as me,\nso you'll recognize them right away.\nThanks!",
+    "files": [
+      "pkdata/script/sub_mission/submission49.kpd::submission49/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3015,
+    "jp": "[TALK 生徒]2人とも戻ってきたわ。\nあなたにたのんでよかった。\nありがとう！",
+    "en": "[TALK Student]Both of them made it back!\nI'm so glad I asked you.\nThank you!",
+    "files": [
+      "pkdata/script/sub_mission/submission49.kpd::submission49/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3016,
+    "jp": "[TALK 生徒]私と同じブレザーを着た子を\n2人、見つけてきて。\nたのんだわよ!",
+    "en": "[TALK Student]Please find the 2 girls wearing the\nsame blazer as me.\nI'm counting on you!",
+    "files": [
+      "pkdata/script/sub_mission/submission49.kpd::submission49/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3017,
+    "jp": "[TALK 生徒]助けに来てくれたの！？よかったー。\n道に迷っちゃって…",
+    "en": "[TALK Student]You came to rescue me?! Thank goodness!\nI got totally lost...",
+    "files": [
+      "pkdata/script/sub_mission/submission49.kpd::submission49/st01_s003.lbn"
+    ]
+  },
+  {
+    "id": 3018,
+    "jp": "[TALK 生徒]帰り道はあっちね！\nありがとう！",
+    "en": "[TALK Student]The way back is that way?\nThank you!",
+    "files": [
+      "pkdata/script/sub_mission/submission49.kpd::submission49/st01_s003.lbn"
+    ]
+  },
+  {
+    "id": 3019,
+    "jp": "[TALK 生徒]うわーーーーーーん",
+    "en": "[TALK Student]Waaaaaaaaah!",
+    "files": [
+      "pkdata/script/sub_mission/submission49.kpd::submission49/st01_s009.lbn"
+    ]
+  },
+  {
+    "id": 3020,
+    "jp": "[TALK 生徒]恐かったよーーーーーーー！！",
+    "en": "[TALK Student]I was sooo scared!!",
+    "files": [
+      "pkdata/script/sub_mission/submission49.kpd::submission49/st01_s009.lbn"
+    ]
+  },
+  {
+    "id": 3021,
+    "jp": "[TALK 生徒]帰り道はこっち？よかった…。\n助けに来てくれて、ありがとう！",
+    "en": "[TALK Student]The way back is this way? Phew...\nThanks for coming to rescue me!",
+    "files": [
+      "pkdata/script/sub_mission/submission49.kpd::submission49/st01_s009.lbn"
+    ]
+  },
+  {
+    "id": 3022,
+    "jp": "[TALK モンスター]なんだ?　お前…",
+    "en": "[TALK Monster]What's your deal...?",
+    "files": [
+      "pkdata/script/sub_mission/submission50.kpd::submission50/st01_s010.lbn"
+    ]
+  },
+  {
+    "id": 3023,
+    "jp": "[TALK モンスター]ケケケッ。ちょうどいいぜ。\nオレらは負け知らずの無敵の軍団だぜ?",
+    "en": "[TALK Monster]Kekeke! Perfect timing!\nWe're the undefeated, invincible army,\nyou know!",
+    "files": [
+      "pkdata/script/sub_mission/submission50.kpd::submission50/st01_s010.lbn"
+    ]
+  },
+  {
+    "id": 3024,
+    "jp": "[TALK モンスター]ちょうど暴れたかった所だ。\n野郎共!　やっちまいな!!!!",
+    "en": "[TALK Monster]We were just itching for a brawl.\nBoys! Get 'em!!!!",
+    "files": [
+      "pkdata/script/sub_mission/submission50.kpd::submission50/st01_s010.lbn"
+    ]
+  },
+  {
+    "id": 3025,
+    "jp": "[TALK モンスター]ケケケケッ!",
+    "en": "[TALK Monster]Kekekeke!",
+    "files": [
+      "pkdata/script/sub_mission/submission50.kpd::submission50/st01_s010.lbn"
+    ]
+  },
+  {
+    "id": 3026,
+    "jp": "[TALK モンスター]行くぜッ!",
+    "en": "[TALK Monster]Let's go!",
+    "files": [
+      "pkdata/script/sub_mission/submission50.kpd::submission50/st01_s010.lbn"
+    ]
+  },
+  {
+    "id": 3027,
+    "jp": "[TALK モンスター]逃げるなら今のうちだぜッ！",
+    "en": "[TALK Monster]Run while you still can!",
+    "files": [
+      "pkdata/script/sub_mission/submission50.kpd::submission50/st01_s010.lbn"
+    ]
+  },
+  {
+    "id": 3028,
+    "jp": "[TALK モンスター]ぶえええええ!!\nオレの無敵の軍団が!!!!!",
+    "en": "[TALK Monster]Bwaaaah!!\nMy invincible army!!!!!",
+    "files": [
+      "pkdata/script/sub_mission/submission50.kpd::submission50/st01_s010.lbn"
+    ]
+  },
+  {
+    "id": 3029,
+    "jp": "[TALK お嬢様]あ、来てくださったのね!",
+    "en": "[TALK Young Lady]Oh, you came!",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3030,
+    "jp": "[TALK お嬢様]この奥の森、ちょっと変なんですの。\nなんでも[COL SYS_NAM]「無限回廊」[COL SYS_DEF]とかいう時空のねじれが\nできているらしくて…",
+    "en": "[TALK Young Lady]The forest deeper in is acting quite\nstrangely. Apparently a spatial\ndistortion called the [COL SYS_NAM]'Infinite Corridor'[COL SYS_DEF]\nhas appeared...",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3031,
+    "jp": "[TALK お嬢様]奥へ進んだと思ったら、いつのまにか\n森の入口にいたり、",
+    "en": "[TALK Young Lady]Just when you think you're heading\ndeeper in, you suddenly find yourself\nback at the forest entrance,",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3032,
+    "jp": "[TALK お嬢様]入口へ向かおうと思ったら\n全然別の場所に出たり……。",
+    "en": "[TALK Young Lady]and when you try to head for the\nentrance, you end up somewhere\ncompletely different...",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3033,
+    "jp": "[TALK お嬢様]楽しくピクニックしようと思ったのに、\n迷惑な話ですわ。",
+    "en": "[TALK Young Lady]I was looking forward to a lovely\npicnic, too. What a nuisance.",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3034,
+    "jp": "[TALK お嬢様]そこで、わたくしが安全に\nピクニックできるよう、\n森を元に戻してくださいません？",
+    "en": "[TALK Young Lady]So, could you please restore the\nforest to normal so I can enjoy my\npicnic safely?",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3035,
+    "jp": "[TALK お嬢様]この辺に住む方々の話では、\n森にいるモンスターと戦うと、\n1匹だけ他と違う敵がいるそうですわ。",
+    "en": "[TALK Young Lady]According to the locals, when you\nfight the monsters in the forest, one\nof them is different from all the rest.",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3036,
+    "jp": "[TALK お嬢様]その敵のいるルートをたどれば\nきっとこの迷惑な現象を起こしているものの場所へ\nたどり着けますわね!",
+    "en": "[TALK Young Lady]If you follow the path where that\nenemy appears, it should lead you\nstraight to whatever is causing this\nnuisance!",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3037,
+    "jp": "[TALK お嬢様]では、わたくしはここで\nお茶をしながら待っていますので、\nお願いしますわ。",
+    "en": "[TALK Young Lady]Well then, I shall wait right here\nand have some tea. I'm counting on\nyou.",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3038,
+    "jp": "[TALK お嬢様]敵と実際に戦わないと\nどのルートが正しいかわからないそうですわよ。",
+    "en": "[TALK Young Lady]It seems you won't know which route\nis correct unless you actually fight\nthe enemies.",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3039,
+    "jp": "[TALK お嬢様]戦ってみて、他と違う敵がいるルートが\n正解ですわ!\nよろしくお願いしますわね。",
+    "en": "[TALK Young Lady]Fight them, and the route with the\nenemy that differs from the others is\nthe right one! Best of luck.",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s000.lbn"
+    ]
+  },
+  {
+    "id": 3040,
+    "jp": "[TALK 軍人]貴様か。\n我が軍の演習を邪魔しているのは。",
+    "en": "[TALK Soldier]So it's you.\nYou're the one interfering with our\narmy's training exercise.",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s011.lbn"
+    ]
+  },
+  {
+    "id": 3041,
+    "jp": "[TALK 軍人]こうして森に時空のねじれを作ることで\nより効率的に部下たちの能力向上が\nできていたというのに…。",
+    "en": "[TALK Soldier]Creating a spatial distortion in the\nforest was letting my troops sharpen\ntheir skills so efficiently, too...",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s011.lbn"
+    ]
+  },
+  {
+    "id": 3042,
+    "jp": "[TALK 軍人]これ以上邪魔立てするのなら\nわたし自ら相手になろう!!",
+    "en": "[TALK Soldier]If you interfere any further, I'll\ndeal with you myself!!",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s011.lbn"
+    ]
+  },
+  {
+    "id": 3043,
+    "jp": "[TALK 軍人]くっ…。負けたか……。",
+    "en": "[TALK Soldier]Ngh... I lost...",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s011.lbn"
+    ]
+  },
+  {
+    "id": 3044,
+    "jp": "[TALK 軍人]仕方ない。\n今回の演習はこれで引き上げとしよう。",
+    "en": "[TALK Soldier]Can't be helped.\nWe'll call off today's exercise and\npull out.",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s011.lbn"
+    ]
+  },
+  {
+    "id": 3045,
+    "jp": "[TALK お嬢様]まあ、元に戻りましたのね!",
+    "en": "[TALK Young Lady]Oh my, everything is back to normal!",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s011.lbn"
+    ]
+  },
+  {
+    "id": 3046,
+    "jp": "[TALK お嬢様]ふふ…。\nこれでピクニックを楽しめますわ。",
+    "en": "[TALK Young Lady]Hehe...\nNow I can enjoy my picnic.",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s011.lbn"
+    ]
+  },
+  {
+    "id": 3047,
+    "jp": "[TALK お嬢様]ありがとうございます。",
+    "en": "[TALK Young Lady]Thank you very much.",
+    "files": [
+      "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s011.lbn"
+    ]
+  },
+  {
+    "id": 3048,
+    "jp": "[TALK 女王様]あなたが挑戦者?\nほんとに強いの…?",
+    "en": "[TALK Queen]You're the challenger?\nAre you really that strong...?",
+    "files": [
+      "pkdata/script/sub_mission/submission52.kpd::submission52/st09_s002.lbn"
+    ]
+  },
+  {
+    "id": 3049,
+    "jp": "[TALK 女王様]まぁ、いいわ!\nさぁ、わたしと闘ってちょうだい!",
+    "en": "[TALK Queen]Oh, whatever!\nCome, fight me right now!",
+    "files": [
+      "pkdata/script/sub_mission/submission52.kpd::submission52/st09_s002.lbn"
+    ]
+  },
+  {
+    "id": 3050,
+    "jp": "[TALK 女王様]く…。負けたわ…。",
+    "en": "[TALK Queen]Ngh... I lost...",
+    "files": [
+      "pkdata/script/sub_mission/submission52.kpd::submission52/st09_s002.lbn"
+    ]
+  },
+  {
+    "id": 3051,
+    "jp": "[TALK 女王様]まだまだ、トレーニングが足りないみたいね。\n次は負けないように、もっと強くなってやるわ!!",
+    "en": "[TALK Queen]Looks like I still haven't trained\nenough. I'll get even stronger so I\ndon't lose next time!!",
+    "files": [
+      "pkdata/script/sub_mission/submission52.kpd::submission52/st09_s002.lbn"
+    ]
+  },
+  {
+    "id": 3052,
+    "jp": "[TALK 女王様]あなたね…。\nこの前は負けたけど、今度は違うわ。",
+    "en": "[TALK Queen]It's you...\nI may have lost before, but this time\nis different.",
+    "files": [
+      "pkdata/script/sub_mission/submission53.kpd::submission53/st09_s009.lbn"
+    ]
+  },
+  {
+    "id": 3053,
+    "jp": "[TALK 女王様]あの屈辱をバネにパワーアップしてきたの。\n今度はあなたに屈辱を味合わせてあげる!",
+    "en": "[TALK Queen]I used that humiliation to power up!\nNow it's YOUR turn to taste defeat!",
+    "files": [
+      "pkdata/script/sub_mission/submission53.kpd::submission53/st09_s009.lbn"
+    ]
+  },
+  {
+    "id": 3054,
+    "jp": "[TALK 女王様]オーッホッホッホッホホッホッホ!\nさぁ、かかってきなさい!!",
+    "en": "[TALK Queen]Ohohohohohohoho!\nNow, come at me!!",
+    "files": [
+      "pkdata/script/sub_mission/submission53.kpd::submission53/st09_s009.lbn"
+    ]
+  },
+  {
+    "id": 3055,
+    "jp": "[TALK 女王様]ま…また負けた…。わたしが…。\nこんなのおかしい…わ…。",
+    "en": "[TALK Queen]I... I lost again...? Me...?\nThis can't be happening...",
+    "files": [
+      "pkdata/script/sub_mission/submission53.kpd::submission53/st09_s009.lbn"
+    ]
+  },
+  {
+    "id": 3056,
+    "jp": "[TALK 女王様]あなたね…。\n今度こそ…あなたに屈辱を…。",
+    "en": "[TALK Queen]It's you...\nThis time... I'll make you taste\nhumiliation...",
+    "files": [
+      "pkdata/script/sub_mission/submission54.kpd::submission54/st09_s011.lbn"
+    ]
+  },
+  {
+    "id": 3057,
+    "jp": "[TALK 女王様]このわたしが何回も負けるわけにはいかない!\nわたしは闘う女王様なのよ…。",
+    "en": "[TALK Queen]I cannot keep losing over and over!\nI am the Fighting Queen, after all...",
+    "files": [
+      "pkdata/script/sub_mission/submission54.kpd::submission54/st09_s011.lbn"
+    ]
+  },
+  {
+    "id": 3058,
+    "jp": "[TALK 女王様]フフッ。\n今回のわたしは今までのようには行かないわ…。\n絶対に負けられない!",
+    "en": "[TALK Queen]Heh.\nI'm not the same as before...\nI refuse to lose!",
+    "files": [
+      "pkdata/script/sub_mission/submission54.kpd::submission54/st09_s011.lbn"
+    ]
+  },
+  {
+    "id": 3059,
+    "jp": "[TALK 女王様]オーッホッホッホッホッホーーーーッ!\nさぁ!　闘いを楽しみましょう!",
+    "en": "[TALK Queen]Ohohohohohohohoooo!\nCome! Let us enjoy this battle!",
+    "files": [
+      "pkdata/script/sub_mission/submission54.kpd::submission54/st09_s011.lbn"
+    ]
+  },
+  {
+    "id": 3060,
+    "jp": "[TALK 女王様]キーーーーーーーーーーッ!\nまた負けたわ…。",
+    "en": "[TALK Queen]Kyaaaaaaaaaa!\nI lost again...",
+    "files": [
+      "pkdata/script/sub_mission/submission54.kpd::submission54/st09_s011.lbn"
+    ]
+  },
+  {
+    "id": 3061,
+    "jp": "[TALK 女王様]悔しいけど、負けを認めるわ…。\nだけど、だけどこのままでは終われない…。",
+    "en": "[TALK Queen]It frustrates me, but I admit defeat...\nStill, I can't let things end like\nthis...",
+    "files": [
+      "pkdata/script/sub_mission/submission54.kpd::submission54/st09_s011.lbn"
+    ]
+  },
+  {
+    "id": 3062,
+    "jp": "[TALK 女王様]わたしはここでトレーニングを続けるわ。\nだから、また戦いに来なさい!!",
+    "en": "[TALK Queen]I'll keep training right here.\nSo come back and fight me again!!",
+    "files": [
+      "pkdata/script/sub_mission/submission54.kpd::submission54/st09_s011.lbn"
+    ]
+  },
+  {
+    "id": 3063,
+    "jp": "[TALK ハンター]あなたが噂のザコハンターね!",
+    "en": "[TALK Hunter]So you're the rumored Minion Hunter!",
+    "files": [
+      "pkdata/script/sub_mission/submission55.kpd::submission55/st09_s010.lbn"
+    ]
+  },
+  {
+    "id": 3064,
+    "jp": "[TALK ハンター]ザコハンターって何って?\n怪物をいっぱい倒した人に与えられる称号よ。",
+    "en": "[TALK Hunter]What's a Minion Hunter? It's the title\ngiven to someone who's defeated tons\nof monsters.",
+    "files": [
+      "pkdata/script/sub_mission/submission55.kpd::submission55/st09_s010.lbn"
+    ]
+  },
+  {
+    "id": 3065,
+    "jp": "[TALK ハンター]でもね、ザコハンターは\nこの世に何人もいらない…。",
+    "en": "[TALK Hunter]Thing is, this world doesn't need\nmore than one Minion Hunter...",
+    "files": [
+      "pkdata/script/sub_mission/submission55.kpd::submission55/st09_s010.lbn"
+    ]
+  },
+  {
+    "id": 3066,
+    "jp": "[TALK ハンター]どっちが本当のザコハンターか\n白黒ハッキリつけましょう!　さぁ、勝負よ!",
+    "en": "[TALK Hunter]Let's settle once and for all who the\nTRUE Minion Hunter is! Come on, fight!",
+    "files": [
+      "pkdata/script/sub_mission/submission55.kpd::submission55/st09_s010.lbn"
+    ]
+  },
+  {
+    "id": 3067,
+    "jp": "[TALK ハンター]うぅ…。負けちゃった…。",
+    "en": "[TALK Hunter]Uuu... I lost...",
+    "files": [
+      "pkdata/script/sub_mission/submission55.kpd::submission55/st09_s010.lbn"
+    ]
+  },
+  {
+    "id": 3068,
+    "jp": "[TALK ハンター]仕方ないわ…。\nザコハンターの称号はあなたに…。",
+    "en": "[TALK Hunter]Can't be helped...\nThe title of Minion Hunter is yours...",
+    "files": [
+      "pkdata/script/sub_mission/submission55.kpd::submission55/st09_s010.lbn"
+    ]
+  },
+  {
+    "id": 3069,
+    "jp": "[TALK ハンター]えっ?　いらない…?　ほんとに…?",
+    "en": "[TALK Hunter]Huh? You don't want it...? Really...?",
+    "files": [
+      "pkdata/script/sub_mission/submission55.kpd::submission55/st09_s010.lbn"
+    ]
+  },
+  {
+    "id": 3070,
+    "jp": "[TALK ハンター]じゃあ、あたしが世界で1人の、\nザコハンターって事でいいわね?",
+    "en": "[TALK Hunter]Then I get to be the one and only\nMinion Hunter in the world, right?!",
+    "files": [
+      "pkdata/script/sub_mission/submission55.kpd::submission55/st09_s010.lbn"
+    ]
+  },
+  {
+    "id": 3071,
+    "jp": "[TALK ハンター]やったーーー!　ありがとう!!!",
+    "en": "[TALK Hunter]Woohoo! Thank you!!!",
+    "files": [
+      "pkdata/script/sub_mission/submission55.kpd::submission55/st09_s010.lbn"
+    ]
+  },
+  {
+    "id": 3072,
+    "jp": "[TALK 社長]大事な物がしまってある、\n倉庫のカギを[COL SYS_NAM]マネキン[COL SYS_DEF]に盗まれてしまったんだ。",
+    "en": "[TALK President][COL SYS_NAM]Mannequins[COL SYS_DEF] stole the keys to the\nwarehouse where we keep our valuables.",
+    "files": [
+      "pkdata/script/sub_mission/submission56.kpd::submission56/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3073,
+    "jp": "[TALK 社長]頼む。取りかえしてきてほしい。",
+    "en": "[TALK President]Please. I need you to get them back.",
+    "files": [
+      "pkdata/script/sub_mission/submission56.kpd::submission56/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3074,
+    "jp": "[TALK 社長]盗まれたのは、[COL SYS_NAM]星印のカギ[COL SYS_DEF]3つだ。\nよろしくたのむよ。",
+    "en": "[TALK President]They stole 3 [COL SYS_NAM]Star Keys[COL SYS_DEF].\nI'm counting on you.",
+    "files": [
+      "pkdata/script/sub_mission/submission56.kpd::submission56/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3075,
+    "jp": "[TALK 社長]ありがとう!　これで一安心だ…。\nそれにしても君はなかなか仕事ができるな。\nわが社に引き抜きたいところだよ。",
+    "en": "[TALK President]Thank you! What a relief...\nYou really know how to get the job\ndone. I'd love to scout you for my\ncompany.",
+    "files": [
+      "pkdata/script/sub_mission/submission56.kpd::submission56/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3076,
+    "jp": "[TALK 社長]では、またな。",
+    "en": "[TALK President]Until next time.",
+    "files": [
+      "pkdata/script/sub_mission/submission56.kpd::submission56/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3077,
+    "jp": "[TALK 社長]取りかえしてほしいのは、\n[COL SYS_NAM]マネキン[COL SYS_DEF]が持っている\n[COL SYS_NAM]星印のカギ[COL SYS_DEF]3つだ。",
+    "en": "[TALK President]I need you to recover the 3\n[COL SYS_NAM]Star Keys[COL SYS_DEF] that the [COL SYS_NAM]Mannequins[COL SYS_DEF]\nhave.",
+    "files": [
+      "pkdata/script/sub_mission/submission56.kpd::submission56/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3078,
+    "jp": "[TALK 社長]残り1つだな。",
+    "en": "[TALK President]Just 1 left.",
+    "files": [
+      "pkdata/script/sub_mission/submission56.kpd::submission56/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3079,
+    "jp": "[TALK 社長]よろしくたのむよ!",
+    "en": "[TALK President]I'm counting on you!",
+    "files": [
+      "pkdata/script/sub_mission/submission56.kpd::submission56/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3080,
+    "jp": "[TALK 社長]残り2つだな。",
+    "en": "[TALK President]2 more to go.",
+    "files": [
+      "pkdata/script/sub_mission/submission56.kpd::submission56/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3081,
+    "jp": "[COL SYS_NAM]カードキー[COL SYS_DEF]を1枚手に入れた!",
+    "en": "Obtained 1 [COL SYS_NAM]Keycard[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/sub_mission/submission57.kpd::submission57/st09_s000.lbn",
+      "pkdata/script/sub_mission/submission57.kpd::submission57/st09_s001.lbn",
+      "pkdata/script/sub_mission/submission57.kpd::submission57/st09_s005.lbn"
+    ]
+  },
+  {
+    "id": 3082,
+    "jp": "[TALK 社長][COL SYS_NAM]カードキー[COL SYS_DEF]をなくしてしまったんだ。\nあれがないと非常に困る…。\n探してくれないか?",
+    "en": "[TALK President]I lost my [COL SYS_NAM]Keycard[COL SYS_DEF].\nI'm in real trouble without it...\nCould you look for it?",
+    "files": [
+      "pkdata/script/sub_mission/submission57.kpd::submission57/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3083,
+    "jp": "[TALK 生徒]へー。ここはこうなってるのね…。\n実に興味深いわ…。",
+    "en": "[TALK Student]Ooh, so that's how this place is\nlaid out... How fascinating...",
+    "files": [
+      "pkdata/script/sub_mission/submission58.kpd::submission58/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 3084,
+    "jp": "[TALK 生徒]え?　わたしを探してた?",
+    "en": "[TALK Student]Huh? You were looking for me?",
+    "files": [
+      "pkdata/script/sub_mission/submission58.kpd::submission58/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 3085,
+    "jp": "[TALK 生徒]わたし。こういう建物に興味があるから、\n見物してただけなのに…。仕方ないなー。",
+    "en": "[TALK Student]I'm just really interested in buildings\nlike this, so I was sightseeing...\nOh well.",
+    "files": [
+      "pkdata/script/sub_mission/submission58.kpd::submission58/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 3086,
+    "jp": "[TALK 生徒]じゃあ先に戻ってるわ。\n探してくれてありがとね。",
+    "en": "[TALK Student]I'll head back first, then.\nThanks for finding me!",
+    "files": [
+      "pkdata/script/sub_mission/submission58.kpd::submission58/st09_s001.lbn"
+    ]
+  },
+  {
+    "id": 3087,
+    "jp": "[TALK 警官]この危険な場所にセーラー服を着た学生が、\n迷い込んだみたいなの…。",
+    "en": "[TALK Police Officer]It seems a student in a sailor uniform\nwandered into this dangerous place...",
+    "files": [
+      "pkdata/script/sub_mission/submission58.kpd::submission58/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3088,
+    "jp": "[TALK 警官]モンスターもうろついているし\n早く保護しないといけないわ!",
+    "en": "[TALK Police Officer]There are monsters prowling around,\nso we need to get her to safety fast!",
+    "files": [
+      "pkdata/script/sub_mission/submission58.kpd::submission58/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3089,
+    "jp": "[TALK 警官]私はこの周囲を捜索するから、\nあなたは建物の奥の方をおねがい!",
+    "en": "[TALK Police Officer]I'll search the surrounding area,\nso please check deeper inside the\nbuilding!",
+    "files": [
+      "pkdata/script/sub_mission/submission58.kpd::submission58/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3090,
+    "jp": "[TALK 警官]無事、保護したわ。\n見学してたなんて…。不思議な子ね…。",
+    "en": "[TALK Police Officer]She's safe and sound.\nShe was sightseeing...? What a quirky\ngirl...",
+    "files": [
+      "pkdata/script/sub_mission/submission58.kpd::submission58/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3091,
+    "jp": "[TALK 警官]おっと。あの子の事はさておき、\nご協力感謝します!　ありがとね。",
+    "en": "[TALK Police Officer]Oh, putting her aside--thank you so\nmuch for your help!",
+    "files": [
+      "pkdata/script/sub_mission/submission58.kpd::submission58/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3092,
+    "jp": "[TALK 警官]救助してほしいのは、セーラー服を着た学生よ。\n一刻も早く保護しないと…。",
+    "en": "[TALK Police Officer]The person who needs rescuing is a\nstudent in a sailor uniform. We have\nto find her as soon as possible...",
+    "files": [
+      "pkdata/script/sub_mission/submission58.kpd::submission58/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3093,
+    "jp": "[TALK 警官]たのんだわね!",
+    "en": "[TALK Police Officer]I'm counting on you!",
+    "files": [
+      "pkdata/script/sub_mission/submission58.kpd::submission58/st09_s004.lbn"
+    ]
+  },
+  {
+    "id": 3094,
+    "jp": "[TALK セクシーレディ]何か用かしら…?",
+    "en": "[TALK Sexy Lady]Did you need something...?",
+    "files": [
+      "pkdata/script/sub_mission/submission59.kpd::submission59/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 3095,
+    "jp": "[TALK セクシーレディ]えっ?　ここから出て行け?\nフフッ、なにを言っているのかしら。",
+    "en": "[TALK Sexy Lady]Huh? Get out of here?\nHehe, whatever are you talking about?",
+    "files": [
+      "pkdata/script/sub_mission/submission59.kpd::submission59/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 3096,
+    "jp": "[TALK セクシーレディ]ここはわたしの新しいお家になるの。\n勝手に人の家に上がる人には…。",
+    "en": "[TALK Sexy Lady]This is going to be my new home.\nAnd for anyone who barges into\nsomeone's home uninvited...",
+    "files": [
+      "pkdata/script/sub_mission/submission59.kpd::submission59/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 3097,
+    "jp": "[TALK セクシーレディ]お仕置きをしないといけないわね!\n野郎共!　やっておしまい!!!!!",
+    "en": "[TALK Sexy Lady]I'll just have to punish them!\nBoys! Get 'em!!!!!",
+    "files": [
+      "pkdata/script/sub_mission/submission59.kpd::submission59/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 3098,
+    "jp": "[TALK セクシーレディ]まだよ!!\n次はアンタたち!　いきなさい!!!",
+    "en": "[TALK Sexy Lady]Not yet!!\nYou're up next! Go get 'em!!!",
+    "files": [
+      "pkdata/script/sub_mission/submission59.kpd::submission59/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 3099,
+    "jp": "[TALK セクシーレディ]ぐぅう…。やるわね…。\n最後にわたしが相手よ!!!",
+    "en": "[TALK Sexy Lady]Grrr... Not bad...\nI'll finish you off myself!!!",
+    "files": [
+      "pkdata/script/sub_mission/submission59.kpd::submission59/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 3100,
+    "jp": "[TALK セクシーレディ]負けた…。今日の所は諦めてやるわ。\nだけど、いつか新しいお家を手に入れてやるわ!!",
+    "en": "[TALK Sexy Lady]I lost... I'll back off for today.\nBut one day, I WILL get my new home!!",
+    "files": [
+      "pkdata/script/sub_mission/submission59.kpd::submission59/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 3101,
+    "jp": "[TALK 未来戦士]文明の差というものを見せてやろう",
+    "en": "[TALK Future Soldier]Let me show you the gap between our\ncivilizations.",
+    "files": [
+      "pkdata/script/sub_mission/submission61.kpd::submission61/st10_s002.lbn"
+    ]
+  },
+  {
+    "id": 3102,
+    "jp": "[TALK 未来戦士]くっ…、まさかこれほどの実力とは…\nこの時代の人間を侮っていたか。",
+    "en": "[TALK Future Soldier]Ngh... Such strength...\nDid I underestimate the people of\nthis era?",
+    "files": [
+      "pkdata/script/sub_mission/submission61.kpd::submission61/st10_s002.lbn"
+    ]
+  },
+  {
+    "id": 3103,
+    "jp": "[TALK 未来戦士]来たわね…\n最新の科学の力、思い知らせてあげる!",
+    "en": "[TALK Future Soldier]So you're here...\nI'll show you the power of cutting-edge\nscience!",
+    "files": [
+      "pkdata/script/sub_mission/submission62.kpd::submission62/st10_s008.lbn"
+    ]
+  },
+  {
+    "id": 3104,
+    "jp": "[TALK 未来戦士]あたしたちの科学力が負けるなんて…!\n認めないわ!",
+    "en": "[TALK Future Soldier]Our scientific superiority lost...?!\nI refuse to accept this!",
+    "files": [
+      "pkdata/script/sub_mission/submission62.kpd::submission62/st10_s008.lbn"
+    ]
+  },
+  {
+    "id": 3105,
+    "jp": "[TALK 未来戦士]我々の崇高な目的のため\n邪魔をするなら容赦しないわ!",
+    "en": "[TALK Future Soldier]For our noble cause, I will show no\nmercy to anyone who gets in our way!",
+    "files": [
+      "pkdata/script/sub_mission/submission63.kpd::submission63/st10_s011.lbn"
+    ]
+  },
+  {
+    "id": 3106,
+    "jp": "[TALK 未来戦士]うわあぁぁん!\nコスプレだって馬鹿にするやつを見返してやるために\nがんばってきたのにぃっ!!!",
+    "en": "[TALK Future Soldier]Waaaaah!\nI worked so hard to prove everyone\nwrong who laughed and called this\ncosplay!!!",
+    "files": [
+      "pkdata/script/sub_mission/submission63.kpd::submission63/st10_s011.lbn"
+    ]
+  },
+  {
+    "id": 3107,
+    "jp": "[TALK 占い師][COL SYS_NAM]パワーストーン[COL SYS_DEF]…。\n美しく、神秘のチカラを秘めたその石は\nあたくしのチカラを強めてくれる…。",
+    "en": "[TALK Fortune Teller][COL SYS_NAM]Power Stones[COL SYS_DEF]...\nThose gorgeous stones brimming with\nmystic energy will amplify my power...",
+    "files": [
+      "pkdata/script/sub_mission/submission64.kpd::submission64/st10_s000.lbn"
+    ]
+  },
+  {
+    "id": 3108,
+    "jp": "[TALK 占い師]貴方に頼めば、望むものが手に入ると\n星が告げている…。\nさあ、[COL SYS_NAM]パワーストーン[COL SYS_DEF]を2つ探してきて!",
+    "en": "[TALK Fortune Teller]The stars foretell that if I ask you,\nI will obtain what I desire...\nNow, go find me 2 [COL SYS_NAM]Power Stones[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/sub_mission/submission64.kpd::submission64/st10_s000.lbn"
+    ]
+  },
+  {
+    "id": 3109,
+    "jp": "[COL SYS_NAM]パワーストーン[COL SYS_DEF]を1つ手に入れた!",
+    "en": "Obtained 1 [COL SYS_NAM]Power Stone[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/sub_mission/submission64.kpd::submission64/st10_s013.lbn",
+      "pkdata/script/sub_mission/submission64.kpd::submission64/st10_s015.lbn"
+    ]
+  },
+  {
+    "id": 3110,
+    "jp": "[TALK 未来戦士ボス]追ってくるなー!",
+    "en": "[TALK Future Soldier Boss]Stop chasing me!",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 3111,
+    "jp": "[TALK 未来戦士隊員]今度は[COL SYS_NAM]ネガクライ城[COL SYS_DEF]の方へ走って行ったぞ。\n頼む、追ってくれ。",
+    "en": "[TALK Future Trooper]This time she ran off toward\n[COL SYS_NAM]Negacrai Castle[COL SYS_DEF]. Please go after her.",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 3112,
+    "jp": "[TALK 未来戦士ボス]くっ…、しつこいな…!\n絶対逃げきってみせる…!",
+    "en": "[TALK Future Soldier Boss]Ngh... How persistent...!\nI'm definitely going to get away...!",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st05_s005.lbn"
+    ]
+  },
+  {
+    "id": 3113,
+    "jp": "[TALK 未来戦士ボス]まさかこんな所まで追ってくるなんて…\nもしかして暇なの?",
+    "en": "[TALK Future Soldier Boss]Chasing me all the way out here...\nDo you have nothing better to do?",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 3114,
+    "jp": "[TALK 未来戦士ボス]………。",
+    "en": "[TALK Future Soldier Boss].........",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 3115,
+    "jp": "[TALK 未来戦士ボス]…けど、何かスッキリしたわ。\n久々に全力で走りまわったからかしらね?",
+    "en": "[TALK Future Soldier Boss]...Actually, I feel weirdly refreshed.\nMaybe it's from running all out for\nthe first time in a while?",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 3116,
+    "jp": "[TALK 未来戦士ボス]部下のところに戻ることにするわ。\nいつまでもうじうじしてたら、示しがつかないもの。",
+    "en": "[TALK Future Soldier Boss]I'll go back to my squad.\nI can't set a bad example by sulking\nforever.",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 3117,
+    "jp": "[TALK 未来戦士ボス]これからはもっと全力で\n最新の科学技術を世の中に広め、\n我々の力を思い知らせてやるわ!",
+    "en": "[TALK Future Soldier Boss]From now on, I'll push even harder to\nspread cutting-edge science to the\nworld and show them our true power!",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 3118,
+    "jp": "[TALK 未来戦士ボス]迷惑かけたわね。",
+    "en": "[TALK Future Soldier Boss]Sorry for the trouble.",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st09_s012.lbn"
+    ]
+  },
+  {
+    "id": 3119,
+    "jp": "[TALK 未来戦士隊員]この前あんたらに負けたせいで\nボスがすねて引きこもっちゃってんのよ。",
+    "en": "[TALK Future Trooper]Ever since she lost to you guys,\nthe boss has been sulking and locked\nherself away.",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st10_s000.lbn"
+    ]
+  },
+  {
+    "id": 3120,
+    "jp": "[TALK　未来戦士隊員]あんたたち、責任もって\nボスを立ち直らせてきなさいよ。",
+    "en": "[TALK Future Trooper]You're the ones who caused this,\nso take responsibility and get the\nboss back on her feet!",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st10_s000.lbn"
+    ]
+  },
+  {
+    "id": 3121,
+    "jp": "[TALK 未来戦士隊員]ボスは[COL SYS_NAM]神殿[COL SYS_DEF]の方へ走って行ったわ。\nあんたたちのせいなんだからさっさと追いかけてよ!\nあたしたちも後で追うわ!",
+    "en": "[TALK Future Trooper]The boss ran off toward the [COL SYS_NAM]Temple[COL SYS_DEF]!\nIt's your fault, so hurry up and chase\nher! We'll catch up right behind you!",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st10_s000.lbn"
+    ]
+  },
+  {
+    "id": 3122,
+    "jp": "[TALK 未来戦士隊員]ボスはまっすぐ突き当りの部屋にいる\nもう私たちではどうにもできないんだ。\n頼んだぞ。",
+    "en": "[TALK Future Trooper]The boss is in the room straight down\nat the end. We can't get through to\nher anymore. Please help us.",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st10_s000.lbn"
+    ]
+  },
+  {
+    "id": 3123,
+    "jp": "[TALK 未来戦士隊員]貴様ら、ボスに何を言った!?\n急に走り去って行ったぞ。",
+    "en": "[TALK Future Trooper]What did you say to the boss?!\nShe suddenly bolted out of here!",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st10_s000.lbn"
+    ]
+  },
+  {
+    "id": 3124,
+    "jp": "[TALK 未来戦士ボス]な…!　なぜここに…!",
+    "en": "[TALK Future Soldier Boss]Wh-What?! Why are you here...!",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st10_s005.lbn"
+    ]
+  },
+  {
+    "id": 3125,
+    "jp": "[TALK 未来戦士ボス]あいつらに言われてきたのね…",
+    "en": "[TALK Future Soldier Boss]They sent you after me, didn't they...",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st10_s005.lbn"
+    ]
+  },
+  {
+    "id": 3126,
+    "jp": "[TALK 未来戦士ボス]だけど!\n私は誰の言葉にも耳を貸さないわ!",
+    "en": "[TALK Future Soldier Boss]Well, too bad!\nI'm not listening to a single word\nfrom anyone!",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st10_s005.lbn"
+    ]
+  },
+  {
+    "id": 3127,
+    "jp": "[TALK 未来戦士ボス]これからは、誰の目に留まることもなく\nひっそりと一人で生きていくって決めたんだから、",
+    "en": "[TALK Future Soldier Boss]I've decided to live out my days\nquietly all by myself where nobody\ncan see me,",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st10_s005.lbn"
+    ]
+  },
+  {
+    "id": 3128,
+    "jp": "[TALK 未来戦士ボス]邪魔しないで!",
+    "en": "[TALK Future Soldier Boss]so leave me alone!",
+    "files": [
+      "pkdata/script/sub_mission/submission65.kpd::submission65/st10_s005.lbn"
+    ]
+  },
+  {
+    "id": 3129,
+    "jp": "[TALK マネキン]我々、マネキン軍団と勝負しろ!",
+    "en": "[TALK Mannequin]Face us, the Mannequin Corps!",
+    "files": [
+      "pkdata/script/sub_mission/submission66.kpd::submission66/st10_s005.lbn"
+    ]
+  },
+  {
+    "id": 3130,
+    "jp": "[TALK マネキン]キヒヒ…。次はオレだ!",
+    "en": "[TALK Mannequin]Kihihi... I'm up next!",
+    "files": [
+      "pkdata/script/sub_mission/submission66.kpd::submission66/st10_s005.lbn"
+    ]
+  },
+  {
+    "id": 3131,
+    "jp": "[TALK マネキン]グフフ…。まだまだ…!!",
+    "en": "[TALK Mannequin]Gufufu... We're not done yet!!",
+    "files": [
+      "pkdata/script/sub_mission/submission66.kpd::submission66/st10_s005.lbn"
+    ]
+  },
+  {
+    "id": 3132,
+    "jp": "[TALK マネキン]やるねー。だけど、まだまだいるぜ!!!",
+    "en": "[TALK Mannequin]Not bad! Plenty more where that came\nfrom, though!!!",
+    "files": [
+      "pkdata/script/sub_mission/submission66.kpd::submission66/st10_s005.lbn"
+    ]
+  },
+  {
+    "id": 3133,
+    "jp": "[TALK マネキン]もうそろそろ、バテテきたんじゃないか?",
+    "en": "[TALK Mannequin]Starting to run out of steam yet?",
+    "files": [
+      "pkdata/script/sub_mission/submission66.kpd::submission66/st10_s005.lbn"
+    ]
+  },
+  {
+    "id": 3134,
+    "jp": "[TALK マネキン]キャッハー!!",
+    "en": "[TALK Mannequin]Kyahaha!!",
+    "files": [
+      "pkdata/script/sub_mission/submission66.kpd::submission66/st10_s005.lbn"
+    ]
+  },
+  {
+    "id": 3135,
+    "jp": "[TALK マネキン]なかなかしぶとい…!!\nだけど、これで終わりだ!!",
+    "en": "[TALK Mannequin]Pretty stubborn...!!\nBut this is the end!!",
+    "files": [
+      "pkdata/script/sub_mission/submission66.kpd::submission66/st10_s005.lbn"
+    ]
+  },
+  {
+    "id": 3136,
+    "jp": "[TALK マネキン]最後は我々だ。\n連続した戦いで、疲労はピークだろう。\nこの勝負もらった!!",
+    "en": "[TALK Mannequin]We're the last ones.\nYou must be exhausted from fighting\nnonstop. This win is ours!!",
+    "files": [
+      "pkdata/script/sub_mission/submission66.kpd::submission66/st10_s005.lbn"
+    ]
+  },
+  {
+    "id": 3137,
+    "jp": "[TALK マネキン]なんと…これだけの数と戦い、\n勝つとは…。すごい…。",
+    "en": "[TALK Mannequin]No way... Fighting so many of us and\nstill winning... Incredible...",
+    "files": [
+      "pkdata/script/sub_mission/submission66.kpd::submission66/st10_s005.lbn"
+    ]
+  },
+  {
+    "id": 3138,
+    "jp": "[TALK マネキン]我々の完敗だ。",
+    "en": "[TALK Mannequin]You've beaten us fair and square.",
+    "files": [
+      "pkdata/script/sub_mission/submission66.kpd::submission66/st10_s005.lbn"
+    ]
+  }
+]

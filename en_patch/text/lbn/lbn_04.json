@@ -1,0 +1,1602 @@
+[
+  {
+    "id": 800,
+    "jp": "[TALK セイバー]しかし、食べさせてもらうだけでは\n申し訳がありませんね。\n私たちも何か作らなければ。",
+    "en": "[TALK Saber]However, it would be rude of us\nto merely eat without contributing.\nWe ought to make something as well.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 801,
+    "jp": "[TALK セイバー]美味しいものを。",
+    "en": "[TALK Saber]Something delicious.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 802,
+    "jp": "[TALK 紅莉栖]食べ物限定なのね。",
+    "en": "[TALK Kurisu]So it really IS strictly food for you.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 803,
+    "jp": "[TALK セイバー]大きなケーキなどどうでしょう?\nみんな喜ぶと思います。",
+    "en": "[TALK Saber]How about a giant cake?\nI'm sure everyone would be delighted.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 804,
+    "jp": "[TALK 紅莉栖]大きなケーキか……。\nなんだか面白そうね。",
+    "en": "[TALK Kurisu]A giant cake, huh...\nThat actually sounds kind of fun.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 805,
+    "jp": "[TALK セイバー]え!?\nその……、[COL SYS_CHR]紅莉栖[COL SYS_DEF]は作れるのですか?\nケーキを……?",
+    "en": "[TALK Saber]Oh!?\nWait... [COL SYS_CHR]Kurisu[COL SYS_DEF], can you make\na cake...?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 806,
+    "jp": "[TALK 紅莉栖]失礼ね!　作れるわよ!\n作ったことないけど!",
+    "en": "[TALK Kurisu]How rude! Of course I can!\nEven though I've never made one before!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 807,
+    "jp": "[TALK 紅莉栖]作り方さえわかれば、アレンジだって\nできると思うわ!",
+    "en": "[TALK Kurisu]Once I know the recipe, I'm sure I can\neven put my own creative spin on it!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 808,
+    "jp": "[TALK セイバー]最初からアレンジするつもりなのですね。\nわかりました。\nここは、ケーキ作りが上手そうな人を探しましょう!",
+    "en": "[TALK Saber]Planning to improvise from the very start, I see.\nUnderstood.\nIn that case, let's find someone who looks good at baking!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 809,
+    "jp": "[TALK 紅莉栖]上手そうなって、イメージ?",
+    "en": "[TALK Kurisu]\"Looks good at baking\"? You're just going by vibes?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 810,
+    "jp": "[TALK セイバー]そうと決まれば、善は急げです。\n行きましょう、[COL SYS_CHR]紅莉栖[COL SYS_DEF]!",
+    "en": "[TALK Saber]Once decided, there's no time to waste.\nLet's go, [COL SYS_CHR]Kurisu[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 811,
+    "jp": "[TALK 紅莉栖]あ、はい……。",
+    "en": "[TALK Kurisu]Uh, sure...",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 812,
+    "jp": "[TALK セイバー][COL SYS_CHR]朝比奈みくる[COL SYS_DEF]!\n貴方、ケーキ作りが上手そうですね!",
+    "en": "[TALK Saber][COL SYS_CHR]Mikuru Asahina[COL SYS_DEF]!\nYou look like you're great at baking cakes!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 813,
+    "jp": "[TALK みくる]ふえぇ～!　な、なんですか!?\nケーキ!?　ええっ!?",
+    "en": "[TALK Mikuru]Fueeh~! Wh-What is it!?\nA cake!? Whaaat!?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 814,
+    "jp": "[TALK 紅莉栖]まあ、なんとなくケーキが作れそうな\n格好はしてるけど……。\n実際のところ、どうなの?",
+    "en": "[TALK Kurisu]Well, you do kind of dress like someone\nwho can bake cakes...\nSo, how about it?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 815,
+    "jp": "[TALK みくる]ケーキですか……。\nあの、作ったことはありますけど、\n得意というほどでは……。",
+    "en": "[TALK Mikuru]A cake...\nUm, I've made them before, yes,\nbut I wouldn't say I'm great at it...",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 816,
+    "jp": "[TALK セイバー]いいですね。\n控えめなところとか。",
+    "en": "[TALK Saber]Wonderful.\nEven your modesty is charming.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 817,
+    "jp": "[TALK 紅莉栖]そこは料理に関係なくない?",
+    "en": "[TALK Kurisu]Does modesty have anything to do with cooking?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 818,
+    "jp": "[TALK セイバー]お願いです、[COL SYS_CHR]みくる[COL SYS_DEF]!\n私たちと一緒に、ケーキを作ってください!",
+    "en": "[TALK Saber]Please, [COL SYS_CHR]Mikuru[COL SYS_DEF]!\nMake a cake together with us!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 819,
+    "jp": "[TALK みくる]え……?　あ、はい……。\nいいですよ。",
+    "en": "[TALK Mikuru]Huh...? Oh, okay...\nI'd be happy to.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 820,
+    "jp": "[COL SYS_CHR]朝比奈みくる[COL SYS_DEF]が仲間になった!",
+    "en": "[COL SYS_CHR]Mikuru Asahina[COL SYS_DEF] joined the party!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 821,
+    "jp": "[TALK セイバー]ありがとう、[COL SYS_CHR]みくる[COL SYS_DEF]。\nでは、みんなで材料を探しに\n[COL SYS_NAM]ねんどろの森[COL SYS_DEF]へ行きましょう!",
+    "en": "[TALK Saber]Thank you, [COL SYS_CHR]Mikuru[COL SYS_DEF].\nNow then, let's all head to [COL SYS_NAM]Nendoro Forest[COL SYS_DEF]\nto gather ingredients!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 822,
+    "jp": "[TALK みくる]ふえ?\nそういうのもこれからだったんですね。",
+    "en": "[TALK Mikuru]Fueh?\nWe haven't even gathered the ingredients yet?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 823,
+    "jp": "[TALK 紅莉栖]ごめんね。\n思いつきで始まった企画なんで。\nとりあえず、楽しんで作りましょ。",
+    "en": "[TALK Kurisu]Sorry about that.\nThis whole project was a spur-of-the-moment idea.\nAnyway, let's have fun making it!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 824,
+    "jp": "[TALK みくる]は、はい。\nよろしくお願いします!",
+    "en": "[TALK Mikuru]Y-Yes!\nI'll do my best!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
+    ]
+  },
+  {
+    "id": 825,
+    "jp": "[TALK セイバー]というわけで、これからケーキに使う\n果物を集めようと思います。",
+    "en": "[TALK Saber]So then, we are now going to gather\nfruits to put on our cake.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 826,
+    "jp": "[TALK セイバー]皆さん、どんな果物がいいですか?\n私はもちろん[COL SYS_NAM]イチゴ[COL SYS_DEF]です。",
+    "en": "[TALK Saber]What fruits would you both like?\nFor me, it's [COL SYS_NAM]strawberries[COL SYS_DEF], of course.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 827,
+    "jp": "[TALK 紅莉栖]もちろんなんだ。",
+    "en": "[TALK Kurisu]\"Of course,\" huh.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 828,
+    "jp": "[TALK みくる]それでは、[COL SYS_NAM]メロン[COL SYS_DEF]なんていかがですか?\n豪華にみえると思うんですけど……?",
+    "en": "[TALK Mikuru]Then how about [COL SYS_NAM]melon[COL SYS_DEF]?\nI think it would make it look really fancy...?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 829,
+    "jp": "[TALK セイバー]いいですね。豪華っぽいですし。\nでは、採用で。",
+    "en": "[TALK Saber]Splendid. It does sound very luxurious.\nApproved!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 830,
+    "jp": "[TALK 紅莉栖]じゃあ[COL SYS_NAM]ナス[COL SYS_DEF]なんかどう?",
+    "en": "[TALK Kurisu]Then how about [COL SYS_NAM]eggplant[COL SYS_DEF]?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 831,
+    "jp": "[TALK セイバー&みくる][COL SYS_NAM]ナス[COL SYS_DEF]!?",
+    "en": "[TALK Saber & Mikuru][COL SYS_NAM]EGGPLANT[COL SYS_DEF]!?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 832,
+    "jp": "[TALK セイバー]ケーキに使う果物を選んでいるんですよ。\nそれがどうして[COL SYS_NAM]ナス[COL SYS_DEF]になるんですか!?",
+    "en": "[TALK Saber]We are choosing FRUITS for a cake!\nHow on earth did you arrive at [COL SYS_NAM]eggplant[COL SYS_DEF]!?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 833,
+    "jp": "[TALK 紅莉栖]え?　果物ってフリじゃなかったの?\nあなたたちだって[COL SYS_NAM]イチゴ[COL SYS_DEF]や[COL SYS_NAM]メロン[COL SYS_DEF]なんて\n野菜を選んでいるじゃない!",
+    "en": "[TALK Kurisu]Wait, weren't we joking about \"fruits\"?\nYou two picked vegetables like\n[COL SYS_NAM]strawberries[COL SYS_DEF] and [COL SYS_NAM]melon[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 834,
+    "jp": "[TALK みくる][COL SYS_NAM]イチゴ[COL SYS_DEF]や[COL SYS_NAM]メロン[COL SYS_DEF]は野菜なんですか!?\n知らなかったです。",
+    "en": "[TALK Mikuru][COL SYS_NAM]Strawberries[COL SYS_DEF] and [COL SYS_NAM]melons[COL SYS_DEF] are vegetables!?\nI had no idea!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 835,
+    "jp": "[TALK 紅莉栖]草になるものは野菜ね。\n果物は木になるものだわ。",
+    "en": "[TALK Kurisu]Things that grow on herbaceous plants are vegetables.\nFruits grow on trees.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 836,
+    "jp": "[TALK みくる]へぇ～、そうなんですか。\n[COL SYS_CHR]紅莉栖[COL SYS_DEF]さんは物知りですね。",
+    "en": "[TALK Mikuru]Whoa, really?\nYou're so knowledgeable, [COL SYS_CHR]Kurisu[COL SYS_DEF]-san!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 837,
+    "jp": "[TALK セイバー]貴方が[COL SYS_NAM]ナス[COL SYS_DEF]を選んだ理由はわかりました。\nだからといってケーキに[COL SYS_NAM]ナス[COL SYS_DEF]を入れることは\nこの私が許しません!",
+    "en": "[TALK Saber]I understand your reasoning for picking [COL SYS_NAM]eggplant[COL SYS_DEF].\nEven so, I will NEVER allow [COL SYS_NAM]eggplant[COL SYS_DEF]\nto be put on our cake!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 838,
+    "jp": "[TALK 紅莉栖]そうなの?\n興味深い味になりそうだと思ったんだけど。",
+    "en": "[TALK Kurisu]Really?\nI thought it might make for an intriguing flavor.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 839,
+    "jp": "[TALK セイバー]興味深くする必要はありませんから、\nどうか、別の果物を選んでください。",
+    "en": "[TALK Saber]It does not need to be \"intriguing.\"\nPlease choose a different fruit.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 840,
+    "jp": "[TALK 紅莉栖]じゃあ、[COL SYS_NAM]ブルーベリー[COL SYS_DEF]で。\n[COL SYS_NAM]ナス[COL SYS_DEF]に色も似てるし。",
+    "en": "[TALK Kurisu]Fine, [COL SYS_NAM]blueberries[COL SYS_DEF] then.\nThey're a similar color to [COL SYS_NAM]eggplant[COL SYS_DEF], anyway.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 841,
+    "jp": "[TALK みくる]いいですね、[COL SYS_NAM]ブルーベリー[COL SYS_DEF]。",
+    "en": "[TALK Mikuru][COL SYS_NAM]Blueberries[COL SYS_DEF] sound lovely!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 842,
+    "jp": "[TALK セイバー][COL SYS_NAM]イチゴ[COL SYS_DEF]と[COL SYS_NAM]メロン[COL SYS_DEF]と[COL SYS_NAM]ブルーベリー[COL SYS_DEF]ですか。\n彩りも鮮やかで、美味しそうですね……!\nでは、さっそく探しに行きましょう!",
+    "en": "[TALK Saber][COL SYS_NAM]Strawberries[COL SYS_DEF], [COL SYS_NAM]melon[COL SYS_DEF], and [COL SYS_NAM]blueberries[COL SYS_DEF].\nSo colorful and delicious-looking...!\nLet's go search for them right away!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 843,
+    "jp": "[TALK ???][COL SYS_NAM]イチゴ[COL SYS_DEF]と[COL SYS_NAM]メロン[COL SYS_DEF]と[COL SYS_NAM]ブルーベリー[COL SYS_DEF]かー。\nキャハッ、いいこと聞いちゃったー♪",
+    "en": "[TALK ???][COL SYS_NAM]Strawberries[COL SYS_DEF], [COL SYS_NAM]melon[COL SYS_DEF], and [COL SYS_NAM]blueberries[COL SYS_DEF], huh?\nKyaha! What a juicy piece of info~!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st06_s009.lbn"
+    ]
+  },
+  {
+    "id": 844,
+    "jp": "[TALK_R みくる]ふえぇ～!　なななな、なんですか、\nみなさん……?",
+    "en": "[TALK_R Mikuru]Fueeh~! Wh-Wh-Wh-What's going on,\neveryone...?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 845,
+    "jp": "[TALK_L アマゾネス]この森は立ち入り禁止です!\n今すぐ立ち去りなさい!",
+    "en": "[TALK_L Amazoness]This forest is off-limits!\nLeave at once!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 846,
+    "jp": "[TALK_R 紅莉栖]立ち入り禁止って……?\n一体どうして?",
+    "en": "[TALK_R Kurisu]Off-limits...?\nWhy?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 847,
+    "jp": "[TALK_L アマゾネス]あなたたちを困らせたいからです!",
+    "en": "[TALK_L Amazoness]Because we want to give you trouble!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 848,
+    "jp": "[TALK_R 紅莉栖]そんな理由なの!?",
+    "en": "[TALK_R Kurisu]THAT'S your reason!?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 849,
+    "jp": "[TALK_R みくる]そんな風にハッキリ言われてしまったら、\n返す言葉もありません……。\nふにゅう……",
+    "en": "[TALK_R Mikuru]When they say it that bluntly,\nI don't even know how to respond...\nFunyuu...",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 850,
+    "jp": "[TALK_R セイバー]かといって、このまま引き下がるつもりも\nありません!",
+    "en": "[TALK_R Saber]Even so, we have no intention of\nbacking down now!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 851,
+    "jp": "[TALK_R セイバー]私たちは、ケーキを作らなければ\nならないのですから!!!",
+    "en": "[TALK_R Saber]For we MUST bake our cake!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 852,
+    "jp": "[TALK_L アマゾネス]ならば、チカラずくで排除するのみ!",
+    "en": "[TALK_L Amazoness]Then we shall remove you by force!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 853,
+    "jp": "[TALK_R 紅莉栖]ちょ、待ちなさいよ!\nとりあえず落ち着きましょう!",
+    "en": "[TALK_R Kurisu]H-Hey, wait a second!\nLet's all calm down first!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 854,
+    "jp": "[TALK_R セイバー]仕方ありませんね。\n受けて立ちます!",
+    "en": "[TALK_R Saber]Very well.\nI accept your challenge!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 855,
+    "jp": "[TALK_R みくる]ふえ～!　[COL SYS_CHR]セイバー[COL SYS_DEF]さんもやる気です～。",
+    "en": "[TALK_R Mikuru]Fueh~! Even [COL SYS_CHR]Saber[COL SYS_DEF]-san is fired up~!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 856,
+    "jp": "[TALK_R セイバー]進む道を曲げることなど、できません!\nケーキのためにも!!!",
+    "en": "[TALK_R Saber]I cannot stray from the path before me!\nEspecially not for the sake of cake!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 857,
+    "jp": "[TALK_L アマゾネス]あいたたた……って、あれ?\nこんなところで、何をしていたんだっけ?",
+    "en": "[TALK_L Amazoness]Owwwww... Wait, huh?\nWhat was I doing out here?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 858,
+    "jp": "[TALK_R セイバー]これでわかりましたか?",
+    "en": "[TALK_R Saber]Do you understand now?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 859,
+    "jp": "[TALK_R セイバー]この世界の平和のために立ち上がった\n私たちを止めることなど\n貴方たちにはできないということが!",
+    "en": "[TALK_R Saber]You cannot stop us, who have risen\nfor the sake of world peace!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 860,
+    "jp": "[TALK_L アマゾネス]え!?\nあの……?\n何のことですか……?",
+    "en": "[TALK_L Amazoness]Huh!?\nUm...?\nWhat are you talking about...?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 861,
+    "jp": "[TALK_R セイバー]わかったら、貴方たちこそ、\n今すぐ立ち去りなさい!",
+    "en": "[TALK_R Saber]If you understand, then YOU should\nleave this place at once!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 862,
+    "jp": "[TALK_L アマゾネス]は、はい～っ!",
+    "en": "[TALK_L Amazoness]Y-Yes, ma'am!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 863,
+    "jp": "[TALK_L みくる]えっとぉ……。\nすこし聞いてもいいでしょうか?\nわたしたちって、世界の平和のために\n立ち上がっていたんですか?",
+    "en": "[TALK_L Mikuru]Um...\nMay I ask a quick question?\nDid we rise up for the sake of\nworld peace?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 864,
+    "jp": "[TALK_L 紅莉栖]拡大解釈すれば、そうとれないことも\nないわね。",
+    "en": "[TALK_L Kurisu]If you stretch the interpretation enough,\nI suppose you could look at it that way.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 865,
+    "jp": "[TALK_L 紅莉栖]しかし、なんだったのかしら、今の?\n私たちを困らせるために\n立ち入り禁止にしたって言ってたけど……",
+    "en": "[TALK_L Kurisu]Still, what was that just now?\nThey said they closed off the forest\njust to give us trouble...",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 866,
+    "jp": "[TALK_R セイバー]私たちにケーキを作られては困る人たちが\nいる、ということでしょうか?",
+    "en": "[TALK_R Saber]Could there be people who don't want\nus to bake our cake?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 867,
+    "jp": "[TALK_L みくる]そんな人、いるんでしょうか?\n見当もつかないですぅ……",
+    "en": "[TALK_L Mikuru]Would anyone really feel that way?\nI can't imagine why...",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 868,
+    "jp": "[TALK_L 紅莉栖]そうね。考え難い話だわ……。\n何か思いもつかないことが起きているのかも\nしれない……",
+    "en": "[TALK_L Kurisu]Yeah, that's hard to believe...\nSomething completely unexpected might\nbe going on here...",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 869,
+    "jp": "[TALK_L 紅莉栖]もしかして、笑顔のチカラの減少と\n何か関係あるのかも……?",
+    "en": "[TALK_L Kurisu]Could this somehow be connected to\nthe weakening power of smiles...?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 870,
+    "jp": "[TALK_R セイバー]私たちを困らせたいのであれば、\nこの先でも妨害をしてくるに\n違いありません。",
+    "en": "[TALK_R Saber]If their goal is to trouble us,\nthey will surely try to interfere\nfurther ahead as well.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 871,
+    "jp": "[TALK_R セイバー]ならばこそ、進むべきです。\n彼女たちの真意を確かめるためにも。\nそれに―――",
+    "en": "[TALK_R Saber]All the more reason to press on--\nto uncover their true intentions.\nAnd besides---",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 872,
+    "jp": "[TALK_L 紅莉栖]ケーキを作るためにも、でしょ。",
+    "en": "[TALK_L Kurisu]To bake our cake, right?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 873,
+    "jp": "[TALK_R セイバー]そのとおりです。\n行きましょう、[COL SYS_CHR]紅莉栖[COL SYS_DEF]、[COL SYS_CHR]みくる[COL SYS_DEF]!",
+    "en": "[TALK_R Saber]Precisely.\nLet us go, [COL SYS_CHR]Kurisu[COL SYS_DEF], [COL SYS_CHR]Mikuru[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 874,
+    "jp": "[TALK_L 紅莉栖]仕方ないわね。",
+    "en": "[TALK_L Kurisu]Guess we have no choice.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 875,
+    "jp": "[TALK_L みくる]わ、わかりましたぁ!",
+    "en": "[TALK_L Mikuru]O-Okay!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 876,
+    "jp": "[TALK みくる]あれ?\nみなさんが集まって……。\nいったい何をしているんでしょう?",
+    "en": "[TALK Mikuru]Huh?\nEveryone's gathered over there...\nWhat could they be doing?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 877,
+    "jp": "[TALK 紅莉栖]嫌な予感しかしないけど、\n見に行ってみましょうか。",
+    "en": "[TALK Kurisu]I've got nothing but a bad feeling about this,\nbut let's go check it out.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 878,
+    "jp": "[TALK セイバー]やりました!\nついに念願の[COL SYS_NAM]イチゴ[COL SYS_DEF]を手に入れましたよ!\nああ、なんという美しい輝き!",
+    "en": "[TALK Saber]We did it!\nAt last, we obtained the coveted [COL SYS_NAM]strawberries[COL SYS_DEF]!\nOh, what a glorious sheen!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 879,
+    "jp": "[TALK みくる]わぁ、とても美味しそう!\nよかったですね、[COL SYS_CHR]セイバー[COL SYS_DEF]さん。",
+    "en": "[TALK Mikuru]Whoa, they look so delicious!\nI'm so glad, [COL SYS_CHR]Saber[COL SYS_DEF]-san.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 880,
+    "jp": "[TALK 紅莉栖]じゃあ、森の奥の[COL SYS_NAM]聖樹[COL SYS_DEF]を目指しましょう!",
+    "en": "[TALK Kurisu]Alright, let's head for the [COL SYS_NAM]Sacred Tree[COL SYS_DEF] deep in the forest!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn"
+    ]
+  },
+  {
+    "id": 881,
+    "jp": "[TALK 森の住人][COL SYS_NAM]果物[COL SYS_DEF]?　ここにはなってないよー。\nたしか…北の池の辺りで[COL SYS_NAM]メロン[COL SYS_DEF]を見た気がするなー。",
+    "en": "[TALK Forest Dweller][COL SYS_NAM]Fruit[COL SYS_DEF]? None growing around here!\nHmm... I think I saw some [COL SYS_NAM]melons[COL SYS_DEF] near the northern pond, though.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 882,
+    "jp": "[TALK セイバー]見つけましたよ、[COL SYS_CHR]紅莉栖[COL SYS_DEF]!\n[COL SYS_NAM]ブルーベリー[COL SYS_DEF]です!\nよかったですね!",
+    "en": "[TALK Saber]We found them, [COL SYS_CHR]Kurisu[COL SYS_DEF]!\n[COL SYS_NAM]Blueberries[COL SYS_DEF]!\nHow wonderful!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn"
+    ]
+  },
+  {
+    "id": 883,
+    "jp": "[TALK 紅莉栖]え?\nあ、ええ、嬉しいわ。",
+    "en": "[TALK Kurisu]Huh?\nOh, yeah, I'm thrilled.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn"
+    ]
+  },
+  {
+    "id": 884,
+    "jp": "ちなみに、ねんどろわーるどでは、\n果物は結構適当になっているのだ!",
+    "en": "By the way, in Nendoro World,\nfruits grow pretty much wherever they feel like it!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn"
+    ]
+  },
+  {
+    "id": 885,
+    "jp": "[TALK みくる]それでは、さっそく集めましょうね!",
+    "en": "[TALK Mikuru]Let's start picking them right away!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn"
+    ]
+  },
+  {
+    "id": 886,
+    "jp": "[TALK アマゾネス]その木に近づかないでください!",
+    "en": "[TALK Amazoness]Stay away from that tree!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn"
+    ]
+  },
+  {
+    "id": 887,
+    "jp": "[TALK セイバー]まずは[COL SYS_NAM]ブルーベリー[COL SYS_DEF]を入手しました!\nよかったですね、[COL SYS_CHR]紅莉栖[COL SYS_DEF]!",
+    "en": "[TALK Saber]First, we got the [COL SYS_NAM]blueberries[COL SYS_DEF]!\nGood for you, [COL SYS_CHR]Kurisu[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn"
+    ]
+  },
+  {
+    "id": 888,
+    "jp": "[TALK 紅莉栖]え?　ええ……。\nサンクス。",
+    "en": "[TALK Kurisu]Huh? Yeah...\nThanks.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn"
+    ]
+  },
+  {
+    "id": 889,
+    "jp": "[TALK みくる]後は[COL SYS_NAM]イチゴ[COL SYS_DEF]と[COL SYS_NAM]メロン[COL SYS_DEF]ですね。\nみなさん頑張って探しましょうね。",
+    "en": "[TALK Mikuru]All that's left are [COL SYS_NAM]strawberries[COL SYS_DEF] and [COL SYS_NAM]melon[COL SYS_DEF].\nLet's do our best to find them!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn"
+    ]
+  },
+  {
+    "id": 890,
+    "jp": "[TALK セイバー]ああっ!　見つけましたよ、[COL SYS_CHR]みくる[COL SYS_DEF]!\n[COL SYS_NAM]メロン[COL SYS_DEF]です!　ほら!",
+    "en": "[TALK Saber]Aha! We found it, [COL SYS_CHR]Mikuru[COL SYS_DEF]!\nLook, a [COL SYS_NAM]melon[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 891,
+    "jp": "[TALK みくる]あっ、本当ですね。\n美味しそう～。",
+    "en": "[TALK Mikuru]Oh, you're right!\nIt looks so yummy~!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 892,
+    "jp": "[TALK 紅莉栖]でも、多分、このまま収穫は\nさせてもらえないのよね……?",
+    "en": "[TALK Kurisu]Though I doubt they're just going to\nlet us harvest it peacefully, right...?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 893,
+    "jp": "[TALK アマゾネス]あなたたち!\n今すぐここから立ち去りなさい!",
+    "en": "[TALK Amazoness]You lot!\nLeave this place immediately!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 894,
+    "jp": "[TALK セイバー][COL SYS_NAM]メロン[COL SYS_DEF]ですよ、[COL SYS_CHR]みくる[COL SYS_DEF]。\nよかったですね!",
+    "en": "[TALK Saber]Here's your [COL SYS_NAM]melon[COL SYS_DEF], [COL SYS_CHR]Mikuru[COL SYS_DEF].\nHow wonderful!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 895,
+    "jp": "[TALK みくる]はい!\nありがとうございます、[COL SYS_CHR]セイバー[COL SYS_DEF]さん。",
+    "en": "[TALK Mikuru]Yes!\nThank you so much, [COL SYS_CHR]Saber[COL SYS_DEF]-san!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 896,
+    "jp": "[TALK 紅莉栖]残すは[COL SYS_NAM]イチゴ[COL SYS_DEF]ね。\n探しながら先に進みましょう。",
+    "en": "[TALK Kurisu]Only [COL SYS_NAM]strawberries[COL SYS_DEF] left now.\nLet's keep moving while we look for them.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn"
+    ]
+  },
+  {
+    "id": 897,
+    "jp": "[TALK 森の住人][COL SYS_NAM]ブルーベリー[COL SYS_DEF]が収穫時だよっ!\nここの道を行った所に[COL SYS_NAM]ブルーベリー[COL SYS_DEF]の木があるよー。",
+    "en": "[TALK Forest Dweller][COL SYS_NAM]Blueberries[COL SYS_DEF] are in season!\nThere's a [COL SYS_NAM]blueberry[COL SYS_DEF] tree right down this path!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s008.lbn"
+    ]
+  },
+  {
+    "id": 898,
+    "jp": "[TALK_R セイバー]出ましたね……!\nまた私たちの邪魔をするんですか!",
+    "en": "[TALK_R Saber]There you are...!\nHere to get in our way again?!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 899,
+    "jp": "[TALK_R 紅莉栖]一応聞くけど、\nどうして近づいちゃダメなの?",
+    "en": "[TALK_R Kurisu]Just to ask, why aren't we allowed\nto go near that tree?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 900,
+    "jp": "[TALK_L アマゾネス]その木は、\nわたしたちの木だからです!",
+    "en": "[TALK_L Amazoness]Because that tree\nbelongs to US!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 901,
+    "jp": "[TALK_R みくる]そ、そうだったんですか?",
+    "en": "[TALK_R Mikuru]O-Oh, it does?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 902,
+    "jp": "[TALK_R 紅莉栖]…って、違うでしょ!\nここはみんなの森よ!\n誰かの木なんて1本もないわ!",
+    "en": "[TALK_R Kurisu]...No, it doesn't!\nThis forest belongs to everyone!\nNot a single tree here is yours!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 903,
+    "jp": "[TALK_L アマゾネス]とにかく、あなたたちに\n[COL SYS_NAM]ブルーベリー[COL SYS_DEF]は一粒たりとも渡しません!\nチカラずくでも!",
+    "en": "[TALK_L Amazoness]Either way, we won't hand over\na single [COL SYS_NAM]blueberry[COL SYS_DEF] to you!\nEven if we have to use force!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 904,
+    "jp": "[TALK_R 紅莉栖]もう理屈も何もないわね。",
+    "en": "[TALK_R Kurisu]No logic left at all, huh.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 905,
+    "jp": "[TALK_R セイバー]やはり、私たちを困らせたいだけの\nようですね……。\nでは、遠慮無く戦わせてもらいましょう!",
+    "en": "[TALK_R Saber]Clearly they simply wish to\ncause us trouble...\nThen we shall fight without holding back!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 906,
+    "jp": "[TALK_R みくる]ふぇぇ～、結局戦うことになるんですか!?",
+    "en": "[TALK_R Mikuru]Fueeh~, we have to fight after all!?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 907,
+    "jp": "[TALK_R 紅莉栖]さあ、聞かせてもらうわよ。\nどうして私たちを困らせようと\nしていたのか。",
+    "en": "[TALK_R Kurisu]Now start talking.\nWhy were you trying to\ngive us trouble?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 908,
+    "jp": "[TALK_L アマゾネス]困らせる?　わたしたちが……?\nそんなことしないよ……",
+    "en": "[TALK_L Amazoness]Give you trouble? Us...?\nWe'd never do that...",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 909,
+    "jp": "[TALK_R セイバー]しない?\nさっきまで[COL SYS_NAM]ブルーベリー[COL SYS_DEF]の収穫を\n邪魔しようとしていたではないですか!",
+    "en": "[TALK_R Saber]Never?\nJust moments ago you tried to stop us\nfrom picking [COL SYS_NAM]blueberries[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 910,
+    "jp": "[TALK_L アマゾネス][COL SYS_NAM]ブルーベリー[COL SYS_DEF]?\nそういえば、[COL SYS_NAM]ブルーベリー[COL SYS_DEF]を守れって\n言われたような……",
+    "en": "[TALK_L Amazoness][COL SYS_NAM]Blueberries[COL SYS_DEF]?\nCome to think of it, I feel like someone\ntold me to guard the [COL SYS_NAM]blueberries[COL SYS_DEF]...",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 911,
+    "jp": "[TALK_R みくる]そ、そんなこと、誰に言われたんでしょう?",
+    "en": "[TALK_R Mikuru]Wh-Who would tell you something like that?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 912,
+    "jp": "[TALK_L アマゾネス]えーっと……。\n知らない人。",
+    "en": "[TALK_L Amazoness]Um...\nSomeone I didn't know.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 913,
+    "jp": "[TALK_R セイバー]知らない人の言うことを聞いたのですか!?\n何故です!?",
+    "en": "[TALK_R Saber]You obeyed a complete stranger!?\nWhy!?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 914,
+    "jp": "[TALK_L アマゾネス]お、怒らないでよ!\nわたしだって、わからないんだから!\nもう、帰るね!",
+    "en": "[TALK_L Amazoness]D-Don't get mad at me!\nI don't even know why myself!\nI'm going home!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 915,
+    "jp": "[TALK_R みくる]あぁ、行っちゃいましたね。\n結局、よくわかりませんでした。はぁ。",
+    "en": "[TALK_R Mikuru]Aww, she ran off.\nWe still don't really understand what happened. Sigh.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 916,
+    "jp": "[TALK_L 紅莉栖]ええ。でも、\nあの子たち自身、自分が何をしていたか\nよくわかっていないようだってことが\nわかったわ。",
+    "en": "[TALK_L Kurisu]Yeah. Though we did learn that\nthose girls themselves don't seem to know\nwhat they were doing.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 917,
+    "jp": "[TALK_L 紅莉栖]そして、彼女たちに指示を出した人物がいる\nということも……",
+    "en": "[TALK_L Kurisu]And that there's someone out there\ngiving them orders...",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 918,
+    "jp": "[TALK_L セイバー]何者かは知りませんが、\nそのような者に負けるわけにはいきません。\n戦いましょう!\nそして、ケーキを完成させましょう!",
+    "en": "[TALK_L Saber]Whoever they are, we cannot lose\nto the likes of them.\nLet us fight!\nAnd finish our cake!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 919,
+    "jp": "[TALK_R みくる]大変なことになっているみたいですね……。\nえっと、それで……、\n[COL SYS_NAM]ブルーベリー[COL SYS_DEF]を集めるんですね?",
+    "en": "[TALK_R Mikuru]This is turning into something huge...\nUm, so...\nWe're picking the [COL SYS_NAM]blueberries[COL SYS_DEF] now, right?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn"
+    ]
+  },
+  {
+    "id": 920,
+    "jp": "[TALK_R 紅莉栖]やっぱり……。で、今度は何?\nここの[COL SYS_NAM]メロン[COL SYS_DEF]は自分たちのものだ!\nとでも主張する気?",
+    "en": "[TALK_R Kurisu]Knew it... So what is it this time?\nGonna claim the [COL SYS_NAM]melons[COL SYS_DEF] here\nbelong to you too?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 921,
+    "jp": "[TALK_L アマゾネス]この[COL SYS_NAM]メロン[COL SYS_DEF]は害虫に狙われています!\nわたしたちは、その害虫を\n駆除しなければならないのです!",
+    "en": "[TALK_L Amazoness]These [COL SYS_NAM]melons[COL SYS_DEF] are being targeted by pests!\nWe must exterminate those pests!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 922,
+    "jp": "[TALK_R みくる]そうだったんですか～。\nそれは大変ですね。",
+    "en": "[TALK_R Mikuru]Oh, really~?\nThat sounds tough.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 923,
+    "jp": "[TALK_R セイバー]害虫駆除なら私も手伝おう。\n大切な[COL SYS_NAM]メロン[COL SYS_DEF]を守るために!",
+    "en": "[TALK_R Saber]If it's pest control, I shall gladly help--\nto protect these precious [COL SYS_NAM]melons[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 924,
+    "jp": "[TALK_L アマゾネス]それは助かります…。\nでは、そこでおとなしくしていてください。",
+    "en": "[TALK_L Amazoness]How helpful...\nThen please stay right there and hold still.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 925,
+    "jp": "[TALK_R セイバー]おとなしく?\nそれでは害虫の退治はできませんが……",
+    "en": "[TALK_R Saber]Hold still?\nHow am I supposed to exterminate pests\nlike that...?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 926,
+    "jp": "[TALK_L アマゾネス]いいえ。\nそれで問題ありません!",
+    "en": "[TALK_L Amazoness]No, no.\nThat will be just fine!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 927,
+    "jp": "[TALK_R みくる]ふえぇっ!?\nどどどうして戦闘態勢になるんですかぁ!?",
+    "en": "[TALK_R Mikuru]Fueeeh!?\nWh-Wh-Why are they getting ready to fight!?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 928,
+    "jp": "[TALK_L アマゾネス]それは、[COL SYS_NAM]メロン[COL SYS_DEF]を狙う害虫が、\nあなたたちだからです!",
+    "en": "[TALK_L Amazoness]Because the pests targeting these [COL SYS_NAM]melons[COL SYS_DEF]\nare YOU!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 929,
+    "jp": "[TALK_R 紅莉栖]なっ!?\nそういうことだったの!?",
+    "en": "[TALK_R Kurisu]What!?\nSo THAT'S what you meant!?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 930,
+    "jp": "[TALK_L アマゾネス]そういうことです!\nなので、駆除させてもらいます!",
+    "en": "[TALK_L Amazoness]Exactly!\nNow hold still while we exterminate you!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 931,
+    "jp": "[TALK_R セイバー]そんな手伝いはできません!!!",
+    "en": "[TALK_R Saber]I refuse to help with THAT!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 932,
+    "jp": "[TALK_R セイバー]どうですか、貴方たち!\nまだ私たちを害虫扱いしますか?",
+    "en": "[TALK_R Saber]Well, what do you say now!?\nStill going to treat us like pests?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 933,
+    "jp": "[TALK_L アマゾネス]が、害虫!?\nそんなヒドイことしません!",
+    "en": "[TALK_L Amazoness]P-Pests!?\nWe would never do something so rude!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 934,
+    "jp": "[TALK_R みくる]ふえ～……。\nこの人たちも、自分が何をしていたのか\n覚えてないのかなぁ?",
+    "en": "[TALK_R Mikuru]Fueh~...\nI guess these girls don't remember\nwhat they were doing either?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 935,
+    "jp": "[TALK_R 紅莉栖]あなたたちも、知らない人に指示されたの?\n[COL SYS_NAM]メロン[COL SYS_DEF]にたかる害虫を駆除しろ、とか。",
+    "en": "[TALK_R Kurisu]Did a stranger give you orders too?\nLike telling you to exterminate pests\nafter the [COL SYS_NAM]melons[COL SYS_DEF]?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 936,
+    "jp": "[TALK_L アマゾネス]そういわれれば、そんな気も……。",
+    "en": "[TALK_L Amazoness]Now that you mention it, maybe...?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 937,
+    "jp": "[TALK_R セイバー]その人には、どこで会ったのですか?",
+    "en": "[TALK_R Saber]Where did you meet this person?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 938,
+    "jp": "[TALK_L アマゾネス]えーっと……。\nこの森の中だったような、\nそうじゃないような……",
+    "en": "[TALK_L Amazoness]Um...\nSomewhere in this forest, I think...\nOr maybe not...",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 939,
+    "jp": "[TALK_R 紅莉栖]もういいわ。\nとりあえず[COL SYS_NAM]メロン[COL SYS_DEF]を確保しましょう。",
+    "en": "[TALK_R Kurisu]Never mind.\nLet's just grab the [COL SYS_NAM]melon[COL SYS_DEF] for now.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn"
+    ]
+  },
+  {
+    "id": 940,
+    "jp": "[TALK_R セイバー]おや?\n甘くていい香りがしますね……。\nこれは、もしや……!",
+    "en": "[TALK_R Saber]Oh?\nWhat a sweet, delightful aroma...\nCould this be...!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 941,
+    "jp": "[TALK_R セイバー]み、見てください!　[COL SYS_NAM]イチゴ[COL SYS_DEF]です!\n彼女たちは[COL SYS_NAM]イチゴ[COL SYS_DEF]を食べてますよ!!!\n私たちもさっそくいただきましょう!!!",
+    "en": "[TALK_R Saber]L-Look! [COL SYS_NAM]Strawberries[COL SYS_DEF]!\nThey're eating [COL SYS_NAM]strawberries[COL SYS_DEF]!!!\nLet's dig in right away too!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 942,
+    "jp": "[TALK_R みくる]わたしたちは食べに来たんじゃなくて、\n収穫に来たんですよね……?",
+    "en": "[TALK_R Mikuru]Weren't we here to harvest them,\nnot eat them...?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 943,
+    "jp": "[TALK_R 紅莉栖]まあ、あんなに盛り上がってるんだし、\n少しくらい大目に見てあげましょうよ。",
+    "en": "[TALK_R Kurisu]Well, she's so excited about it,\nwe can let her have a little taste.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 944,
+    "jp": "[TALK_L アマゾネス]ダメです!\nあなたたちに[COL SYS_NAM]イチゴ[COL SYS_DEF]を食べさせるわけには\nいきません!!!",
+    "en": "[TALK_L Amazoness]No way!\nWe cannot let you eat\nthese [COL SYS_NAM]strawberries[COL SYS_DEF]!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 945,
+    "jp": "[TALK_R セイバー]何故ですか!?\nはっ!　まさか……。\n貴方たちも、私たちの妨害を……!",
+    "en": "[TALK_R Saber]Why not!?\nWait! Don't tell me...\nAre you trying to sabotage us too...!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 946,
+    "jp": "[TALK_L アマゾネス]何故ならわたしたちは、\nここになっている[COL SYS_NAM]イチゴ[COL SYS_DEF]を、\n全部食べなければならないからです!",
+    "en": "[TALK_L Amazoness]Because we have to eat\nALL of the [COL SYS_NAM]strawberries[COL SYS_DEF]\ngrowing right here!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 947,
+    "jp": "[TALK_R みくる]全部だなんてお腹を壊しちゃいますよ。\nわたしはやめたほうがいいと思います。",
+    "en": "[TALK_R Mikuru]All of them? You'll get a stomachache!\nI really think you should stop.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 948,
+    "jp": "[TALK_R 紅莉栖]その点に関しては、\n確かに[COL SYS_CHR]みくる[COL SYS_DEF]の言うとおりね。",
+    "en": "[TALK_R Kurisu]On that point,\n[COL SYS_CHR]Mikuru[COL SYS_DEF] is definitely right.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 949,
+    "jp": "[TALK_L アマゾネス]たとえお腹を壊してでも、\nわたしたちは食べなければダメなのです!\nあなたたちに、[COL SYS_NAM]イチゴ[COL SYS_DEF]を渡さないように!",
+    "en": "[TALK_L Amazoness]Even if we get stomachaches,\nwe MUST eat them all!\nSo that you can't have any [COL SYS_NAM]strawberries[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 950,
+    "jp": "[TALK_R セイバー]可哀想に……。\n自らを犠牲にしてまで[COL SYS_NAM]イチゴ[COL SYS_DEF]を食べろと\n命令されているのですね……。",
+    "en": "[TALK_R Saber]How pitiful...\nOrdered to eat [COL SYS_NAM]strawberries[COL SYS_DEF] even at\nthe cost of their own well-being...",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 951,
+    "jp": "[TALK_R セイバー]ならば、私たちが救い出してみせましょう。\n貴方たちと、[COL SYS_NAM]イチゴ[COL SYS_DEF]を!!!",
+    "en": "[TALK_R Saber]Then we shall rescue them!\nBoth them AND the [COL SYS_NAM]strawberries[COL SYS_DEF]!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 952,
+    "jp": "[TALK_R みくる]だ、大丈夫ですか、みなさん……?",
+    "en": "[TALK_R Mikuru]A-Are you all okay...?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 953,
+    "jp": "[TALK_L アマゾネス]うぅ……。\nなんだか、お腹が一杯かも……。\n気持ち悪い……。",
+    "en": "[TALK_L Amazoness]Ugh...\nI feel so stuffed...\nI'm gonna be sick...",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 954,
+    "jp": "[TALK_R 紅莉栖]あなたたちも知らない人に指示されたのね?\n[COL SYS_NAM]イチゴ[COL SYS_DEF]を食べろ、って。",
+    "en": "[TALK_R Kurisu]A stranger ordered you guys too, right?\nTold you to eat all the [COL SYS_NAM]strawberries[COL SYS_DEF]?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 955,
+    "jp": "[TALK_L アマゾネス]そういわれれば、そんな気が……。\nでも、うぷっ……!\nしばらく[COL SYS_NAM]イチゴ[COL SYS_DEF]は食べたくないわ……",
+    "en": "[TALK_L Amazoness]Now that you mention it, maybe...\nWait, urp...!\nI don't want to see another [COL SYS_NAM]strawberry[COL SYS_DEF] for a while...",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 956,
+    "jp": "[TALK_R セイバー]くっ……!\n罪のない彼女たちと[COL SYS_NAM]イチゴ[COL SYS_DEF]を酷い目に\nあわせるとは、なんという卑劣な人物だ!",
+    "en": "[TALK_R Saber]Guh...!\nPutting these innocent girls and the [COL SYS_NAM]strawberries[COL SYS_DEF]\nthrough such misery--what a despicable villain!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 957,
+    "jp": "[TALK_R セイバー]許してはおけません……!",
+    "en": "[TALK_R Saber]Unforgivable...!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 958,
+    "jp": "[TALK_L みくる]う～ん。結局誰なんでしょうか?",
+    "en": "[TALK_L Mikuru]Hmm... Who could be behind all this?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 959,
+    "jp": "[TALK_L みくる]でもでも!　[COL SYS_NAM]イチゴ[COL SYS_DEF]は手に入りそうですね?\nよかったぁ～。",
+    "en": "[TALK_L Mikuru]At least we can get the [COL SYS_NAM]strawberries[COL SYS_DEF] now, right?\nThank goodness~!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 960,
+    "jp": "[TALK_L 紅莉栖]ここまで来たら、その謎の人物の正体を\n突き止めないと、スッキリしないわね。",
+    "en": "[TALK_L Kurisu]Now that we've come this far,\nI won't be satisfied until we find out\nwho this mysterious culprit is.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 961,
+    "jp": "[TALK_R セイバー]私も同意見です。\n探しましょう、私たちを困らせようとした\n人物を!",
+    "en": "[TALK_R Saber]I agree completely.\nLet us track down the one who tried\nto cause us trouble!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 962,
+    "jp": "[TALK_L みくる]ふえ?　どうやって探すんですか?",
+    "en": "[TALK_L Mikuru]Fueh? How do we find them?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 963,
+    "jp": "[TALK_L 紅莉栖]私たちの妨害を企んでいるのなら、\nまだこの森にいる筈よ。\nだから、このまま先に進みましょう。",
+    "en": "[TALK_L Kurisu]If they're plotting to sabotage us,\nthey must still be in this forest.\nSo let's keep heading deeper in.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 964,
+    "jp": "[TALK_R セイバー]そういえば、この森の奥にある[COL SYS_NAM]聖樹[COL SYS_DEF]に\nお祈りをすると、とても美味しい果物が\nなると聞いたことがあります。",
+    "en": "[TALK_R Saber]Come to think of it, I heard that if you\npray at the [COL SYS_NAM]Sacred Tree[COL SYS_DEF] deep in this forest,\nit bears an extraordinarily delicious fruit.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 965,
+    "jp": "[TALK_R セイバー]ついでに、その果物も手に入れましょう!",
+    "en": "[TALK_R Saber]Let's get that fruit while we're at it!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 966,
+    "jp": "[TALK_L みくる]へぇ、それは珍しい果物ですね。\nわたしも見てみたい。",
+    "en": "[TALK_L Mikuru]Whoa, what a rare fruit!\nI'd love to see it too.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 967,
+    "jp": "[TALK_L 紅莉栖]じゃあ、とりあえず、\n[COL SYS_NAM]聖樹[COL SYS_DEF]を目指しましょうか。",
+    "en": "[TALK_L Kurisu]Then for now, let's head\nfor the [COL SYS_NAM]Sacred Tree[COL SYS_DEF].",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 968,
+    "jp": "[TALK_R セイバー]その前に、[COL SYS_NAM]イチゴ[COL SYS_DEF]を忘れないでくださいね!",
+    "en": "[TALK_R Saber]Don't forget the [COL SYS_NAM]strawberries[COL SYS_DEF] before we go!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn"
+    ]
+  },
+  {
+    "id": 969,
+    "jp": "[TALK 魔理沙]おっと!\n悪いけど、このキノコは譲れないぜ!",
+    "en": "[TALK Marisa]Whoa there!\nSorry, but I ain't giving up this mushroom!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 970,
+    "jp": "[TALK セイバー]いえ。\nキノコは集めていませんが。",
+    "en": "[TALK Saber]Er...\nWe aren't collecting mushrooms.",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 971,
+    "jp": "[TALK 魔理沙]なんだと!\nキノコをバカにするのか!",
+    "en": "[TALK Marisa]What did you say!?\nAre you dissing mushrooms!?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 972,
+    "jp": "[TALK 魔理沙]そいつは聞き捨てならないぜ。\n勝負してやる!",
+    "en": "[TALK Marisa]I can't let that slide!\nLet's settle this right now!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 973,
+    "jp": "[TALK みくる]ふえぇ!?\nそうなんですかぁ?",
+    "en": "[TALK Mikuru]Fueeh!?\nWait, really!?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 974,
+    "jp": "[TALK 魔理沙]なんだ、キノコをバカにするつもりは\nなかったのかよ。\nだったら最初から言ってくれよな。",
+    "en": "[TALK Marisa]Oh, so you weren't dissing mushrooms\nafter all?\nYou should've said so from the start!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 975,
+    "jp": "[TALK 紅莉栖]というか私たち、\n最初からキノコのことなんて\n何も言ってないわよね!?",
+    "en": "[TALK Kurisu]Wait, we didn't say a single word\nabout mushrooms from the start, did we!?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 976,
+    "jp": "[TALK 魔理沙]じゃあ遠慮無く、\nこのキノコはもらってくぜ。\nありがとな!",
+    "en": "[TALK Marisa]Then don't mind if I do--\nI'll be taking this mushroom!\nThanks!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 977,
+    "jp": "[TALK みくる]い、いえ。どういたしまして。",
+    "en": "[TALK Mikuru]N-No problem, you're welcome...",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 978,
+    "jp": "[TALK セイバー]あんな色のキノコ、\n食べられそうにないんですが、\n何に使うんでしょうか……?",
+    "en": "[TALK Saber]A mushroom that color doesn't look\nedible at all.\nWhat could she possibly use it for...?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s001.lbn"
+    ]
+  },
+  {
+    "id": 979,
+    "jp": "[TALK みくる]これが[COL SYS_NAM]聖樹[COL SYS_DEF]?　ですか。\nすご～い立派な木ですね～～～。",
+    "en": "[TALK Mikuru]Is this the [COL SYS_NAM]Sacred Tree[COL SYS_DEF]?\nWhoa, what a magnificent tree~~~!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 980,
+    "jp": "[TALK 紅莉栖]この木にお祈りすると、\n美味しい果物がなるっていうの?",
+    "en": "[TALK Kurisu]And praying to this tree is supposed\nto make delicious fruit grow?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 981,
+    "jp": "[TALK セイバー]そうらしいです。\nさあ、美味しい果物がなるように\nみんなで祈りましょう!",
+    "en": "[TALK Saber]So I've heard.\nCome, let us all pray for\ndelicious fruit to grow!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 982,
+    "jp": "[TALK ???]へー。\nこれが[COL SYS_NAM]聖樹[COL SYS_DEF]だったのねー。\nいっぱい木があるから、わかんなかったー。",
+    "en": "[TALK ???]Ooh!\nSo THIS is the [COL SYS_NAM]Sacred Tree[COL SYS_DEF]!\nThere are so many trees, I couldn't tell!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 983,
+    "jp": "[TALK ???]じゃあ、みんなであの木を\nヘシ折っちゃいましょうかー!",
+    "en": "[TALK ???]Okay, everyone! Let's snap\nthat tree right in half!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 984,
+    "jp": "[TALK 紅莉栖]いきなりな展開ね!\nあなた、何者なの?",
+    "en": "[TALK Kurisu]Well, that escalated fast!\nWho the heck are you?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 985,
+    "jp": "[TALK ???]言いたくありませーん!",
+    "en": "[TALK ???]Not telling~!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 986,
+    "jp": "[TALK セイバー]ふざけないでください!",
+    "en": "[TALK Saber]Stop this nonsense at once!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 987,
+    "jp": "[TALK セイバー]私たちは、私たちを困らせようとしている\n人物を探しているのです。\nもしや、それは貴方ですか!?",
+    "en": "[TALK Saber]We have been searching for the one\ntrying to cause us trouble.\nCould that be YOU!?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 988,
+    "jp": "[TALK ???]キャハハ!　怒った～!　面白～い!\nその木を折ったら、もっと怒るよね!\n楽しみ～!",
+    "en": "[TALK ???]Kyahaha! You're mad~! Hilarious~!\nBet you'll get even madder if I snap that tree!\nOoh, I can't wait~!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 989,
+    "jp": "[TALK みくる][COL SYS_NAM]聖樹[COL SYS_DEF]を折るなんて……!\nそんなヒドイことしちゃ絶対にダメですよ!",
+    "en": "[TALK Mikuru]Snapping the [COL SYS_NAM]Sacred Tree[COL SYS_DEF]...!\nYou can't do something that awful!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 990,
+    "jp": "[TALK ???]えー……。それじゃあー……。",
+    "en": "[TALK ???]Hmmm... Okay then...",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 991,
+    "jp": "[TALK ???]あなたたちを倒してから、\n折るところをじっくり見せてあげるね!",
+    "en": "[TALK ???]I'll beat you all up first,\nthen make you watch me snap it nice and slow!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 992,
+    "jp": "[TALK セイバー]人の話を聞かない方ですね。",
+    "en": "[TALK Saber]You really don't listen to people, do you?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 993,
+    "jp": "[TALK セイバー]では、私たちは貴方を倒して、\n[COL SYS_NAM]聖樹[COL SYS_DEF]を守るとしましょう!",
+    "en": "[TALK Saber]Then we shall defeat you\nand protect the [COL SYS_NAM]Sacred Tree[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 994,
+    "jp": "[COL SYS_CHR]セイバー[COL SYS_DEF]は[COL SYS_NAM]約束された勝利の剣[COL SYS_DEF]を覚えた!",
+    "en": "[COL SYS_CHR]Saber[COL SYS_DEF] learned [COL SYS_NAM]Excalibur[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 995,
+    "jp": "[TALK セイバー]これでわかりましたか!\n[COL SYS_NAM]聖樹[COL SYS_DEF]には指一本触れさせません!",
+    "en": "[TALK Saber]Do you understand now!?\nI won't let you lay a single finger on the [COL SYS_NAM]Sacred Tree[COL SYS_DEF]!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 996,
+    "jp": "[TALK ???]ふえーん!　負けちゃったー!\nつまんないー!!!",
+    "en": "[TALK ???]Waaah! I lost!\nNo fair, this is boring!!!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 997,
+    "jp": "[TALK 紅莉栖]つまんないって……。\nあなた、全然反省してないでしょ?",
+    "en": "[TALK Kurisu]\"Boring\"...?\nYou haven't learned your lesson at all, have you?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 998,
+    "jp": "[TALK アマゾネス]あの……?\nわたしたち、何をするんでしたっけ……?",
+    "en": "[TALK Amazoness]Um...?\nWhat were we supposed to be doing...?",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  },
+  {
+    "id": 999,
+    "jp": "[TALK ???]あー。もういいわー。\n帰っちゃって帰っちゃってー。",
+    "en": "[TALK ???]Ugh, whatever!\nJust go home, go home!",
+    "files": [
+      "pkdata/script/main_scenario/ch03_nendo_mori_main02.kpd::ch03_nendo_mori_main02/st06_s011.lbn"
+    ]
+  }
+]

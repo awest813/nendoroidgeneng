@@ -1,0 +1,4048 @@
+{
+  "msg_bgm_00.mwm": {
+    "sources": [
+      "dance/msg/msg_bgm_00.mwm",
+      "pkdata/dance.kpd::msg/msg_bgm_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "インターミッション",
+        "en": "Intermission"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "マップA",
+        "en": "Map A"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "マップB",
+        "en": "Map B"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "戦闘・通常",
+        "en": "Battle - Normal"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "戦闘・中ボス",
+        "en": "Battle - Mid-Boss"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "イベント・シリアス",
+        "en": "Event - Serious"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ME・シリアス",
+        "en": "ME - Serious"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "NEN・DO・ROIDO",
+        "en": "NEN-DO-ROIDO"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "ダンス曲60BPM",
+        "en": "Dance Track 60BPM"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "ダンス曲90BPM",
+        "en": "Dance Track 90BPM"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "ダンス曲120BPM",
+        "en": "Dance Track 120BPM"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ダンス曲150BPM",
+        "en": "Dance Track 150BPM"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ダンス曲180BPM",
+        "en": "Dance Track 180BPM"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "すてきなじぇねれ～しょん",
+        "en": "Suteki na Generation"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "アネモネ",
+        "en": "Anemone"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "Beautiful World",
+        "en": "Beautiful World"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "からふるシンセシス",
+        "en": "Colorful Synthesis"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "クロニクル",
+        "en": "Chronicle"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "ミノリノワルツ",
+        "en": "Minori no Waltz"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "恋色マスタースパーク -\nGeneration Edit.",
+        "en": "Love-Colored Master Spark -\nGeneration Edit."
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "少女綺想曲 -\nGeneration Edit.",
+        "en": "Maiden's Capriccio -\nGeneration Edit."
+      }
+    ]
+  },
+  "msg_dlc_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_dlc_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ダウンロードコンテンツ",
+        "en": "DLC"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "戻る",
+        "en": "Back"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "現在読み込まれているダウンロードコンテンツの一覧です。",
+        "en": "List of currently loaded DLC."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "ダウンロードコンテンツの読み込みに\n失敗しました。\nもう一度、読み込み直しますか?",
+        "en": "Failed to load DLC.\nTry loading again?"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "新たな装備品を入手しました。\n『[STR PACK_NAME]』",
+        "en": "Obtained new equipment:\n\"[STR PACK_NAME]\""
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "新たなミッションが追加されました。\n『[STR PACK_NAME]』\n※マップ「[STR STAGE_NAME]」開放必須。",
+        "en": "Added new Mission:\n\"[STR PACK_NAME]\"\n*Requires map \"[STR STAGE_NAME]\" unlocked."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ダウンロードコンテンツの\n読み込みに失敗しました。\n一部の装備品が使用できなくなりました。\n※装備中の一部装備品を解除しました。",
+        "en": "Failed to load DLC.\nSome equipment is no longer available.\n*Affected equipped items were unequipped."
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "ダウンロードコンテンツの\n読み込みに失敗しました。\n一部のミッションがプレイできなくなりました。\n※受注中の一部ミッションをリタイアしました。",
+        "en": "Failed to load DLC.\nSome Missions are no longer playable.\n*Affected active Missions were abandoned."
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "ダウンロードコンテンツの\n読み込みに失敗しました。\n一部のダウンロードコンテンツが\n使用できなくなりました。",
+        "en": "Failed to load DLC.\nSome DLC content is no longer\navailable."
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "追加装備品を読み込みました。\n『[STR PACK_NAME]』が\n使用可能になりました。",
+        "en": "Loaded bonus equipment.\n\"[STR PACK_NAME]\" is now\navailable for use."
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "追加ミッションを読み込みました。\n『[STR PACK_NAME]』が\n使用可能になりました。\n※マップ「[STR STAGE_NAME]」開放必須。",
+        "en": "Loaded bonus Mission.\n\"[STR PACK_NAME]\" is now\navailable for play.\n*Requires map \"[STR STAGE_NAME]\" unlocked."
+      },
+      {
+        "index": 11,
+        "id": 33,
+        "jp": "ダウンロードコンテンツの\n読み込みに失敗しました。",
+        "en": "Failed to load DLC."
+      }
+    ]
+  },
+  "msg_mainmenu_00.mwm": {
+    "sources": [
+      "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "戻る",
+        "en": "Back"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "決定",
+        "en": "Confirm"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "キャラ選択",
+        "en": "Select Char."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "キャラクター",
+        "en": "Character"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "アイテム",
+        "en": "Items"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ミッション",
+        "en": "Missions"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "オプション",
+        "en": "Options"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "TIME [STR HOUR]:[STR MINUTE]",
+        "en": "TIME [STR HOUR]:[STR MINUTE]"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "[STR MONEY]G",
+        "en": "[STR MONEY]G"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "LV",
+        "en": "LV"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "次のLVまで",
+        "en": "Next LV"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "HP",
+        "en": "HP"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "Performer",
+        "en": "Performer"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "攻撃力",
+        "en": "Attack"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "魅力",
+        "en": "Charm"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "防御力",
+        "en": "Defense"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "力",
+        "en": "Strength"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "可愛さ",
+        "en": "Cuteness"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "頑丈さ",
+        "en": "Toughness"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "素早さ",
+        "en": "Speed"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "心",
+        "en": "Spirit"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "運",
+        "en": "Luck"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "キャラクタースキル　[COL SYS_GRE][STR TALENT_NAME][COL SYS_DEF]",
+        "en": "Character Skill  [COL SYS_GRE][STR TALENT_NAME][COL SYS_DEF]"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "現在パーティーにいるキャラクターのパラメータです。",
+        "en": "Stats of characters currently in your party."
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "現在仲間になっているキャラクターのパラメータです。",
+        "en": "Stats of characters who have joined you."
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "武器",
+        "en": "Weapon"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "トップス",
+        "en": "Tops"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "ボトムス",
+        "en": "Bottoms"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "上下セット",
+        "en": "Full Set"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "アクセサリ1",
+        "en": "Accessory 1"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "アクセサリ2",
+        "en": "Accessory 2"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "装備スキル",
+        "en": "Equip Skills"
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "装備",
+        "en": "Equip"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "基本技",
+        "en": "Basic Skills"
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "固有技",
+        "en": "Unique Skills"
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "合体技",
+        "en": "Union Skills"
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "アイテム選択/装備一覧",
+        "en": "Item Select / Equip List"
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "アイテムを持っていません。",
+        "en": "You have no items."
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "全員",
+        "en": "All"
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "アイテムを使用しました。",
+        "en": "Used the item."
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "装備変更",
+        "en": "Change Equip"
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "メンバー変更",
+        "en": "Change Party"
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "モデル回転",
+        "en": "Rotate Model"
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "ソート",
+        "en": "Sort"
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "装備一覧",
+        "en": "Equip List"
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "スキル一覧",
+        "en": "Skill List"
+      },
+      {
+        "index": 46,
+        "id": 46,
+        "jp": "(装備を外す)",
+        "en": "(Unequip)"
+      },
+      {
+        "index": 47,
+        "id": 47,
+        "jp": "装備を変更するキャラクターを選択してください。",
+        "en": "Select a character whose equipment to change."
+      },
+      {
+        "index": 48,
+        "id": 48,
+        "jp": "装備を変更するカテゴリを選択してください。",
+        "en": "Select an equipment category to change."
+      },
+      {
+        "index": 49,
+        "id": 49,
+        "jp": "装備する装備品を選択してください。",
+        "en": "Select an item to equip."
+      },
+      {
+        "index": 50,
+        "id": 50,
+        "jp": "現在発動中の装備スキルです。",
+        "en": "Currently active equipment skills."
+      },
+      {
+        "index": 51,
+        "id": 51,
+        "jp": "アクセサリ",
+        "en": "Accessory"
+      },
+      {
+        "index": 52,
+        "id": 52,
+        "jp": "ならべかえ",
+        "en": "Reorder"
+      },
+      {
+        "index": 53,
+        "id": 53,
+        "jp": "ステータス",
+        "en": "Status"
+      },
+      {
+        "index": 54,
+        "id": 54,
+        "jp": "(キャラを外す)",
+        "en": "(Remove)"
+      },
+      {
+        "index": 55,
+        "id": 55,
+        "jp": "パーティーメンバー",
+        "en": "Party Members"
+      },
+      {
+        "index": 56,
+        "id": 56,
+        "jp": "入れかえるキャラクターを選択してください。",
+        "en": "Select a character to swap."
+      },
+      {
+        "index": 57,
+        "id": 57,
+        "jp": "パーティーに加えるキャラクターを選択してください。",
+        "en": "Select a character to add to the party."
+      },
+      {
+        "index": 58,
+        "id": 58,
+        "jp": "ならびかえるキャラクターを選択してください。",
+        "en": "Select a character to reorder."
+      },
+      {
+        "index": 59,
+        "id": 59,
+        "jp": "なし",
+        "en": "None"
+      },
+      {
+        "index": 60,
+        "id": 60,
+        "jp": "はい",
+        "en": "Yes"
+      },
+      {
+        "index": 61,
+        "id": 61,
+        "jp": "いいえ",
+        "en": "No"
+      },
+      {
+        "index": 62,
+        "id": 62,
+        "jp": "所持[NUM ITEM_NUM]([NUM EQ_NUM])",
+        "en": "Owned [NUM ITEM_NUM]([NUM EQ_NUM])"
+      },
+      {
+        "index": 63,
+        "id": 63,
+        "jp": "剣",
+        "en": "Sword"
+      },
+      {
+        "index": 64,
+        "id": 64,
+        "jp": "銃",
+        "en": "Gun"
+      },
+      {
+        "index": 65,
+        "id": 65,
+        "jp": "格闘",
+        "en": "Fist"
+      },
+      {
+        "index": 66,
+        "id": 66,
+        "jp": "長物",
+        "en": "Polearm"
+      },
+      {
+        "index": 67,
+        "id": 67,
+        "jp": "杖",
+        "en": "Rod"
+      },
+      {
+        "index": 68,
+        "id": 68,
+        "jp": "使う相手を選んでください。",
+        "en": "Select a target."
+      },
+      {
+        "index": 69,
+        "id": 69,
+        "jp": "体力が[NUM UP_NUM]上がった!",
+        "en": "Vitality increased by [NUM UP_NUM]!"
+      },
+      {
+        "index": 70,
+        "id": 70,
+        "jp": "力が[NUM UP_NUM]上がった!",
+        "en": "Strength increased by [NUM UP_NUM]!"
+      },
+      {
+        "index": 71,
+        "id": 71,
+        "jp": "可愛さが[NUM UP_NUM]上がった!",
+        "en": "Cuteness increased by [NUM UP_NUM]!"
+      },
+      {
+        "index": 72,
+        "id": 72,
+        "jp": "頑丈さが[NUM UP_NUM]上がった!",
+        "en": "Toughness increased by [NUM UP_NUM]!"
+      },
+      {
+        "index": 73,
+        "id": 73,
+        "jp": "素早さが[NUM UP_NUM]上がった!",
+        "en": "Speed increased by [NUM UP_NUM]!"
+      },
+      {
+        "index": 74,
+        "id": 74,
+        "jp": "心が[NUM UP_NUM]上がった!",
+        "en": "Spirit increased by [NUM UP_NUM]!"
+      },
+      {
+        "index": 75,
+        "id": 75,
+        "jp": "運が[NUM UP_NUM]上がった!",
+        "en": "Luck increased by [NUM UP_NUM]!"
+      },
+      {
+        "index": 76,
+        "id": 76,
+        "jp": "クリスタルが[NUM REC_NUM]つ回復した!",
+        "en": "Restored [NUM REC_NUM] Crystal(s)!"
+      },
+      {
+        "index": 77,
+        "id": 77,
+        "jp": "ゴキゲン度が上がった!",
+        "en": "Mood increased!"
+      },
+      {
+        "index": 78,
+        "id": 78,
+        "jp": "少しの間、敵と遭遇しなくなった!",
+        "en": "Enemies will not appear for a while!"
+      },
+      {
+        "index": 79,
+        "id": 79,
+        "jp": "少しの間、敵と遭遇しやすくなった!",
+        "en": "Enemies will appear more often for a while!"
+      },
+      {
+        "index": 80,
+        "id": 80,
+        "jp": "ダンジョンの入口へ戻ります!",
+        "en": "Returning to the dungeon entrance!"
+      },
+      {
+        "index": 81,
+        "id": 81,
+        "jp": "使う",
+        "en": "Use"
+      },
+      {
+        "index": 82,
+        "id": 82,
+        "jp": "[STR SKILL_NAME](Lv.[NUM LV])",
+        "en": "[STR SKILL_NAME](Lv.[NUM LV])"
+      },
+      {
+        "index": 83,
+        "id": 83,
+        "jp": "※参加メンバー([STR CHARA_NAME_1])、([STR CHARA_NAME_2])",
+        "en": "*Members: ([STR CHARA_NAME_1]), ([STR CHARA_NAME_2])"
+      },
+      {
+        "index": 84,
+        "id": 84,
+        "jp": "※参加メンバー([STR CHARA_NAME_1])、([STR CHARA_NAME_2])、([STR CHARA_NAME_3])",
+        "en": "*Members: ([STR CHARA_NAME_1]), ([STR CHARA_NAME_2]), ([STR CHARA_NAME_3])"
+      },
+      {
+        "index": 85,
+        "id": 85,
+        "jp": "※参加メンバー([STR CHARA_NAME_1])、([STR CHARA_NAME_2])、([STR CHARA_NAME_3])、([STR CHARA_NAME_4])",
+        "en": "*Members: ([STR CHARA_NAME_1]), ([STR CHARA_NAME_2]), ([STR CHARA_NAME_3]), ([STR CHARA_NAME_4])"
+      },
+      {
+        "index": 86,
+        "id": 86,
+        "jp": "装備スキル一覧",
+        "en": "Equip Skill List"
+      }
+    ]
+  },
+  "msg_mapstage_00.mwm": {
+    "sources": [
+      "pkdata/first_read_00.kpd::msg/msg_mapstage_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ねんどろ学園",
+        "en": "Nendoro Academy"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "りあるの森",
+        "en": "Real Forest"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "ねんどろ洞窟",
+        "en": "Nendoro Cave"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "ダミー",
+        "en": "Dummy"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ダミー",
+        "en": "Dummy"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "ねんどろ神殿",
+        "en": "Nendoro Temple"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ねんどろの森",
+        "en": "Nendoro Forest"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "ねんどろの館",
+        "en": "Nendoro Mansion"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "ダミー",
+        "en": "Dummy"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "ネガクライ城",
+        "en": "Negacrai Castle"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "ネガクライ迷宮",
+        "en": "Negacrai Labyrinth"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ダミー",
+        "en": "Dummy"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "ナゾの地下空洞",
+        "en": "Mystery Cavern"
+      }
+    ]
+  },
+  "msg_missionmenu_00.mwm": {
+    "sources": [
+      "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "ミッション",
+        "en": "Missions"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "戻る",
+        "en": "Back"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "決定",
+        "en": "Confirm"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "依頼内容",
+        "en": "Details"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "依頼人",
+        "en": "Client"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "報酬:",
+        "en": "Reward:"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "場所:",
+        "en": "Location:"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "条件:",
+        "en": "Req.:"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "対象:",
+        "en": "Target:"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "はい",
+        "en": "Yes"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "いいえ",
+        "en": "No"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "[NUM REWARD_MONEY]G",
+        "en": "[NUM REWARD_MONEY]G"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "[STR CHARA_NAME]必須",
+        "en": "[STR CHARA_NAME] required"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "[STR CHARA_NAME]参加不可",
+        "en": "[STR CHARA_NAME] prohibited"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "パーティ[NUM PARTY_MIN]人以上",
+        "en": "Party of [NUM PARTY_MIN]+"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "パーティ[NUM PARTY_MAX]人以下",
+        "en": "Party of [NUM PARTY_MAX] or fewer"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "パーティ[NUM PARTY_MIN]～[NUM PARTY_MAX]人",
+        "en": "Party of [NUM PARTY_MIN]-[NUM PARTY_MAX]"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "依頼を受けるミッションを選択してください。",
+        "en": "Select a Mission to accept."
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "このミッションを受けますか?",
+        "en": "Accept this Mission?"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "このミッションをリタイアしますか?",
+        "en": "Abandon this Mission?"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "なし",
+        "en": "None"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "不明",
+        "en": "Unknown"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "◆報酬◆",
+        "en": "- Rewards -"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "◆経験値ボーナス◆",
+        "en": "- EXP Bonus -"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "[STR ITEM_NAME] ×[NUM ITEM_NUM]個",
+        "en": "[STR ITEM_NAME] x[NUM ITEM_NUM]"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "お金 [NUM MONEY]G",
+        "en": "Money [NUM MONEY]G"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "+[NUM EXP]ポイント",
+        "en": "+[NUM EXP] pts"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "現在受注しているミッションの情報です。",
+        "en": "Info on your currently active Mission."
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "[STR TARGET_NAME] [NUM NOW_NUM]/[NUM TARGET_NUM]",
+        "en": "[STR TARGET_NAME] [NUM NOW_NUM]/[NUM TARGET_NUM]"
+      }
+    ]
+  },
+  "msg_optionmenu_00.mwm": {
+    "sources": [
+      "pkdata/option.kpd::msg/msg_optionmenu_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "オプション",
+        "en": "Options"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "決定",
+        "en": "Confirm"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "戻る",
+        "en": "Back"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "はい",
+        "en": "Yes"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "いいえ",
+        "en": "No"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "遅い",
+        "en": "Slow"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "普通",
+        "en": "Normal"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "速い",
+        "en": "Fast"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "ON",
+        "en": "ON"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "OFF",
+        "en": "OFF"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "メッセージ速度",
+        "en": "Text Speed"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "BGM音量",
+        "en": "BGM Vol."
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "SE音量",
+        "en": "SE Vol."
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "ボイス音量",
+        "en": "Voice Vol."
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "データインストール",
+        "en": "Install"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "デフォルト",
+        "en": "Default"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "メッセージが流れる速度を調整することができます。",
+        "en": "Adjust how fast text is displayed."
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "BGMの音量を調整することができます。",
+        "en": "Adjust the BGM volume."
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "SEの音量を調整することができます。",
+        "en": "Adjust the sound effect volume."
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "ボイスの音量を調整することができます。",
+        "en": "Adjust the voice volume."
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "データインストール機能を使用するかどうか決められます。",
+        "en": "Toggle whether to use the Data Install feature."
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "設定をデフォルトに戻します。",
+        "en": "Reset all settings to default."
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "設定をデフォルトに戻します。\nよろしいですか?",
+        "en": "Reset all settings to default.\nAre you sure?"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "データ",
+        "en": "Data"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "インストール",
+        "en": "Install"
+      }
+    ]
+  },
+  "msg_shopmenu_00.mwm": {
+    "sources": [
+      "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "買う",
+        "en": "Buy"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "売る",
+        "en": "Sell"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "髪型変更",
+        "en": "Hairstyle"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "戻る",
+        "en": "Back"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "決定",
+        "en": "Confirm"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "メニューを選択してください。",
+        "en": "Select a menu option."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "ショップ",
+        "en": "Shop"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "モデル回転",
+        "en": "Rotate Model"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "スキル説明",
+        "en": "Skill Info"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "所持",
+        "en": "Owned"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "カテゴリ名",
+        "en": "Category"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "スキル名",
+        "en": "Skill Name"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "攻撃力",
+        "en": "Attack"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "防御力",
+        "en": "Defense"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "この髪型に変更しますか?　(○ボタンで決定)",
+        "en": "Change to this hairstyle? (O to confirm)"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "髪型を変更しました。",
+        "en": "Hairstyle changed."
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "髪型を変更するキャラクターを選択してください。",
+        "en": "Select a character whose hairstyle to change."
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "この商品を買いますか?　(○ボタンで決定)",
+        "en": "Buy this item? (O to confirm)"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "G",
+        "en": "G"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "[STR ITEM_NUM]コ",
+        "en": "[STR ITEM_NUM]"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "合計金額",
+        "en": "Total"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "この商品を買いますか?",
+        "en": "Buy this item?"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "この商品を売りますか?",
+        "en": "Sell this item?"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "個数選択",
+        "en": "Select Quantity"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "×",
+        "en": "x"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "[STR MONEY]G",
+        "en": "[STR MONEY]G"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "ソート",
+        "en": "Sort"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "[STR GOODS]",
+        "en": "[STR GOODS]"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "[NUM ITEM_NUM]([NUM EQ_NUM])",
+        "en": "[NUM ITEM_NUM]([NUM EQ_NUM])"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "剣",
+        "en": "Sword"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "銃",
+        "en": "Gun"
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "格闘",
+        "en": "Fist"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "長物",
+        "en": "Polearm"
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "杖",
+        "en": "Rod"
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "トップス",
+        "en": "Tops"
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "セット",
+        "en": "Set"
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "ボトムス",
+        "en": "Bottoms"
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "アクセサリ",
+        "en": "Accessory"
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "アイテム",
+        "en": "Items"
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "買えるアイテムがありません。",
+        "en": "No items available to buy."
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "売れるアイテムがありません。",
+        "en": "No items available to sell."
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "本当に買いますか?",
+        "en": "Are you sure you want to buy this?"
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "本当に売りますか?",
+        "en": "Are you sure you want to sell this?"
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "武器",
+        "en": "Weapons"
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "衣装",
+        "en": "Costumes"
+      }
+    ]
+  },
+  "msg_staffroll00_00.mwm": {
+    "sources": [
+      "pkdata/staffroll.kpd::msg/msg_staffroll00_00.mwm",
+      "staffroll/msg/msg_staffroll00_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "キャスト",
+        "en": "Cast"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "<魔法少女リリカルなのは　The MOVIE 1st>",
+        "en": "<Magical Girl Lyrical Nanoha The MOVIE 1st>"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "高町　なのは",
+        "en": "Nanoha Takamachi"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "田村　ゆかり",
+        "en": "Yukari Tamura"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "フェイト・テスタロッサ",
+        "en": "Fate Testarossa"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "水樹　奈々",
+        "en": "Nana Mizuki"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "アルフ",
+        "en": "Arf"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "桑谷　夏子",
+        "en": "Natsuko Kuwatani"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "<ブラック★ロックシューター>",
+        "en": "<Black★Rock Shooter>"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "ブラック★ロックシューター",
+        "en": "Black★Rock Shooter"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "花澤　香菜",
+        "en": "Kana Hanazawa"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "デッドマスター",
+        "en": "Dead Master"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "沢城　みゆき",
+        "en": "Miyuki Sawashiro"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "<DOG DAYS>",
+        "en": "<DOG DAYS>"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "ミルヒオーレ・F・ ビスコッティ",
+        "en": "Millhiore F. Biscotti"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "堀江　由衣",
+        "en": "Yui Horie"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "<Fate/stay night> ",
+        "en": "<Fate/stay night> "
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "セイバー",
+        "en": "Saber"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "川澄　綾子",
+        "en": "Ayako Kawasumi"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "遠坂　凜",
+        "en": "Rin Tohsaka"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "植田　佳奈",
+        "en": "Kana Ueda"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "間桐　桜",
+        "en": "Sakura Matou"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "下屋　則子",
+        "en": "Noriko Shitaya"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "ライダー",
+        "en": "Rider"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "浅川　悠",
+        "en": "Yuu Asakawa"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "イリヤ",
+        "en": "Illya"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "門脇　舞以",
+        "en": "Mai Kadowaki"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "<涼宮ハルヒの憂鬱> ",
+        "en": "<The Melancholy of Haruhi Suzumiya> "
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "涼宮　ハルヒ",
+        "en": "Haruhi Suzumiya"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "平野　綾",
+        "en": "Aya Hirano"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "長門　有希",
+        "en": "Yuki Nagato"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "茅原　実里",
+        "en": "Minori Chihara"
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "朝比奈　みくる",
+        "en": "Mikuru Asahina"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "後藤　邑子",
+        "en": "Yuko Goto"
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "<ゼロの使い魔 ～三美姫の輪舞～>",
+        "en": "<The Familiar of Zero: Rondo of Princesses>"
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "ルイズ",
+        "en": "Louise"
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "釘宮　理恵",
+        "en": "Rie Kugimiya"
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "<シュタインズ・ゲート>",
+        "en": "<STEINS;GATE>"
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "牧瀬　紅莉栖",
+        "en": "Kurisu Makise"
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "今井　麻美",
+        "en": "Asami Imai"
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "椎名　まゆり",
+        "en": "Mayuri Shiina"
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "花澤　香菜",
+        "en": "Kana Hanazawa"
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "<ぐっすまうどん>",
+        "en": "<Good Smile Udon>"
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "ぐま子",
+        "en": "Gumako"
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "伊瀬　茉莉也",
+        "en": "Mariya Ise"
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "敵ねんどろいど(元気系)",
+        "en": "Enemy Nendoroid (Energetic)"
+      },
+      {
+        "index": 46,
+        "id": 46,
+        "jp": "藤井　ゆきよ",
+        "en": "Yukiyo Fujii"
+      },
+      {
+        "index": 47,
+        "id": 47,
+        "jp": "敵ねんどろいど(真面目系)",
+        "en": "Enemy Nendoroid (Serious)"
+      },
+      {
+        "index": 48,
+        "id": 48,
+        "jp": "天野　亜希子",
+        "en": "Akiko Amano"
+      },
+      {
+        "index": 49,
+        "id": 49,
+        "jp": "敵ねんどろいど(かわいい系)",
+        "en": "Enemy Nendoroid (Cute)"
+      },
+      {
+        "index": 50,
+        "id": 50,
+        "jp": "照井　春佳",
+        "en": "Haruka Terui"
+      },
+      {
+        "index": 51,
+        "id": 51,
+        "jp": "スケルトン/ワイルドラビット",
+        "en": "Skeleton / Wild Rabbit"
+      },
+      {
+        "index": 52,
+        "id": 52,
+        "jp": "藤井　ゆきよ",
+        "en": "Yukiyo Fujii"
+      },
+      {
+        "index": 53,
+        "id": 53,
+        "jp": "スケアクロウ/サイクロプス",
+        "en": "Scarecrow / Cyclops"
+      },
+      {
+        "index": 54,
+        "id": 54,
+        "jp": "岡澤　由樹",
+        "en": "Yuki Okazawa"
+      },
+      {
+        "index": 55,
+        "id": 55,
+        "jp": "フォーアイズ/マネキン",
+        "en": "Four-Eyes / Mannequin"
+      },
+      {
+        "index": 56,
+        "id": 56,
+        "jp": "神島　正和",
+        "en": "Masakazu Kamijima"
+      },
+      {
+        "index": 57,
+        "id": 57,
+        "jp": "バリゾガーン",
+        "en": "Barizogaan"
+      },
+      {
+        "index": 58,
+        "id": 58,
+        "jp": "神島　正和",
+        "en": "Masakazu Kamijima"
+      },
+      {
+        "index": 59,
+        "id": 59,
+        "jp": "ビステリー",
+        "en": "Bistery"
+      },
+      {
+        "index": 60,
+        "id": 60,
+        "jp": "藤井　ゆきよ",
+        "en": "Yukiyo Fujii"
+      },
+      {
+        "index": 61,
+        "id": 61,
+        "jp": "イセコッツ",
+        "en": "Isecotz"
+      },
+      {
+        "index": 62,
+        "id": 62,
+        "jp": "岡澤　由樹",
+        "en": "Yuki Okazawa"
+      },
+      {
+        "index": 63,
+        "id": 63,
+        "jp": "パプキーナ",
+        "en": "Papkina"
+      },
+      {
+        "index": 64,
+        "id": 64,
+        "jp": "照井　春佳",
+        "en": "Haruka Terui"
+      },
+      {
+        "index": 65,
+        "id": 65,
+        "jp": "コクレイ",
+        "en": "Kokurei"
+      },
+      {
+        "index": 66,
+        "id": 66,
+        "jp": "藤井　ゆきよ",
+        "en": "Yukiyo Fujii"
+      },
+      {
+        "index": 67,
+        "id": 67,
+        "jp": "ネガクライ",
+        "en": "Negacrai"
+      },
+      {
+        "index": 68,
+        "id": 68,
+        "jp": "第一形態　　　照井　春佳",
+        "en": "Form 1   Haruka Terui"
+      },
+      {
+        "index": 69,
+        "id": 69,
+        "jp": "第二形態　　天野　亜希子",
+        "en": "Form 2   Akiko Amano"
+      }
+    ]
+  },
+  "msg_staffroll01_00.mwm": {
+    "sources": [
+      "pkdata/staffroll.kpd::msg/msg_staffroll01_00.mwm",
+      "staffroll/msg/msg_staffroll01_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "総合監修",
+        "en": "General Supervision"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "キャラクター監修",
+        "en": "Character Supervision"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "『ぐっすまうどん』",
+        "en": "\"Good Smile Udon\""
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "――　ぐま子　――",
+        "en": "-- Gumako --"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "[CODE SYS_CC] Good Smile Company",
+        "en": "[CODE SYS_CC] Good Smile Company"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "永井　潤",
+        "en": "Jun Nagai"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "『東方Project』",
+        "en": "\"Touhou Project\""
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "――　博麗　霊夢　――",
+        "en": "-- Reimu Hakurei --"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "――　霧雨　魔理沙　――",
+        "en": "-- Marisa Kirisame --"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "――　レミリア・スカーレット　――",
+        "en": "-- Remilia Scarlet --"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "[CODE SYS_CC] 上海アリス幻樂団",
+        "en": "[CODE SYS_CC] Team Shanghai Alice"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "『魔法少女リリカルなのは　The MOVIE 1st』",
+        "en": "\"Magical Girl Lyrical Nanoha The MOVIE 1st\""
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "――　高町　なのは　――",
+        "en": "-- Nanoha Takamachi --"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "――　フェイト　――",
+        "en": "-- Fate --"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "――　アルフ　――",
+        "en": "-- Arf --"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "[CODE SYS_CC] NANOHA The MOVIE 1st PROJECT",
+        "en": "[CODE SYS_CC] NANOHA The MOVIE 1st PROJECT"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "『ブラック★ロックシューター』",
+        "en": "\"Black★Rock Shooter\""
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "――　ブラック★ロックシューター　――",
+        "en": "-- Black★Rock Shooter --"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "――　デッドマスター　――",
+        "en": "-- Dead Master --"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "――　ブラックゴールドソー　――",
+        "en": "-- Black Gold Saw --"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "[CODE SYS_CC] huke / B★RS Project",
+        "en": "[CODE SYS_CC] huke / B★RS Project"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "『DOG DAYS』",
+        "en": "\"DOG DAYS\""
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "――　ミルヒオーレ・F・ ビスコッティ　――",
+        "en": "-- Millhiore F. Biscotti --"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "[CODE SYS_CC] PROJECT DD",
+        "en": "[CODE SYS_CC] PROJECT DD"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "『Fate/stay night』",
+        "en": "\"Fate/stay night\""
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "――　セイバー　――",
+        "en": "-- Saber --"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "――　遠坂　凛　――",
+        "en": "-- Rin Tohsaka --"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "――　間桐　桜　――",
+        "en": "-- Sakura Matou --"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "――　ライダー　――",
+        "en": "-- Rider --"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "――　イリヤ　――",
+        "en": "-- Illya --"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "[CODE SYS_CC] 2002-2006 TYPE-MOON",
+        "en": "[CODE SYS_CC] 2002-2006 TYPE-MOON"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "『涼宮ハルヒの憂鬱』",
+        "en": "\"The Melancholy of Haruhi Suzumiya\""
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "――　涼宮　ハルヒ　――",
+        "en": "-- Haruhi Suzumiya --"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "――　長門　有希　――",
+        "en": "-- Yuki Nagato --"
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "――　朝比奈　みくる　――",
+        "en": "-- Mikuru Asahina --"
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "[CODE SYS_CC] 2006 谷川流・いとうのいぢ/SOS団",
+        "en": "[CODE SYS_CC] 2006 Nagaru Tanigawa, Noizi Ito / SOS Brigade"
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "『ゼロの使い魔 ～三美姫の輪舞～』",
+        "en": "\"The Familiar of Zero: Rondo of Princesses\""
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "――　ルイズ　――",
+        "en": "-- Louise --"
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "ゼロの使い魔製作委員会",
+        "en": "Zero no Tsukaima Production Committee"
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "『シュタインズ・ゲート』",
+        "en": "\"STEINS;GATE\""
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "――　牧瀬　紅莉栖　――",
+        "en": "-- Kurisu Makise --"
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "――　椎名　まゆり　――",
+        "en": "-- Mayuri Shiina --"
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "株式会社MAGES.",
+        "en": "MAGES. Inc."
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "株式会社ニトロプラス",
+        "en": "Nitroplus Co., Ltd."
+      }
+    ]
+  },
+  "msg_staffroll02_00.mwm": {
+    "sources": [
+      "pkdata/staffroll.kpd::msg/msg_staffroll02_00.mwm",
+      "staffroll/msg/msg_staffroll02_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "アニメーションスタッフ",
+        "en": "Animation Staff"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "株式会社　白組",
+        "en": "Shirogumi Inc."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "プロデューサー",
+        "en": "Producer"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "岩木　勇一郎",
+        "en": "Yuichiro Iwaki"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "演出・ディレクター",
+        "en": "Direction / Director"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "吉田　裕行",
+        "en": "Hiroyuki Yoshida"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "アートディレクター",
+        "en": "Art Director"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "勝又　典子",
+        "en": "Noriko Katsumata"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "CGディレクター",
+        "en": "CG Director"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "塩谷　大介",
+        "en": "Daisuke Shiotani"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "矢野　剛",
+        "en": "Tsuyoshi Yano"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "CGデザイナー",
+        "en": "CG Designer"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "奥山　光太郎",
+        "en": "Kotaro Okuyama"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "高賀茂　寛人",
+        "en": "Hiroto Takakamo"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "鈴木　由衣",
+        "en": "Yui Suzuki"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "吉良　麻美",
+        "en": "Asami Kira"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "五嶋　麻子",
+        "en": "Asako Goshima"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "坂本　司",
+        "en": "Tsukasa Sakamoto"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "杉浦　瑠見子",
+        "en": "Rumiko Sugiura"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "山本　博生",
+        "en": "Hiroki Yamamoto"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "久保田　佑一",
+        "en": "Yuichi Kubota"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "佐藤　厚",
+        "en": "Atsushi Sato"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "CGコンポジッター",
+        "en": "CG Compositor"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "佐藤　智幸",
+        "en": "Tomoyuki Sato"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "横尾　友隆",
+        "en": "Tomotaka Yokoo"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "小林　晋吾",
+        "en": "Shingo Kobayashi"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "イラストレーター",
+        "en": "Illustrator"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "加藤　末起子",
+        "en": "Makiko Kato"
+      }
+    ]
+  },
+  "msg_staffroll03_00.mwm": {
+    "sources": [
+      "pkdata/staffroll.kpd::msg/msg_staffroll03_00.mwm",
+      "staffroll/msg/msg_staffroll03_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "オープニング曲",
+        "en": "Opening Theme"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "『アナタニFIT』",
+        "en": "\"Anata ni FIT\""
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "ClariS",
+        "en": "ClariS"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "作詞",
+        "en": "Lyrics"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "オオヤギヒロオ",
+        "en": "Hiroo Ooyagi"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "作曲",
+        "en": "Composition"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "オオヤギヒロオ",
+        "en": "Hiroo Ooyagi"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "編曲",
+        "en": "Arrangement"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "オオヤギヒロオ",
+        "en": "Hiroo Ooyagi"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "[CODE SYS_CP]2011 SME Records Inc.",
+        "en": "[CODE SYS_CP]2011 SME Records Inc."
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "Licensed by SME Records Inc.",
+        "en": "Licensed by SME Records Inc."
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "ダンスモード楽曲",
+        "en": "Dance Mode Tracks"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "『すてきなじぇねれ～しょん』",
+        "en": "\"Suteki na Generation\""
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "『アネモネ』",
+        "en": "\"Anemone\""
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "『Beautiful World』",
+        "en": "\"Beautiful World\""
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "『からふるシンセシス』",
+        "en": "\"Colorful Synthesis\""
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "『クロニクル』",
+        "en": "\"Chronicle\""
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "『ミノリノワルツ』",
+        "en": "\"Minori no Waltz\""
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "作曲",
+        "en": "Composition"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "Jun.A(sound sepher)",
+        "en": "Jun.A (sound sepher)"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "編曲",
+        "en": "Arrangement"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "Jun.A(sound sepher)",
+        "en": "Jun.A (sound sepher)"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "東方projectから",
+        "en": "From Touhou Project"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "『恋色マスタースパーク - Generation Edit.』",
+        "en": "\"Love-Colored Master Spark - Generation Edit.\""
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "『少女綺想曲 - Generation Edit.』",
+        "en": "\"Maiden's Capriccio - Generation Edit.\""
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "編曲",
+        "en": "Arrangement"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "Jun.A(sound sepher)",
+        "en": "Jun.A (sound sepher)"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "『NEN・DO・ROIDO』",
+        "en": "\"NEN-DO-ROIDO\""
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "ClariS",
+        "en": "ClariS"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "作詞",
+        "en": "Lyrics"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "TSUKASA",
+        "en": "TSUKASA"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "作編曲",
+        "en": "Composition & Arrangement"
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "TSUKASA",
+        "en": "TSUKASA"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "音楽",
+        "en": "Music"
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "TSUKASA",
+        "en": "TSUKASA"
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "[CODE SYS_CP]2012 SME Records Inc.",
+        "en": "[CODE SYS_CP]2012 SME Records Inc."
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "Licensed by SME Records Inc.",
+        "en": "Licensed by SME Records Inc."
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "シナリオ",
+        "en": "Scenario"
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "山路　マキナ",
+        "en": "Makina Yamaji"
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "サウンド",
+        "en": "Sound"
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "録音スタジオ",
+        "en": "Recording Studio"
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "studio Don Juan",
+        "en": "studio Don Juan"
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "音響監督",
+        "en": "Sound Director"
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "山田　陽",
+        "en": "Haru Yamada"
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "録音",
+        "en": "Recording"
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "松下　春香",
+        "en": "Haruka Matsushita"
+      }
+    ]
+  },
+  "msg_staffroll04_00.mwm": {
+    "sources": [
+      "pkdata/staffroll.kpd::msg/msg_staffroll04_00.mwm",
+      "staffroll/msg/msg_staffroll04_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "開発スタッフ",
+        "en": "Development Staff"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "ディレクション",
+        "en": "Direction"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "チーフディレクター",
+        "en": "Chief Director"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "高木　優志",
+        "en": "Yushi Takagi"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "ディレクター",
+        "en": "Director"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "林崎　睦",
+        "en": "Mutsumi Hayashizaki"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "企画",
+        "en": "Planning"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "塩川　祐",
+        "en": "Yu Shiokawa"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "齋藤　汐織",
+        "en": "Shiori Saito"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "横田　篤史",
+        "en": "Atsushi Yokota"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "メインプログラム",
+        "en": "Main Program"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "チーフプログラマー",
+        "en": "Chief Programmer"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "山口　晴之",
+        "en": "Haruyuki Yamaguchi"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "プログラムリーダー",
+        "en": "Program Leader"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "村上　昌史",
+        "en": "Masafumi Murakami"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "プログラム",
+        "en": "Program"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "若杉　雅一",
+        "en": "Masakazu Wakasugi"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "福留　奨",
+        "en": "Susumu Fukudome"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "松下　将大",
+        "en": "Masahiro Matsushita"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "市村　貞治",
+        "en": "Sadaharu Ichimura"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "小池　正平",
+        "en": "Shohei Koike"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "白子　隆浩",
+        "en": "Takahiro Shirako"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "田中　真依",
+        "en": "Mai Tanaka"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "高須　実",
+        "en": "Minoru Takasu"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "デザイン",
+        "en": "Design"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "チーフデザイナー",
+        "en": "Chief Designer"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "谷口　八朗",
+        "en": "Hachiro Taniguchi"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "デザインディレクター",
+        "en": "Design Director"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "立山　千代子",
+        "en": "Chiyoko Tateyama"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "絵コンテ",
+        "en": "Storyboards"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "亀井　勇",
+        "en": "Isamu Kamei"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "オリジナルキャラクター原画",
+        "en": "Original Character Art"
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "苗村　聖子",
+        "en": "Seiko Naemura"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "池田　次郎",
+        "en": "Jiro Ikeda"
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "小杉　直也",
+        "en": "Naoya Kosugi"
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "結城　類",
+        "en": "Rui Yuki"
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "谷口　八朗",
+        "en": "Hachiro Taniguchi"
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "キャラクターモデル",
+        "en": "Character Models"
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "苗村　聖子",
+        "en": "Seiko Naemura"
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "冨永　智",
+        "en": "Satoshi Tominaga"
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "賀来　勇次郎",
+        "en": "Yujiro Kaku"
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "山田　良雄",
+        "en": "Yoshio Yamada"
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "背景・マップデザイン",
+        "en": "Background & Map Design"
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "井上　麻衣",
+        "en": "Mai Inoue"
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "汐賀　満",
+        "en": "Mitsuru Shiga"
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "バトルイベントモーション",
+        "en": "Battle Event Motion"
+      },
+      {
+        "index": 46,
+        "id": 46,
+        "jp": "重村　陽一",
+        "en": "Yoichi Shigemura"
+      },
+      {
+        "index": 47,
+        "id": 47,
+        "jp": "長居　誠二郎",
+        "en": "Seijiro Nagai"
+      },
+      {
+        "index": 48,
+        "id": 48,
+        "jp": "和気　広",
+        "en": "Hiroshi Wake"
+      },
+      {
+        "index": 49,
+        "id": 49,
+        "jp": "樫野　利子",
+        "en": "Toshiko Kashino"
+      },
+      {
+        "index": 50,
+        "id": 50,
+        "jp": "井上　麻衣",
+        "en": "Mai Inoue"
+      },
+      {
+        "index": 51,
+        "id": 51,
+        "jp": "バトルイベントエフェクト",
+        "en": "Battle Event Effects"
+      },
+      {
+        "index": 52,
+        "id": 52,
+        "jp": "片山　史彦",
+        "en": "Fumihiko Katayama"
+      },
+      {
+        "index": 53,
+        "id": 53,
+        "jp": "マップイベントエフェクト",
+        "en": "Map Event Effects"
+      },
+      {
+        "index": 54,
+        "id": 54,
+        "jp": "片山　史彦",
+        "en": "Fumihiko Katayama"
+      },
+      {
+        "index": 55,
+        "id": 55,
+        "jp": "UIデザイン",
+        "en": "UI Design"
+      },
+      {
+        "index": 56,
+        "id": 56,
+        "jp": "谷口　八朗",
+        "en": "Hachiro Taniguchi"
+      },
+      {
+        "index": 57,
+        "id": 57,
+        "jp": "長居　誠二郎",
+        "en": "Seijiro Nagai"
+      },
+      {
+        "index": 58,
+        "id": 58,
+        "jp": "片山　史彦",
+        "en": "Fumihiko Katayama"
+      },
+      {
+        "index": 59,
+        "id": 59,
+        "jp": "サウンド",
+        "en": "Sound"
+      },
+      {
+        "index": 60,
+        "id": 60,
+        "jp": "チーフコンポーザー",
+        "en": "Chief Composer"
+      },
+      {
+        "index": 61,
+        "id": 61,
+        "jp": "荻野　健司",
+        "en": "Kenji Ogino"
+      },
+      {
+        "index": 62,
+        "id": 62,
+        "jp": "BGM",
+        "en": "BGM"
+      },
+      {
+        "index": 63,
+        "id": 63,
+        "jp": "湯村　渉",
+        "en": "Wataru Yumura"
+      },
+      {
+        "index": 64,
+        "id": 64,
+        "jp": "高木　了慧",
+        "en": "Ryohei Takagi"
+      },
+      {
+        "index": 65,
+        "id": 65,
+        "jp": "安田　絵理",
+        "en": "Eri Yasuda"
+      },
+      {
+        "index": 66,
+        "id": 66,
+        "jp": "柴田　明良",
+        "en": "Akira Shibata"
+      },
+      {
+        "index": 67,
+        "id": 67,
+        "jp": "SE・ボイス編集",
+        "en": "SE & Voice Editing"
+      },
+      {
+        "index": 68,
+        "id": 68,
+        "jp": "荻野　健司",
+        "en": "Kenji Ogino"
+      },
+      {
+        "index": 69,
+        "id": 69,
+        "jp": "SE",
+        "en": "SE"
+      },
+      {
+        "index": 70,
+        "id": 70,
+        "jp": "原　たけし",
+        "en": "Takeshi Hara"
+      },
+      {
+        "index": 71,
+        "id": 71,
+        "jp": "デバッグスタッフ",
+        "en": "Debug Staff"
+      },
+      {
+        "index": 72,
+        "id": 72,
+        "jp": "塩川　祐",
+        "en": "Yu Shiokawa"
+      },
+      {
+        "index": 73,
+        "id": 73,
+        "jp": "辻井　千明",
+        "en": "Chiaki Tsujii"
+      },
+      {
+        "index": 74,
+        "id": 74,
+        "jp": "スーパーバイザー",
+        "en": "Supervisor"
+      },
+      {
+        "index": 75,
+        "id": 75,
+        "jp": "安部　茂",
+        "en": "Shigeru Abe"
+      }
+    ]
+  },
+  "msg_staffroll05_00.mwm": {
+    "sources": [
+      "pkdata/staffroll.kpd::msg/msg_staffroll05_00.mwm",
+      "staffroll/msg/msg_staffroll05_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "協力",
+        "en": "Cooperation"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "フォントワークス株式会社",
+        "en": "Fontworks Inc."
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "タイトルロゴデザイン",
+        "en": "Title Logo Design"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "アートプレスト",
+        "en": "Artpresto"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "大嶋　貴央",
+        "en": "Takao Oshima"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "原口　唯",
+        "en": "Yui Haraguchi"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "平良　敦",
+        "en": "Atsushi Taira"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "齋藤　英司",
+        "en": "Eiji Saito"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "ロゴデザイン",
+        "en": "Logo Design"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "齋藤　英司",
+        "en": "Eiji Saito"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "スペシャルサンクス",
+        "en": "Special Thanks"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "松田　吉史",
+        "en": "Yoshifumi Matsuda"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "根岸　誠",
+        "en": "Makoto Negishi"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "メディアスケープ株式会社",
+        "en": "Mediascape Co., Ltd."
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "小山田　文雄",
+        "en": "Fumio Oyamada"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "株式会社クオラス",
+        "en": "Quaras Inc."
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "小林　大介",
+        "en": "Daisuke Kobayashi"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "高橋　祥",
+        "en": "Sho Takahashi"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "アルティカラー",
+        "en": "Ulticolor"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "後藤　久義",
+        "en": "Hisayoshi Goto"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "大塚　秀人",
+        "en": "Hideto Otsuka"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "アクトデザイン",
+        "en": "Act Design"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "岡本　直樹",
+        "en": "Naoki Okamoto"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "有限会社ケークルーデザインワークス",
+        "en": "K-Crew Design Works Ltd."
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "中村　亮平",
+        "en": "Ryohei Nakamura"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "「涼宮ハルヒの憂鬱」音声収録協力",
+        "en": "\"Haruhi Suzumiya\" Voice Recording Cooperation"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "有限会社楽音社",
+        "en": "Rakuonsha Ltd."
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "制作",
+        "en": "Production"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "高宮城　梨江",
+        "en": "Rie Takamiyagi"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "音響演出",
+        "en": "Sound Direction"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "矢野　さとし",
+        "en": "Satoshi Yano"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "有限会社ごんぐ",
+        "en": "Gong Ltd."
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "長野　静香",
+        "en": "Shizuka Nagano"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "キャスティングコーディネート",
+        "en": "Casting Coordination"
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "株式会社青二プロダクション",
+        "en": "Aoni Production Co., Ltd."
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "北沢　章子",
+        "en": "Shoko Kitazawa"
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "株式会社ポイント・ピクチャーズ",
+        "en": "Point Pictures Co., Ltd."
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "小原　辰也",
+        "en": "Tatsuya Obara"
+      }
+    ]
+  },
+  "msg_staffroll06_00.mwm": {
+    "sources": [
+      "pkdata/staffroll.kpd::msg/msg_staffroll06_00.mwm",
+      "staffroll/msg/msg_staffroll06_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "バンダイナムコゲームス　品質保証部",
+        "en": "NAMCO BANDAI Games QA Dept."
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "深谷　泰宏",
+        "en": "Yasuhiro Fukaya"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "中田　雅也",
+        "en": "Masaya Nakata"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "佐々木　嵩",
+        "en": "Takashi Sasaki"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "高橋　友美",
+        "en": "Tomomi Takahashi"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "菅原　智美",
+        "en": "Tomomi Sugawara"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "バンダイナムコゲームス　メディア部",
+        "en": "NAMCO BANDAI Games Media Dept."
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "吉崎　邦法",
+        "en": "Kuninori Yoshizaki"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "小野　靖",
+        "en": "Yasushi Ono"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "樋口　絢子",
+        "en": "Ayako Higuchi"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "渥美　真紀",
+        "en": "Maki Atsumi"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "吉羽　将一",
+        "en": "Shoichi Yoshiba"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "落合　詩可",
+        "en": "Shika Ochiai"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "バンダイナムコゲームス　広報",
+        "en": "NAMCO BANDAI Games PR"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "伍賀　一統",
+        "en": "Kazuto Goga"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "木村　知佳恵",
+        "en": "Chikae Kimura"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "竹原　朋子",
+        "en": "Tomoko Takehara"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "辻本　正太",
+        "en": "Shota Tsujimoto"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "須藤　穂高",
+        "en": "Hotaka Sudo"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "バンダイナムコゲームス　営業",
+        "en": "NAMCO BANDAI Games Sales"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "高林　一浩",
+        "en": "Kazuhiro Takabayashi"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "西端　悟",
+        "en": "Satoru Nishibata"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "會本　英雄",
+        "en": "Hideo Emoto"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "星合　真樹",
+        "en": "Masaki Hoshiai"
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "山崎　秀之",
+        "en": "Hideyuki Yamazaki"
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "戸井田　健一",
+        "en": "Kenichi Toida"
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "坂田　圭右",
+        "en": "Keisuke Sakata"
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "藤井　辰明",
+        "en": "Tatsuaki Fujii"
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "白崎　正洋",
+        "en": "Masahiro Shirasaki"
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "森岡　彩",
+        "en": "Aya Morioka"
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "バンダイナムコゲームス　スタッフ",
+        "en": "NAMCO BANDAI Games Staff"
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "金坂　吉久",
+        "en": "Yoshihisa Kanesaka"
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "小菅　寛史",
+        "en": "Hiroshi Kosuge"
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "渡部　隆",
+        "en": "Takashi Watanabe"
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "大地　宏明",
+        "en": "Hiroaki Ochi"
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "塚中　健介",
+        "en": "Kensuke Tsukanaka"
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "大塚　怜士",
+        "en": "Reiji Otsuka"
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "二見　鷹介",
+        "en": "Yosuke Futami"
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "水俣　和也",
+        "en": "Kazuya Minamata"
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "伊藤　翔平",
+        "en": "Shohei Ito"
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "鈴木　桃子",
+        "en": "Momoko Suzuki"
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "菊池　洋平",
+        "en": "Yohei Kikuchi"
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "生駒　美織里",
+        "en": "Miori Ikoma"
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "和田　進",
+        "en": "Susumu Wada"
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "プロデューサー",
+        "en": "Producer"
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "深澤　智和",
+        "en": "Tomokazu Fukasawa"
+      },
+      {
+        "index": 46,
+        "id": 46,
+        "jp": "チーフプロデューサー",
+        "en": "Chief Producer"
+      },
+      {
+        "index": 47,
+        "id": 47,
+        "jp": "柳田　一利",
+        "en": "Kazutoshi Yanagida"
+      },
+      {
+        "index": 48,
+        "id": 48,
+        "jp": "エグゼクティブ・プロデューサー",
+        "en": "Executive Producer"
+      },
+      {
+        "index": 49,
+        "id": 49,
+        "jp": "鵜之澤　伸",
+        "en": "Shin Unozawa"
+      },
+      {
+        "index": 50,
+        "id": 50,
+        "jp": "[CODE SYS_CC] NBGI",
+        "en": "[CODE SYS_CC] NBGI"
+      },
+      {
+        "index": 51,
+        "id": 51,
+        "jp": "[CODE SYS_CC] Good Smile Company",
+        "en": "[CODE SYS_CC] Good Smile Company"
+      },
+      {
+        "index": 52,
+        "id": 52,
+        "jp": "[CODE SYS_CC] 上海アリス幻樂団",
+        "en": "[CODE SYS_CC] Team Shanghai Alice"
+      },
+      {
+        "index": 53,
+        "id": 53,
+        "jp": "[CODE SYS_CC] NANOHA The MOVIE 1st PROJECT",
+        "en": "[CODE SYS_CC] NANOHA The MOVIE 1st PROJECT"
+      },
+      {
+        "index": 54,
+        "id": 54,
+        "jp": "[CODE SYS_CC] huke / B★RS Project",
+        "en": "[CODE SYS_CC] huke / B★RS Project"
+      },
+      {
+        "index": 55,
+        "id": 55,
+        "jp": "[CODE SYS_CC] PROJECT DD",
+        "en": "[CODE SYS_CC] PROJECT DD"
+      },
+      {
+        "index": 56,
+        "id": 56,
+        "jp": "[CODE SYS_CC] 2002-2006 TYPE-MOON",
+        "en": "[CODE SYS_CC] 2002-2006 TYPE-MOON"
+      },
+      {
+        "index": 57,
+        "id": 57,
+        "jp": "[CODE SYS_CC] 2006 谷川流・いとうのいぢ/SOS団",
+        "en": "[CODE SYS_CC] 2006 Nagaru Tanigawa, Noizi Ito / SOS Brigade"
+      },
+      {
+        "index": 58,
+        "id": 58,
+        "jp": "[CODE SYS_CC] 2008 ヤマグチノボル・メディアファクトリー/ゼロの使い魔製作委員会",
+        "en": "[CODE SYS_CC] 2008 Noboru Yamaguchi, Media Factory / Zero no Tsukaima Production Committee"
+      },
+      {
+        "index": 59,
+        "id": 59,
+        "jp": "[CODE SYS_CC] 2009-2012 5pb./Nitroplus",
+        "en": "[CODE SYS_CC] 2009-2012 5pb./Nitroplus"
+      },
+      {
+        "index": 60,
+        "id": 60,
+        "jp": "       Produced by\n\n株式会社バンダイナムコゲームス",
+        "en": "       Produced by\n\nNAMCO BANDAI Games Inc."
+      }
+    ]
+  },
+  "msg_staffroll_system_00.mwm": {
+    "sources": [
+      "pkdata/staffroll.kpd::msg/msg_staffroll_system_00.mwm",
+      "staffroll/msg/msg_staffroll_system_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "Test",
+        "en": "Test"
+      }
+    ]
+  },
+  "msg_systemmessage_00.mwm": {
+    "sources": [
+      "pkdata/system_file.kpd::msg/msg_systemmessage_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "はい",
+        "en": "Yes"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "いいえ",
+        "en": "No"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "オートロード中です。",
+        "en": "Auto-loading..."
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "データの読み込みに失敗しました。",
+        "en": "Failed to load data."
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345",
+        "en": "1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "記録メディアをチェックしています。",
+        "en": "Checking storage media..."
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "システムデータを作成しています。\nしばらくお待ちください。",
+        "en": "Creating system data.\nPlease wait."
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "システムデータをチェックしています。",
+        "en": "Checking system data..."
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "システムデータの更新を行います。",
+        "en": "Updating system data..."
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "システムデータを保存しています。\nしばらくお待ちください。",
+        "en": "Saving system data.\nPlease wait."
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "データインストールを中止しますか?\n\n※中止すると、インストールデータは機能しません。",
+        "en": "Cancel Data Install?\n\n*If cancelled, installed data will not function."
+      }
+    ]
+  },
+  "msg_talent_00.mwm": {
+    "sources": [
+      "pkdata/menu.kpd::msg/msg_talent_00.mwm"
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "id": 0,
+        "jp": "フェンサー",
+        "en": "Fencer"
+      },
+      {
+        "index": 1,
+        "id": 1,
+        "jp": "チェーンマスター",
+        "en": "Chain Master"
+      },
+      {
+        "index": 2,
+        "id": 2,
+        "jp": "さくっとおやつ",
+        "en": "Quick Snack"
+      },
+      {
+        "index": 3,
+        "id": 3,
+        "jp": "スピードスター",
+        "en": "Speed Star"
+      },
+      {
+        "index": 4,
+        "id": 4,
+        "jp": "遠見",
+        "en": "Farsight"
+      },
+      {
+        "index": 5,
+        "id": 5,
+        "jp": "全力全開",
+        "en": "Full Throttle"
+      },
+      {
+        "index": 6,
+        "id": 6,
+        "jp": "緊急回避",
+        "en": "Emergency Evade"
+      },
+      {
+        "index": 7,
+        "id": 7,
+        "jp": "アイアンフィスト",
+        "en": "Iron Fist"
+      },
+      {
+        "index": 8,
+        "id": 8,
+        "jp": "ガンナー",
+        "en": "Gunner"
+      },
+      {
+        "index": 9,
+        "id": 9,
+        "jp": "ハードヒッター",
+        "en": "Hard Hitter"
+      },
+      {
+        "index": 10,
+        "id": 10,
+        "jp": "急襲",
+        "en": "Ambush"
+      },
+      {
+        "index": 11,
+        "id": 11,
+        "jp": "絶好調!",
+        "en": "Peak Form!"
+      },
+      {
+        "index": 12,
+        "id": 12,
+        "jp": "団長のカリスマ",
+        "en": "Brigade Chief's Charisma"
+      },
+      {
+        "index": 13,
+        "id": 13,
+        "jp": "経験値操作",
+        "en": "EXP Manipulation"
+      },
+      {
+        "index": 14,
+        "id": 14,
+        "jp": "癒しオーラ",
+        "en": "Healing Aura"
+      },
+      {
+        "index": 15,
+        "id": 15,
+        "jp": "うどん力",
+        "en": "Udon Power"
+      },
+      {
+        "index": 16,
+        "id": 16,
+        "jp": "助手の分析",
+        "en": "Assistant's Analysis"
+      },
+      {
+        "index": 17,
+        "id": 17,
+        "jp": "トゥットゥルー♪",
+        "en": "Tutturu~"
+      },
+      {
+        "index": 18,
+        "id": 18,
+        "jp": "賽銭取り立て",
+        "en": "Donation Collector"
+      },
+      {
+        "index": 19,
+        "id": 19,
+        "jp": "マジックユーザー",
+        "en": "Magic User"
+      },
+      {
+        "index": 20,
+        "id": 20,
+        "jp": "命運操作",
+        "en": "Fate Manipulation"
+      },
+      {
+        "index": 21,
+        "id": 21,
+        "jp": "歌姫",
+        "en": "Songstress"
+      },
+      {
+        "index": 22,
+        "id": 22,
+        "jp": "アイテムブースト",
+        "en": "Item Boost"
+      },
+      {
+        "index": 23,
+        "id": 23,
+        "jp": "【剣】スキル技の\n【クリティカル率】がアップする。",
+        "en": "Raises Crit Rate of\nSword skills."
+      },
+      {
+        "index": 24,
+        "id": 24,
+        "jp": "集中攻撃使用時の\nコスチュームGET確率がアップする。",
+        "en": "Raises costume drop rate\nwhen using Focused Attack."
+      },
+      {
+        "index": 25,
+        "id": 25,
+        "jp": "戦闘中のターン終了時に、\n味方全員のHPがすこし回復する。",
+        "en": "Slightly restores all allies' HP\nat the end of each battle turn."
+      },
+      {
+        "index": 26,
+        "id": 26,
+        "jp": "先制攻撃率がアップし不意打ちを無効化。\nさらに「逃げる」が必ず成功する。",
+        "en": "Raises preemptive rate, prevents\nambushes, and Escape always succeeds."
+      },
+      {
+        "index": 27,
+        "id": 27,
+        "jp": "戦闘中、1ターン経過するたびに、\n味方全体の【命中率】がアップする。",
+        "en": "Raises all allies' Accuracy\nwith each turn elapsed in battle."
+      },
+      {
+        "index": 28,
+        "id": 28,
+        "jp": "戦闘中、HPが少なくなると、\n攻撃で与えるダメージがアップする。",
+        "en": "Raises attack damage dealt\nwhen HP is low in battle."
+      },
+      {
+        "index": 29,
+        "id": 29,
+        "jp": "戦闘中、HPが少なくなると、\n【素早さ】がアップする。",
+        "en": "Raises Speed when HP\nis low in battle."
+      },
+      {
+        "index": 30,
+        "id": 30,
+        "jp": "【格闘】スキル技の\n【クリティカル率】がアップする。",
+        "en": "Raises Crit Rate of\nFist skills."
+      },
+      {
+        "index": 31,
+        "id": 31,
+        "jp": "【銃】スキル技の\n【クリティカル率】がアップする。",
+        "en": "Raises Crit Rate of\nGun skills."
+      },
+      {
+        "index": 32,
+        "id": 32,
+        "jp": "【長物】スキル技の\n【クリティカル率】がアップする。",
+        "en": "Raises Crit Rate of\nPolearm skills."
+      },
+      {
+        "index": 33,
+        "id": 33,
+        "jp": "フルパワー!状態の時に、\n【素早さ】がアップする。",
+        "en": "Raises Speed while in\nFull Power! state."
+      },
+      {
+        "index": 34,
+        "id": 34,
+        "jp": "フルパワー!状態の時、\n攻撃で与えるダメージがアップする。",
+        "en": "Raises attack damage dealt\nwhile in Full Power! state."
+      },
+      {
+        "index": 35,
+        "id": 35,
+        "jp": "戦闘中、味方全員の能力がアップする。\nハルヒのゴキゲン度で数値は変わる。",
+        "en": "Raises all allies' stats in battle.\nEffect scales with Haruhi's Mood."
+      },
+      {
+        "index": 36,
+        "id": 36,
+        "jp": "戦闘後にもらえる経験値が増える。",
+        "en": "Increases EXP earned after battle."
+      },
+      {
+        "index": 37,
+        "id": 37,
+        "jp": "戦闘中、味方全員の\nクリスタル回復値がアップする。",
+        "en": "Raises Crystal recovery for\nall allies in battle."
+      },
+      {
+        "index": 38,
+        "id": 38,
+        "jp": "戦闘中、HPが少なくなると\n敵から受けるダメージが少なくなる。",
+        "en": "Reduces damage taken from enemies\nwhen HP is low in battle."
+      },
+      {
+        "index": 39,
+        "id": 39,
+        "jp": "戦闘中、1ターン経過するたびに\n味方全体の【クリティカル率】がアップする。",
+        "en": "Raises all allies' Crit Rate\nwith each turn elapsed in battle."
+      },
+      {
+        "index": 40,
+        "id": 40,
+        "jp": "戦闘終了後、\nアイテムを入手する確率が上がる。",
+        "en": "Raises the chance of obtaining\nitems after battle."
+      },
+      {
+        "index": 41,
+        "id": 41,
+        "jp": "戦闘終了後にもらえるお金が増える。",
+        "en": "Increases money earned after battle."
+      },
+      {
+        "index": 42,
+        "id": 42,
+        "jp": "【杖】スキル技の\n【クリティカル率】がアップする。",
+        "en": "Raises Crit Rate of\nRod skills."
+      },
+      {
+        "index": 43,
+        "id": 43,
+        "jp": "戦闘中、味方全員の【運】をアップする。\nレミリアのゴキゲン度で数値が変わる。",
+        "en": "Raises all allies' Luck in battle.\nEffect scales with Remilia's Mood."
+      },
+      {
+        "index": 44,
+        "id": 44,
+        "jp": "テンションゲージの増加量がアップする。",
+        "en": "Increases Tension Gauge gain."
+      },
+      {
+        "index": 45,
+        "id": 45,
+        "jp": "戦闘中に使用した、\n回復アイテムの回復量がアップする。",
+        "en": "Increases recovery from healing\nitems used in battle."
+      }
+    ]
+  }
+}
