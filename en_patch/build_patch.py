@@ -32,7 +32,11 @@ DECRYPTED_EBOOT = PATCH_DIR / "base" / "EBOOT_decrypted.BIN"
 ANA_GIM_PATCHES = [
     (None, "battle/ana/bt_moji.ana", 0, "bt_moji_gim0.png"),
     (None, "battle/ana/result.ana", 0, "result_gim0.png"),
+    (None, "battle/ana/result.ana", 2, "result_gim2.png"),
     (None, "battle/ana/bt_main.ana", 0, "bt_main_gim0.png"),
+    (None, "battle/ana/bt_main.ana", 5, "bt_main_gim5.png"),
+    (None, "battle/ana/bt_st_text.ana", 9, "bt_st_text_gim9.png"),
+    (None, "battle/ana/bt_st_text.ana", 11, "bt_st_text_gim11.png"),
     (None, "battle/ana/tu_battle.ana", 0, "tutorials/tu_battle00.gim.png"),
     (None, "im/im_command.ana", 1, "im_command_gim1.png"),
     (None, "dlc/ana/dlc.ana", 0, "menu_gim0.png"),
@@ -137,6 +141,7 @@ def ensure_visual_assets(src_iso: Path) -> None:
         ASSETS_EN_DIR / "ti_logo01_gim1.png",
         ASSETS_EN_DIR / "ndch_htag_gim4.png",
         ASSETS_EN_DIR / "install_mis_gim1.png",
+        ASSETS_EN_DIR / "bt_st_text_gim11.png",
         ASSETS_EN_DIR / "ICON0.PNG",
         ASSETS_EN_DIR / "PIC1.PNG",
     ]
@@ -232,10 +237,12 @@ def main() -> None:
     patched_gfx_files = 0
     rebuilt_nested_kpds = 0
 
-    top_ana_map = {ana: (gidx, ASSETS_EN_DIR / png) for kpd, ana, gidx, png in ANA_GIM_PATCHES if kpd is None}
+    top_ana_map: Dict[str, list] = {}
     nested_ana_map: Dict[str, list] = {}
     for kpd, ana, gidx, png in ANA_GIM_PATCHES:
-        if kpd is not None:
+        if kpd is None:
+            top_ana_map.setdefault(ana, []).append((gidx, ASSETS_EN_DIR / png))
+        else:
             nested_ana_map.setdefault(kpd, []).append((ana, gidx, ASSETS_EN_DIR / png))
 
     with open(src_iso, "rb") as f:
@@ -265,12 +272,13 @@ def main() -> None:
                     top_replacements[p] = gim_tool.encode_gim_like(orig, Image.open(png_path))
                     patched_gfx_files += 1
             elif p in top_ana_map:
-                gidx, png_path = top_ana_map[p]
-                if png_path.exists():
-                    f.seek(o)
-                    orig = f.read(s)
-                    top_replacements[p] = patch_ana_gim(orig, gidx, png_path)
-                    patched_gfx_files += 1
+                f.seek(o)
+                cur = f.read(s)
+                for gidx, png_path in top_ana_map[p]:
+                    if png_path.exists():
+                        cur = patch_ana_gim(cur, gidx, png_path)
+                        patched_gfx_files += 1
+                top_replacements[p] = cur
             elif pl.endswith(".kpd"):
                 _, subs = kpd_tool.parse_kpd_entries(f, o)
                 sub_reps: Dict[str, bytes] = {}

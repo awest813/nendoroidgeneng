@@ -230,6 +230,74 @@ def gen_install_mis_gim1() -> None:
     canvas.save(OUT_DIR / "install_mis_gim1.png")
 
 
+def gen_battle_extra_sprites() -> None:
+    """Localize 4 additional in-battle @ANA GIMs: bt_st_text (9, 11), bt_main (5), result (2)."""
+    audit_root = ROOT / "en_patch" / "assets_audit"
+
+    # 1. battle/ana/bt_st_text.ana GIM 9 (128x128): In-battle buff/debuff stat popups
+    c9 = Image.new("RGBA", (128, 128), (0, 0, 0, 0))
+    d9 = ImageDraw.Draw(c9)
+    grn = (18, 145, 55, 255)
+    f9 = get_font(15, FONT_ARIAL)
+    f9_sm = get_font(14, FONT_ARIAL)
+    stat_items = [
+        ((33, 16), "ATK", f9),
+        ((96, 16), "DEF", f9),
+        ((33, 48), "SPD", f9),
+        ((96, 48), "EVA", f9),
+        ((28, 80), "MND", f9_sm),
+        ((64, 80), "CHM", f9_sm),
+        ((100, 80), "LCK", f9_sm),
+        ((33, 112), "HIT", f9),
+        ((96, 112), "CRIT", f9),
+    ]
+    for xy, txt, fnt in stat_items:
+        draw_outlined_text(d9, xy, txt, fnt, fill=grn, stroke_fill=W, stroke_width=2, anchor="mm")
+    c9.save(OUT_DIR / "bt_st_text_gim9.png")
+
+    # 2. battle/ana/bt_st_text.ana GIM 11 (128x128): In-battle status ailment popups
+    c11 = Image.new("RGBA", (128, 128), (0, 0, 0, 0))
+    f11 = get_font(18, FONT_ARIAL)
+    f11_sm = get_font(15, FONT_ARIAL)
+    ailments = [
+        ((64, 14), "CHARM", f11, (255, 160, 240), (235, 65, 210)),
+        ((32, 38), "TIMID", f11_sm, (140, 225, 255), (45, 110, 235)),
+        ((92, 38), "RAGE", f11, (255, 235, 60), (235, 70, 25)),
+        ((28, 62), "CRY", f11, (130, 245, 245), (30, 155, 200)),
+        ((92, 62), "DIZZY", f11_sm, (195, 105, 255), (145, 30, 225)),
+        ((42, 86), "HYPER", f11_sm, (235, 255, 70), (75, 200, 65)),
+        ((102, 86), "SLEEP", f11_sm, (150, 205, 225), (45, 95, 130)),
+        ((64, 112), "SHOCK", f11, (235, 110, 235), (65, 110, 240)),
+    ]
+    for xy, txt, fnt, top_c, bot_c in ailments:
+        draw_gradient_text(
+            c11, xy, txt, fnt,
+            top_rgb=top_c, bot_rgb=bot_c,
+            stroke_rgba=(20, 20, 35, 255), stroke_width=2, anchor="mm",
+        )
+    c11.save(OUT_DIR / "bt_st_text_gim11.png")
+
+    # 3. battle/ana/bt_main.ana GIM 5 (256x128): Costume drop popup (コスチューム -> COSTUME)
+    orig5 = Image.open(audit_root / "bt_main_gim5.png").convert("RGBA")
+    arr5 = np.array(orig5)
+    arr5[0:38, 0:100, :] = 0
+    c5 = Image.fromarray(arr5, "RGBA")
+    d5 = ImageDraw.Draw(c5)
+    draw_outlined_text(d5, (50, 19), "COSTUME", get_font(16, FONT_ARIAL), fill=(65, 65, 75, 255), stroke_fill=W, stroke_width=3, anchor="mm")
+    c5.save(OUT_DIR / "bt_main_gim5.png")
+
+    # 4. battle/ana/result.ana GIM 2 (64x64): Battle Results buttons (終了 -> Done, つぎへ -> Next)
+    orig2 = Image.open(audit_root / "result_gim2.png").convert("RGBA")
+    arr2 = np.array(orig2)
+    arr2[0:22, 24:64, :] = 0   # clear 終了 (keep ○ at x=0..22, y=0..22)
+    arr2[22:42, 0:58, :] = 0   # clear つぎへ (keep bottom ○ and arrow at y=42..64)
+    c2 = Image.fromarray(arr2, "RGBA")
+    d2 = ImageDraw.Draw(c2)
+    draw_outlined_text(d2, (44, 11), "Done", get_font(13, FONT_ARIAL), fill=W, stroke_fill=(45, 45, 55, 255), stroke_width=2, anchor="mm")
+    draw_outlined_text(d2, (26, 32), "Next", get_font(14, FONT_ARIAL), fill=W, stroke_fill=(45, 45, 55, 255), stroke_width=2, anchor="mm")
+    c2.save(OUT_DIR / "result_gim2.png")
+
+
 def generate_r3_assets() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     gen_ndch_mg_gim1()
@@ -237,6 +305,7 @@ def generate_r3_assets() -> None:
     gen_ndch_hja_gim0()
     gen_ndch_rule_cards()
     gen_install_mis_gim1()
+    gen_battle_extra_sprites()
 
 
 if __name__ == "__main__":
