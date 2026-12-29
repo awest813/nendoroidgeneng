@@ -5,9 +5,10 @@ import time
 from pathlib import Path
 from PIL import Image
 
-PPSSPP = Path(r"C:\Users\allen\Downloads\PPSSPPGold\PPSSPPWindows64.exe")
-ISO = Path(r"c:\Users\allen\Downloads\Nendoroid Generation (Japan)\Nendoroid Generation (Japan) [EN].iso")
-OUT_DIR = Path(r"c:\Users\allen\Downloads\Nendoroid Generation (Japan)\en_patch\playtest_shots_ng")
+import os
+PPSSPP = Path(os.environ.get("PPSSPP_EXE", "PPSSPPWindows64.exe"))
+ISO = Path(__file__).resolve().parent.parent.parent / "Nendoroid Generation (Japan) [EN].iso"
+OUT_DIR = Path(__file__).resolve().parent.parent / "playtest_shots_ng"
 
 user32 = ctypes.windll.user32
 gdi32 = ctypes.windll.gdi32

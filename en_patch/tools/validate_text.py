@@ -5,7 +5,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path(r"c:\Users\allen\Downloads\Nendoroid Generation (Japan)")
+ROOT = Path(__file__).resolve().parent.parent.parent
 TEXT_DIR = ROOT / "en_patch" / "text"
 
 # Tags whose exact text must be preserved (everything except TALK speaker names)

@@ -5,7 +5,7 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-ROOT = Path(r"c:\Users\allen\Downloads\Nendoroid Generation (Japan)")
+ROOT = Path(__file__).resolve().parent.parent.parent
 ISO_PATH = ROOT / "Nendoroid Generation (Japan).iso"
 OUT_DIR = ROOT / "en_patch" / "text"
 sys.path.insert(0, str(ROOT / "en_patch" / "tools"))

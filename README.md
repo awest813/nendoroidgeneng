@@ -23,14 +23,15 @@ Complete English translation toolchain, script database, and localized UI asset 
 2. *(Optional, for `EBOOT.BIN` boot/save dialogs)* Place your PPSSPP-dumped decrypted `EBOOT.BIN` at `en_patch/base/EBOOT_decrypted.BIN`.
 3. Install Python dependencies (`Python 3.10+`):
    ```powershell
-   pip install pillow numpy
+   pip install -r requirements.txt
    ```
-4. Validate translations and build the patched ISO:
+4. **Windows (One-Click):** Double-click `build_en_iso.bat` — OR run manually:
    ```powershell
    python en_patch/tools/validate_text.py
    python en_patch/build_patch.py
    python en_patch/tools/verify_iso.py
    ```
+   *(All 28 localized English UI/tutorial/logo/XMB visual assets are automatically generated from your ISO on first run.)*
 5. Boot `Nendoroid Generation (Japan) [EN].iso` in **PPSSPP** or on CFW PSP.
    - **Important:** Do **not** enable in-game "Data Install" (it installs the untranslated PGD-encrypted `INSDIR/DATAPACK.KPD` to Memory Stick).
 

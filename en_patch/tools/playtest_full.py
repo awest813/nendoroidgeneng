@@ -8,7 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from playtest_newgame import PPSSPP, ISO, find_ppsspp_hwnd, capture_hwnd
 
-OUT_DIR = Path(r"c:\Users\allen\Downloads\Nendoroid Generation (Japan)\en_patch\playtest_final")
+OUT_DIR = Path(__file__).resolve().parent.parent / "playtest_final"
 user32 = ctypes.windll.user32
 
 VK_SPACE = 0x20

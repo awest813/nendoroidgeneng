@@ -5,7 +5,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-ROOT = Path(r"c:\Users\allen\Downloads\Nendoroid Generation (Japan)")
+ROOT = Path(__file__).resolve().parent.parent.parent
 TEXT_DIR = ROOT / "en_patch" / "text"
 GLOSSARY = json.loads((TEXT_DIR / "glossary.json").read_text(encoding="utf-8"))
 

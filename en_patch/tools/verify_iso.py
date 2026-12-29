@@ -2,7 +2,7 @@
 import sys
 from pathlib import Path
 
-ROOT = Path(r"c:\Users\allen\Downloads\Nendoroid Generation (Japan)")
+ROOT = Path(__file__).resolve().parent.parent.parent
 PATCHED_ISO = ROOT / "Nendoroid Generation (Japan) [EN].iso"
 sys.path.insert(0, str(ROOT / "en_patch" / "tools"))
 

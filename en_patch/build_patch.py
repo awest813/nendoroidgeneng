@@ -6,7 +6,7 @@ import time
 from pathlib import Path
 from typing import Dict, Set
 
-ROOT = Path(r"c:\Users\allen\Downloads\Nendoroid Generation (Japan)")
+ROOT = Path(__file__).resolve().parent.parent
 SRC_ISO = ROOT / "Nendoroid Generation (Japan).iso"
 DST_ISO = ROOT / "Nendoroid Generation (Japan) [EN].iso"
 PATCH_DIR = ROOT / "en_patch"
@@ -121,16 +121,49 @@ def maybe_wrap(text: str, max_px: int, glyphs: dict, is_dialogue: bool = False) 
     return text
 
 
+def ensure_visual_assets(src_iso: Path) -> None:
+    """Auto-extract base PNGs from src_iso and generate all 28 localized English visual assets if missing."""
+    required = [
+        TUT_EN_DIR / "tu_union02.gim.png",
+        ASSETS_EN_DIR / "ti_logo01_gim1.png",
+        ASSETS_EN_DIR / "ICON0.PNG",
+        ASSETS_EN_DIR / "PIC1.PNG",
+    ]
+    if all(p.exists() for p in required):
+        return
+    print("[0/5] Bootstrapping localized English visual assets from source ISO...")
+    import extract_ui_base
+    import gen_ui_assets
+    import gen_ui_assets_r2
+    import gen_title_logo
+    import gen_xmb_assets
+
+    extract_ui_base.extract_base_assets(src_iso, PATCH_DIR / "assets_audit")
+    gen_ui_assets.generate_tutorials()
+    gen_ui_assets.generate_ui_sprites()
+    gen_ui_assets_r2.gen_title_menu()
+    gen_ui_assets_r2.gen_boot_notice()
+    gen_ui_assets_r2.gen_im_map_labels()
+    gen_ui_assets_r2.gen_menu_sprites()
+    gen_title_logo.gen_title_logo()
+    gen_xmb_assets.main()
+
+
 def main() -> None:
     t0 = time.time()
+    src_iso = Path(sys.argv[1]) if len(sys.argv) > 1 else SRC_ISO
+    dst_iso = Path(sys.argv[2]) if len(sys.argv) > 2 else DST_ISO
+    if not src_iso.exists():
+        raise FileNotFoundError(f"Source ISO not found: {src_iso}")
     BUILD_DIR.mkdir(parents=True, exist_ok=True)
+    ensure_visual_assets(src_iso)
 
-    idx = iso_tool.index_iso(SRC_ISO)
+    idx = iso_tool.index_iso(src_iso)
     kpd_lba, _, _ = idx["/PSP_GAME/USRDIR/DATAPACK.KPD"]
     sfo_lba, sfo_sz, _ = idx["/PSP_GAME/PARAM.SFO"]
 
     # 1. Load font metrics from pkdata/font_00.kpd
-    with open(SRC_ISO, "rb") as f:
+    with open(src_iso, "rb") as f:
         _, top_files = kpd_tool.parse_kpd_entries(f, kpd_lba * 2048)
         top_map = {p: (o, s) for p, o, s in top_files}
         fo, _ = top_map["pkdata/font_00.kpd"]
@@ -190,7 +223,7 @@ def main() -> None:
         if kpd is not None:
             nested_ana_map.setdefault(kpd, []).append((ana, gidx, ASSETS_EN_DIR / png))
 
-    with open(SRC_ISO, "rb") as f:
+    with open(src_iso, "rb") as f:
         for p, o, s in top_files:
             pl = p.lower()
             if pl.endswith(".mwm"):
@@ -290,9 +323,9 @@ def main() -> None:
         iso_reps["/PSP_GAME/SYSDIR/EBOOT.BIN"] = patched_eboot
         print(f"      Patched decrypted EBOOT.BIN ({len(eboot_tool.EBOOT_PATCHES)} hardcoded strings)")
 
-    print(f"[5/5] Writing patched ISO -> {DST_ISO.name} ...")
-    iso_tool.patch_iso(SRC_ISO, DST_ISO, iso_reps)
-    print(f"Done in {time.time() - t0:.1f}s! Output: {DST_ISO} ({DST_ISO.stat().st_size:,} bytes)")
+    print(f"[5/5] Writing patched ISO -> {dst_iso.name} ...")
+    iso_tool.patch_iso(src_iso, dst_iso, iso_reps)
+    print(f"Done in {time.time() - t0:.1f}s! Output: {dst_iso} ({dst_iso.stat().st_size:,} bytes)")
 
 
 if __name__ == "__main__":
