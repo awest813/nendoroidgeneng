@@ -93,7 +93,7 @@ def main() -> None:
         assert tut_ok == 15, f"Expected 15 tutorial GIMs, got {tut_ok}"
         print(f"  [PASS] All {tut_ok}/15 tutorial GIMs decode cleanly (512x256)")
 
-        # Verify all 27 patched @ANA GIMs decode cleanly from final ISO
+        # Verify all 30 patched @ANA GIMs decode cleanly from final ISO
         ana_targets = [
             (None, "battle/ana/bt_moji.ana", 0),
             (None, "battle/ana/result.ana", 0),
@@ -105,6 +105,8 @@ def main() -> None:
             (None, "battle/ana/bt_game_over.ana", 0),
             (None, "battle/ana/tu_battle.ana", 0),
             (None, "im/im_command.ana", 1),
+            (None, "mapdata/ana/anita_0000.ana", 0),
+            (None, "mapdata/ana/anita_0000.ana", 1),
             (None, "dlc/ana/dlc.ana", 0),
             (None, "install/mis.ana", 1),
             ("pkdata/mapcommon.kpd", "ana/fd_menu.ana", 0),
@@ -122,6 +124,7 @@ def main() -> None:
             ("pkdata/ndch.kpd", "2d/hja.ana", 0),
             ("pkdata/ndch.kpd", "2d/hja.ana", 1),
             ("pkdata/ndch.kpd", "2d/htag.ana", 4),
+            ("pkdata/ndch.kpd", "2d/nendotti.ana", 3),
         ]
         for kname, aname, gidx in ana_targets:
             if kname:

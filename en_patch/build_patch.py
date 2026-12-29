@@ -41,6 +41,8 @@ ANA_GIM_PATCHES = [
     (None, "battle/ana/bt_game_over.ana", 0, "bt_game_over_gim0.png"),
     (None, "battle/ana/tu_battle.ana", 0, "tutorials/tu_battle00.gim.png"),
     (None, "im/im_command.ana", 1, "im_command_gim1.png"),
+    (None, "mapdata/ana/anita_0000.ana", 0, "anita_0000_gim0.png"),
+    (None, "mapdata/ana/anita_0000.ana", 1, "anita_0000_gim1.png"),
     (None, "dlc/ana/dlc.ana", 0, "menu_gim0.png"),
     (None, "install/mis.ana", 1, "install_mis_gim1.png"),
     ("pkdata/mapcommon.kpd", "ana/fd_menu.ana", 0, "fd_menu_gim0.png"),
@@ -58,6 +60,7 @@ ANA_GIM_PATCHES = [
     ("pkdata/ndch.kpd", "2d/hja.ana", 0, "ndch_hja_gim0.png"),
     ("pkdata/ndch.kpd", "2d/hja.ana", 1, "ndch_hja_gim1.png"),
     ("pkdata/ndch.kpd", "2d/htag.ana", 4, "ndch_htag_gim4.png"),
+    ("pkdata/ndch.kpd", "2d/nendotti.ana", 3, "ndch_nendotti_gim3.png"),
 ]
 
 
@@ -172,6 +175,8 @@ def ensure_visual_assets(src_iso: Path) -> None:
         ASSETS_EN_DIR / "bt_st_text_gim11.png",
         ASSETS_EN_DIR / "bt_game_over_gim0.png",
         ASSETS_EN_DIR / "ndch_amh_gim2.png",
+        ASSETS_EN_DIR / "anita_0000_gim1.png",
+        ASSETS_EN_DIR / "ndch_nendotti_gim3.png",
         ASSETS_EN_DIR / "ICON0.PNG",
         ASSETS_EN_DIR / "PIC1.PNG",
     ]

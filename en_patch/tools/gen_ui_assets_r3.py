@@ -375,6 +375,61 @@ def gen_ndch_amh_callouts() -> None:
     c2.save(OUT_DIR / "ndch_amh_gim2.png")
 
 
+def gen_chapter_titles_and_mood() -> None:
+    """Localize mapdata/ana/anita_0000.ana GIM 0 & 1 (all 5 Chapter Title Cards) and ndch nendotti.ana GIM 3 (MOOD)."""
+    # 1. anita_0000.ana GIM 0 (256x256): Exact @ANT UV boxes:
+    # (0..256, 0..64): School Rumors      (0..256, 64..128): Game Tournament
+    # (0..192, 128..192): Treasure Hunt   (192..256, 128..192): Arc
+    # (0..256, 192..256): Cake Making
+    c0 = Image.new("RGBA", (256, 256), (0, 0, 0, 0))
+    gold = ((255, 235, 95), (245, 140, 20))
+    items0 = [
+        ((128, 32), "School Rumors", 28),
+        ((128, 96), "Game Tournament", 24),
+        ((96, 160), "Treasure Hunt", 22),
+        ((224, 160), "Arc", 24),
+        ((128, 224), "Cake Making", 30),
+    ]
+    for xy, txt, sz in items0:
+        draw_gradient_text(
+            c0, xy, txt, get_font(sz, FONT_ARIAL),
+            top_rgb=gold[0], bot_rgb=gold[1],
+            stroke_rgba=BLK, stroke_width=3,
+            outer_stroke_rgba=W, outer_stroke_width=5, anchor="mm",
+        )
+    c0.save(OUT_DIR / "anita_0000_gim0.png")
+
+    # 2. anita_0000.ana GIM 1 (512x64): (0..448, 0..64): Nendoro World, (448..512, 0..64): Arc
+    c1 = Image.new("RGBA", (512, 64), (0, 0, 0, 0))
+    flame = ((255, 195, 70), (245, 65, 35))
+    draw_gradient_text(
+        c1, (224, 32), "Nendoro World", get_font(44, FONT_ARIAL),
+        top_rgb=flame[0], bot_rgb=flame[1],
+        stroke_rgba=BLK, stroke_width=3,
+        outer_stroke_rgba=W, outer_stroke_width=5, anchor="mm",
+    )
+    draw_gradient_text(
+        c1, (480, 32), "Arc", get_font(26, FONT_ARIAL),
+        top_rgb=flame[0], bot_rgb=flame[1],
+        stroke_rgba=BLK, stroke_width=3,
+        outer_stroke_rgba=W, outer_stroke_width=5, anchor="mm",
+    )
+    c1.save(OUT_DIR / "anita_0000_gim1.png")
+
+    # 3. pkdata/ndch.kpd::2d/nendotti.ana GIM 3 (256x256): Replace ゴキゲン (x=80..158, y=193..221) -> MOOD
+    orig3 = Image.open(AUDIT_NDCH / "nendotti_gim3.png").convert("RGBA")
+    arr3 = np.array(orig3)
+    arr3[193:221, 80:158, :] = 0
+    c3 = Image.fromarray(arr3, "RGBA")
+    draw_gradient_text(
+        c3, (119, 207), "MOOD", get_font(18, FONT_ARIAL),
+        top_rgb=(255, 240, 80), bot_rgb=(245, 130, 15),
+        stroke_rgba=BLK, stroke_width=2,
+        outer_stroke_rgba=W, outer_stroke_width=4, anchor="mm",
+    )
+    c3.save(OUT_DIR / "ndch_nendotti_gim3.png")
+
+
 def generate_r3_assets() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     gen_ndch_mg_gim1()
@@ -385,6 +440,7 @@ def generate_r3_assets() -> None:
     gen_install_mis_gim1()
     gen_battle_extra_sprites()
     gen_bt_game_over()
+    gen_chapter_titles_and_mood()
 
 
 if __name__ == "__main__":
