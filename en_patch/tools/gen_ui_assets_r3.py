@@ -298,6 +298,43 @@ def gen_battle_extra_sprites() -> None:
     c2.save(OUT_DIR / "result_gim2.png")
 
 
+def gen_bt_game_over() -> None:
+    """battle/ana/bt_game_over.ana GIM 0 (128x128): Stylized icy-blue 'GAME OVER' tiles for 7-slot @ANT arc.
+    Preserves sparkle/drop particles in x=104..128, y=0..56!
+    Slot layout (7 slots along +30..-30 deg arc):
+      0: 'GA' (0..52, 0..42)     1: 'M' (52..96, 0..42)      2: 'E' (0..44, 42..84)
+      3: blank space (100..102, 124..126)
+      4: 'O' (44..88, 42..84)    5: 'V' (0..44, 84..126)     6: 'ER' (44..96, 84..126)
+    """
+    audit_root = ROOT / "en_patch" / "assets_audit"
+    orig = Image.open(audit_root / "bt_game_over_gim0.png").convert("RGBA")
+    arr = np.array(orig)
+    # Preserve ONLY the sparkle/drop particles at x=104..128, y=0..56
+    particles = arr[0:56, 104:128].copy()
+    arr[:, :, :] = 0
+    arr[0:56, 104:128] = particles
+    canvas = Image.fromarray(arr, "RGBA")
+
+    f_pair = get_font(28, FONT_ARIAL)
+    f_single = get_font(31, FONT_ARIAL)
+    tiles = [
+        ((26, 21), "GA", f_pair),
+        ((74, 21), "M", f_single),
+        ((22, 63), "E", f_single),
+        ((66, 63), "O", f_single),
+        ((22, 105), "V", f_single),
+        ((70, 105), "ER", f_pair),
+    ]
+    for xy, txt, fnt in tiles:
+        draw_gradient_text(
+            canvas, xy, txt, fnt,
+            top_rgb=(175, 250, 255), bot_rgb=(55, 145, 245),
+            stroke_rgba=(40, 75, 140, 255), stroke_width=2,
+            outer_stroke_rgba=W, outer_stroke_width=4, anchor="mm",
+        )
+    canvas.save(OUT_DIR / "bt_game_over_gim0.png")
+
+
 def generate_r3_assets() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     gen_ndch_mg_gim1()
@@ -306,6 +343,7 @@ def generate_r3_assets() -> None:
     gen_ndch_rule_cards()
     gen_install_mis_gim1()
     gen_battle_extra_sprites()
+    gen_bt_game_over()
 
 
 if __name__ == "__main__":

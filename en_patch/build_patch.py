@@ -1,6 +1,7 @@
 """End-to-end English patch builder for Nendoroid Generation (PSP / ULJS-00441)."""
 import json
 import re
+import struct
 import sys
 import time
 from pathlib import Path
@@ -37,6 +38,7 @@ ANA_GIM_PATCHES = [
     (None, "battle/ana/bt_main.ana", 5, "bt_main_gim5.png"),
     (None, "battle/ana/bt_st_text.ana", 9, "bt_st_text_gim9.png"),
     (None, "battle/ana/bt_st_text.ana", 11, "bt_st_text_gim11.png"),
+    (None, "battle/ana/bt_game_over.ana", 0, "bt_game_over_gim0.png"),
     (None, "battle/ana/tu_battle.ana", 0, "tutorials/tu_battle00.gim.png"),
     (None, "im/im_command.ana", 1, "im_command_gim1.png"),
     (None, "dlc/ana/dlc.ana", 0, "menu_gim0.png"),
@@ -65,6 +67,30 @@ def patch_ana_gim(ana_bytes: bytes, gim_idx: int, png_path: Path) -> bytes:
     assert len(new_gim) == len(orig_gim), f"GIM size mismatch on {png_path.name}"
     out = bytearray(ana_bytes)
     out[st : st + ln] = new_gim
+    return bytes(out)
+
+
+def patch_bt_game_over_uvs(ana_bytes: bytes) -> bytes:
+    """Update all 154 (22 frames x 7 slots) @ANT UV & pivot records in bt_game_over.ana for 'GAME OVER'."""
+    out = bytearray(ana_bytes)
+    # 7 slots along the symmetrical +30..-30 deg arc: GA, M, E, [space], O, V, ER
+    # Fine-tuned pivot_x offsets balance letter spacing across the rainbow arc!
+    slot_uvs = [
+        (0.0, 0.0, 52.0, 42.0, 22.0, 21.0),      # slot 0: GA (nudge slightly left)
+        (52.0, 0.0, 96.0, 42.0, 19.0, 21.0),     # slot 1: M
+        (0.0, 42.0, 44.0, 84.0, 28.0, 21.0),     # slot 2: E (nudge slightly left toward M)
+        (100.0, 124.0, 102.0, 126.0, 1.0, 1.0),  # slot 3: transparent space
+        (44.0, 42.0, 88.0, 84.0, 16.0, 21.0),    # slot 4: O (nudge slightly right toward V)
+        (0.0, 84.0, 44.0, 126.0, 25.0, 21.0),    # slot 5: V
+        (44.0, 84.0, 96.0, 126.0, 30.0, 21.0),   # slot 6: ER (nudge slightly right)
+    ]
+    base = 0x4EA0
+    assert out[0x4E80:0x4E84] == b"@ANT", "Unexpected @ANT offset in bt_game_over.ana"
+    for i in range(154):
+        u0, v0, u1, v1, px, py = slot_uvs[i % 7]
+        off = base + i * 0x60
+        struct.pack_into("<4f", out, off + 0x10, u0, v0, u1, v1)
+        struct.pack_into("<2f", out, off + 0x30, px, py)
     return bytes(out)
 
 UNICODE_FALLBACKS = {
@@ -142,6 +168,7 @@ def ensure_visual_assets(src_iso: Path) -> None:
         ASSETS_EN_DIR / "ndch_htag_gim4.png",
         ASSETS_EN_DIR / "install_mis_gim1.png",
         ASSETS_EN_DIR / "bt_st_text_gim11.png",
+        ASSETS_EN_DIR / "bt_game_over_gim0.png",
         ASSETS_EN_DIR / "ICON0.PNG",
         ASSETS_EN_DIR / "PIC1.PNG",
     ]
@@ -278,6 +305,8 @@ def main() -> None:
                     if png_path.exists():
                         cur = patch_ana_gim(cur, gidx, png_path)
                         patched_gfx_files += 1
+                if p == "battle/ana/bt_game_over.ana":
+                    cur = patch_bt_game_over_uvs(cur)
                 top_replacements[p] = cur
             elif pl.endswith(".kpd"):
                 _, subs = kpd_tool.parse_kpd_entries(f, o)
