@@ -52,6 +52,8 @@ ANA_GIM_PATCHES = [
     ("pkdata/shop.kpd", "ana/shop.ana", 0, "menu_gim0.png"),
     ("pkdata/ndch.kpd", "2d/mg.ana", 1, "ndch_mg_gim1.png"),
     ("pkdata/ndch.kpd", "2d/amh.ana", 0, "ndch_amh_gim0.png"),
+    ("pkdata/ndch.kpd", "2d/amh.ana", 1, "ndch_amh_gim1.png"),
+    ("pkdata/ndch.kpd", "2d/amh.ana", 2, "ndch_amh_gim2.png"),
     ("pkdata/ndch.kpd", "2d/amh.ana", 3, "ndch_amh_gim3.png"),
     ("pkdata/ndch.kpd", "2d/hja.ana", 0, "ndch_hja_gim0.png"),
     ("pkdata/ndch.kpd", "2d/hja.ana", 1, "ndch_hja_gim1.png"),
@@ -169,6 +171,7 @@ def ensure_visual_assets(src_iso: Path) -> None:
         ASSETS_EN_DIR / "install_mis_gim1.png",
         ASSETS_EN_DIR / "bt_st_text_gim11.png",
         ASSETS_EN_DIR / "bt_game_over_gim0.png",
+        ASSETS_EN_DIR / "ndch_amh_gim2.png",
         ASSETS_EN_DIR / "ICON0.PNG",
         ASSETS_EN_DIR / "PIC1.PNG",
     ]

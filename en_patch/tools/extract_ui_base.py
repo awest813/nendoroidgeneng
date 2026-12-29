@@ -51,7 +51,7 @@ def extract_base_assets(iso_path: Path, audit_dir: Path) -> None:
             (None, "im/im_command.ana", [1], r2_dir),
             (None, "install/mis.ana", [1], ndch_dir),
             ("pkdata/ndch.kpd", "2d/mg.ana", [1], ndch_dir),
-            ("pkdata/ndch.kpd", "2d/amh.ana", [0, 3], ndch_dir),
+            ("pkdata/ndch.kpd", "2d/amh.ana", [0, 1, 2, 3], ndch_dir),
             ("pkdata/ndch.kpd", "2d/hja.ana", [0, 1], ndch_dir),
             ("pkdata/ndch.kpd", "2d/htag.ana", [4], ndch_dir),
         ]

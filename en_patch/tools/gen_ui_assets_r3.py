@@ -335,10 +335,51 @@ def gen_bt_game_over() -> None:
     canvas.save(OUT_DIR / "bt_game_over_gim0.png")
 
 
+def gen_ndch_amh_callouts() -> None:
+    """pkdata/ndch.kpd::2d/amh.ana GIM 1 (256x256) & GIM 2 (128x64): Look That Way / RPS callout words."""
+    # GIM 1 exact @ANT UV boxes:
+    # (0..226, 0..64): ROCK PAPER    (226..256, 0..64): !
+    # (0..106, 64..128): SHOOT       (112..252, 66..128): LOOK
+    # (0..198, 128..190): TIE! TRY   (226..256, 130..194): !
+    # (0..152, 190..256): THAT       (152..256, 192..256): WAY
+    c1 = Image.new("RGBA", (256, 256), (0, 0, 0, 0))
+    ora = ((255, 240, 60), (245, 95, 10))
+    grn = ((245, 255, 90), (50, 225, 65))
+    items1 = [
+        ((113, 32), "ROCK PAPER", 28, ora),
+        ((241, 32), "!", 40, ora),
+        ((53, 96), "SHOOT", 25, ora),
+        ((182, 97), "LOOK", 34, grn),
+        ((99, 159), "TIE! TRY", 32, ora),
+        ((241, 162), "!", 40, grn),
+        ((76, 223), "THAT", 34, grn),
+        ((204, 224), "WAY", 32, grn),
+    ]
+    for xy, txt, sz, (top_c, bot_c) in items1:
+        draw_gradient_text(
+            c1, xy, txt, get_font(sz, FONT_ARIAL),
+            top_rgb=top_c, bot_rgb=bot_c,
+            stroke_rgba=BLK, stroke_width=3,
+            outer_stroke_rgba=W, outer_stroke_width=5, anchor="mm",
+        )
+    c1.save(OUT_DIR / "ndch_amh_gim1.png")
+
+    # GIM 2 (128x64): (0..92, 0..64): AGAIN
+    c2 = Image.new("RGBA", (128, 64), (0, 0, 0, 0))
+    draw_gradient_text(
+        c2, (46, 32), "AGAIN", get_font(24, FONT_ARIAL),
+        top_rgb=ora[0], bot_rgb=ora[1],
+        stroke_rgba=BLK, stroke_width=3,
+        outer_stroke_rgba=W, outer_stroke_width=5, anchor="mm",
+    )
+    c2.save(OUT_DIR / "ndch_amh_gim2.png")
+
+
 def generate_r3_assets() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     gen_ndch_mg_gim1()
     gen_ndch_amh_gim0()
+    gen_ndch_amh_callouts()
     gen_ndch_hja_gim0()
     gen_ndch_rule_cards()
     gen_install_mis_gim1()
