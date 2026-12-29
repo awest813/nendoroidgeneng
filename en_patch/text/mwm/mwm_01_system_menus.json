@@ -407,7 +407,7 @@
         "index": 31,
         "id": 31,
         "jp": "装備スキル",
-        "en": "Equip Skills"
+        "en": "Skills"
       },
       {
         "index": 32,
@@ -419,19 +419,19 @@
         "index": 33,
         "id": 33,
         "jp": "基本技",
-        "en": "Basic Skills"
+        "en": "Basic"
       },
       {
         "index": 34,
         "id": 34,
         "jp": "固有技",
-        "en": "Unique Skills"
+        "en": "Unique"
       },
       {
         "index": 35,
         "id": 35,
         "jp": "合体技",
-        "en": "Union Skills"
+        "en": "Union"
       },
       {
         "index": 36,
@@ -473,7 +473,7 @@
         "index": 42,
         "id": 42,
         "jp": "モデル回転",
-        "en": "Rotate Model"
+        "en": "Rotate"
       },
       {
         "index": 43,
@@ -689,7 +689,7 @@
         "index": 78,
         "id": 78,
         "jp": "少しの間、敵と遭遇しなくなった!",
-        "en": "Enemies will not appear for a while!"
+        "en": "Enemies will avoid you for a while!"
       },
       {
         "index": 79,
@@ -701,7 +701,7 @@
         "index": 80,
         "id": 80,
         "jp": "ダンジョンの入口へ戻ります!",
-        "en": "Returning to the dungeon entrance!"
+        "en": "Returning to dungeon entrance!"
       },
       {
         "index": 81,
@@ -1215,7 +1215,7 @@
         "index": 7,
         "id": 7,
         "jp": "モデル回転",
-        "en": "Rotate Model"
+        "en": "Rotate"
       },
       {
         "index": 8,
@@ -1245,13 +1245,13 @@
         "index": 13,
         "id": 13,
         "jp": "攻撃力",
-        "en": "Attack"
+        "en": "ATK"
       },
       {
         "index": 14,
         "id": 14,
         "jp": "防御力",
-        "en": "Defense"
+        "en": "DEF"
       },
       {
         "index": 15,
@@ -1311,7 +1311,7 @@
         "index": 24,
         "id": 24,
         "jp": "個数選択",
-        "en": "Select Quantity"
+        "en": "Quantity"
       },
       {
         "index": 25,
@@ -1419,25 +1419,25 @@
         "index": 42,
         "id": 42,
         "jp": "本当に買いますか?",
-        "en": "Are you sure you want to buy this?"
+        "en": "Buy this item?"
       },
       {
         "index": 43,
         "id": 43,
         "jp": "本当に売りますか?",
-        "en": "Are you sure you want to sell this?"
+        "en": "Sell this item?"
       },
       {
         "index": 44,
         "id": 44,
         "jp": "武器",
-        "en": "Weapons"
+        "en": "Weapon"
       },
       {
         "index": 45,
         "id": 45,
         "jp": "衣装",
-        "en": "Costumes"
+        "en": "Outfits"
       }
     ]
   },

@@ -141,11 +141,24 @@ def gen_menu_sprites() -> None:
     ]
     for x0, y0, x1, y1, _, _ in boxes:
         arr[y0:y1, x0:x1, :] = 0
+    # Also clear pure-white JP tabs & mission stamps (能力/装備/技, 受注/断念)
+    white_boxes = [
+        (130, 48, 173, 70, "Stats", 13),
+        (175, 48, 213, 70, "Equip", 12),
+        (215, 48, 237, 70, "Skill", 9),
+        (54, 126, 114, 155, "ACTIVE", 13),
+        (54, 155, 114, 185, "FAILED", 13),
+    ]
+    for x0, y0, x1, y1, _, _ in white_boxes:
+        arr[y0:y1, x0:x1, :] = 0
     canvas = Image.fromarray(arr, "RGBA")
     d = ImageDraw.Draw(canvas)
     for x0, y0, x1, y1, txt, sz in boxes:
         cx, cy = (x0 + x1) // 2, (y0 + y1) // 2
         draw_outlined_text(d, (cx, cy), txt, get_font(sz, FONT_ARIAL), fill=W, stroke_fill=(45, 45, 50, 255), stroke_width=2, anchor="mm")
+    for x0, y0, x1, y1, txt, sz in white_boxes:
+        cx, cy = (x0 + x1) // 2, (y0 + y1) // 2
+        d.text((cx, cy), txt, font=get_font(sz, FONT_ARIAL), fill=W, anchor="mm")
     canvas.save(OUT_DIR / "menu_gim0.png")
 
 

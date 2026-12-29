@@ -541,7 +541,7 @@
         "index": 37,
         "id": 37,
         "jp": "ダンスを最初からやり直します。",
-        "en": "Restart the dance from the beginning."
+        "en": "Restart the dance from the start."
       },
       {
         "index": 38,
@@ -565,7 +565,7 @@
         "index": 41,
         "id": 41,
         "jp": "がんばって踊れた・・・と思う!",
-        "en": "You gave it your best shot... I think!"
+        "en": "You tried your best... I think!"
       },
       {
         "index": 42,
@@ -589,7 +589,7 @@
         "index": 45,
         "id": 45,
         "jp": "最後まで上手に踊ることができた!",
-        "en": "You danced wonderfully from start to finish!"
+        "en": "Amazing dance from start to finish!"
       },
       {
         "index": 46,
@@ -1975,7 +1975,7 @@
         "index": 3,
         "id": 3,
         "jp": "なにをする?",
-        "en": "What will you do?"
+        "en": "What to do?"
       },
       {
         "index": 4,
@@ -1993,7 +1993,7 @@
         "index": 6,
         "id": 6,
         "jp": "キャラ変更",
-        "en": "Change Character"
+        "en": "Character"
       },
       {
         "index": 7,
@@ -2005,7 +2005,7 @@
         "index": 8,
         "id": 8,
         "jp": "なにをする?",
-        "en": "What will you do?"
+        "en": "What to do?"
       },
       {
         "index": 9,
@@ -2023,7 +2023,7 @@
         "index": 11,
         "id": 11,
         "jp": "ひと休み",
-        "en": "Take a Break"
+        "en": "Rest"
       },
       {
         "index": 12,
@@ -2035,7 +2035,7 @@
         "index": 13,
         "id": 13,
         "jp": "何をしてあそぶ?",
-        "en": "What do you want to play?"
+        "en": "Play what?"
       },
       {
         "index": 14,
@@ -2071,7 +2071,7 @@
         "index": 19,
         "id": 19,
         "jp": "通常モード",
-        "en": "Normal Mode"
+        "en": "Normal"
       },
       {
         "index": 20,
@@ -2125,7 +2125,7 @@
         "index": 28,
         "id": 28,
         "jp": "終了しますか?",
-        "en": "Quit this minigame?"
+        "en": "Quit game?"
       },
       {
         "index": 29,
@@ -2227,19 +2227,19 @@
         "index": 45,
         "id": 45,
         "jp": "素早さ",
-        "en": "AGI"
+        "en": "SPD"
       },
       {
         "index": 46,
         "id": 46,
         "jp": "心",
-        "en": "MIND"
+        "en": "MND"
       },
       {
         "index": 47,
         "id": 47,
         "jp": "運",
-        "en": "LUCK"
+        "en": "LCK"
       },
       {
         "index": 48,

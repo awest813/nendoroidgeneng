@@ -33,7 +33,10 @@ ANA_GIM_PATCHES = [
     (None, "battle/ana/bt_moji.ana", 0, "bt_moji_gim0.png"),
     (None, "battle/ana/result.ana", 0, "result_gim0.png"),
     (None, "battle/ana/bt_main.ana", 0, "bt_main_gim0.png"),
+    (None, "battle/ana/tu_battle.ana", 0, "tutorials/tu_battle00.gim.png"),
     (None, "im/im_command.ana", 1, "im_command_gim1.png"),
+    (None, "dlc/ana/dlc.ana", 0, "menu_gim0.png"),
+    (None, "install/mis.ana", 1, "install_mis_gim1.png"),
     ("pkdata/mapcommon.kpd", "ana/fd_menu.ana", 0, "fd_menu_gim0.png"),
     ("pkdata/mapcommon.kpd", "ana/mi_clear.ana", 0, "mi_clear_gim0.png"),
     ("pkdata/title.kpd", "ti_logo00.ana", 0, "ti_logo00_gim0.png"),
@@ -41,6 +44,12 @@ ANA_GIM_PATCHES = [
     ("pkdata/title.kpd", "ti_logo01.ana", 1, "ti_logo01_gim1.png"),
     ("pkdata/menu.kpd", "ana/menu.ana", 0, "menu_gim0.png"),
     ("pkdata/shop.kpd", "ana/shop.ana", 0, "menu_gim0.png"),
+    ("pkdata/ndch.kpd", "2d/mg.ana", 1, "ndch_mg_gim1.png"),
+    ("pkdata/ndch.kpd", "2d/amh.ana", 0, "ndch_amh_gim0.png"),
+    ("pkdata/ndch.kpd", "2d/amh.ana", 3, "ndch_amh_gim3.png"),
+    ("pkdata/ndch.kpd", "2d/hja.ana", 0, "ndch_hja_gim0.png"),
+    ("pkdata/ndch.kpd", "2d/hja.ana", 1, "ndch_hja_gim1.png"),
+    ("pkdata/ndch.kpd", "2d/htag.ana", 4, "ndch_htag_gim4.png"),
 ]
 
 
@@ -126,6 +135,8 @@ def ensure_visual_assets(src_iso: Path) -> None:
     required = [
         TUT_EN_DIR / "tu_union02.gim.png",
         ASSETS_EN_DIR / "ti_logo01_gim1.png",
+        ASSETS_EN_DIR / "ndch_htag_gim4.png",
+        ASSETS_EN_DIR / "install_mis_gim1.png",
         ASSETS_EN_DIR / "ICON0.PNG",
         ASSETS_EN_DIR / "PIC1.PNG",
     ]
@@ -135,6 +146,7 @@ def ensure_visual_assets(src_iso: Path) -> None:
     import extract_ui_base
     import gen_ui_assets
     import gen_ui_assets_r2
+    import gen_ui_assets_r3
     import gen_title_logo
     import gen_xmb_assets
 
@@ -145,6 +157,7 @@ def ensure_visual_assets(src_iso: Path) -> None:
     gen_ui_assets_r2.gen_boot_notice()
     gen_ui_assets_r2.gen_im_map_labels()
     gen_ui_assets_r2.gen_menu_sprites()
+    gen_ui_assets_r3.generate_r3_assets()
     gen_title_logo.gen_title_logo()
     gen_xmb_assets.main()
 
@@ -191,7 +204,9 @@ def main() -> None:
                 en = ent.get("en", "")
                 if en:
                     en = sanitize_for_font(en, valid_cps)
-                    if is_desc:
+                    # Only auto-wrap MWM descriptions if the original Japanese was multi-line;
+                    # single-line scrolling marquee tickers strip '\n' without adding a space!
+                    if is_desc and ("\n" in ent.get("jp", "")):
                         en = maybe_wrap(en, 330, glyphs, is_dialogue=False)
                     tmap[ent["index"]] = en
                     mwm_count += 1
