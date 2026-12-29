@@ -82,7 +82,7 @@
   {
     "id": 1210,
     "jp": "[TALK_L ミルヒ]助かりました、[COL SYS_CHR]ルイズ[COL SYS_DEF]さん!\n実は、[COL SYS_CHR]なのは[COL SYS_DEF]さんが、大変で……!\nすごく大きな剣を持った強い人が現れて……",
-    "en": "[TALK_L Millhi]Thank goodness, [COL SYS_CHR]Louise[COL SYS_DEF]!\nActually, [COL SYS_CHR]Nanoha[COL SYS_DEF] is in big trouble...!\nSomeone really strong with a huge sword showed up...",
+    "en": "[TALK_L Millhi]Thank goodness, [COL SYS_CHR]Louise[COL SYS_DEF]! [COL SYS_CHR]Nanoha[COL SYS_DEF] is in trouble! Someone strong with a huge sword showed up...",
     "files": [
       "pkdata/script/main_scenario/ch04_nendoworld_main02.kpd::ch04_nendoworld_main02/talk_01.lbn"
     ]
@@ -1570,7 +1570,7 @@
   {
     "id": 1396,
     "jp": "と、ケーキを食べて一息ついた一同は、\n学園の消えない落書きを消すため、\n再び[COL SYS_NAM]聖石[COL SYS_DEF]を取りに動き出す。",
-    "en": "After enjoying the cake and taking a breather,\nthe group sets out once more to get the\n[COL SYS_NAM]Sacred Stone[COL SYS_DEF] and erase the academy's graffiti.",
+    "en": "After enjoying the cake, the group sets out again for the [COL SYS_NAM]Sacred Stone[COL SYS_DEF] to erase the graffiti.",
     "files": [
       "pkdata/script/main_scenario/ch04_nendoworld_main06.kpd::ch04_nendoworld_main06/st00_s012.lbn"
     ]

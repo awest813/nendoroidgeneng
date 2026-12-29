@@ -314,7 +314,7 @@
   {
     "id": 639,
     "jp": "[TALK_L 凛]わたしは少し前に見た謎の光の正体を\n調べにきていたのよ。そうしたら、\nいきなり襲われたから、もしかして、\nあの光に関係あるんじゃないかって……。",
-    "en": "[TALK_L Rin]I came to investigate that mysterious light\nwe saw a while ago. Then I got attacked\nout of nowhere, so I figured it might be\nconnected to the light...",
+    "en": "[TALK_L Rin]I came to check out that strange light, then got jumped out of nowhere. Maybe it's connected...",
     "files": [
       "pkdata/script/main_scenario/ch02_dokutsu_main01.kpd::ch02_dokutsu_main01/talk_00.lbn"
     ]
@@ -1548,7 +1548,7 @@
   {
     "id": 793,
     "jp": "[TALK 紅莉栖]ありがとう。じゃあ、調査は私に任せて、\n少しでも笑顔のチカラが安定するよう、\n楽しいことでもしていてちょうだい。",
-    "en": "[TALK Kurisu]Thanks. Then leave the investigation to me,\nand go do something fun to help keep\nthe power of smiles stable, even a little.",
+    "en": "[TALK Kurisu]Thanks. Leave the investigation to me, and go have fun to keep the power of smiles stable.",
     "files": [
       "pkdata/script/main_scenario/ch03_nendo_mori_main00.kpd::ch03_nendo_mori_main00/st05_s000.lbn"
     ]

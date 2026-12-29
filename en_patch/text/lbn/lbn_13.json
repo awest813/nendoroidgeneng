@@ -210,7 +210,7 @@
   {
     "id": 2626,
     "jp": "[TALK イセコッツ][COL SYS_NAM]ネガクライ軍団四天王[COL SYS_DEF]がひとり\n[COL SYS_CHR]イセコッツ様[COL SYS_DEF]が、お前らの邪魔をするため、\nまたまた、地獄の淵から舞い戻ってきたぜェッ!!!",
-    "en": "[TALK Isecotz]One of the [COL SYS_NAM]Four Heavenly Kings of the Negacrai Army[COL SYS_DEF],\nthe great [COL SYS_CHR]Isecotz[COL SYS_DEF], has returned once\nagain from the depths of hell to stand\nin your way!!!",
+    "en": "[TALK Isecotz]One of the [COL SYS_NAM]Four Heavenly Kings of the Negacrai Army[COL SYS_DEF], the great [COL SYS_CHR]Isecotz[COL SYS_DEF], returns from hell to block you!!!",
     "files": [
       "pkdata/script/normal/tansaku_00_st12.kpd::tansaku_00_st12/st12_s040.lbn"
     ]

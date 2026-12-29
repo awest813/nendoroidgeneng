@@ -178,7 +178,7 @@
   {
     "id": 422,
     "jp": "[TALK_L 狩人]犬みたいな耳とか尻尾が生えてて\nなんかヘン、とか。\n犬なのに偉そうにしすぎ、とか。\n散々ですよ。",
-    "en": "[TALK_L Hunter]Saying your dog ears and tail look weird,\nand that you act way too high and mighty\nfor a dog...\nThey said some really awful things.",
+    "en": "[TALK_L Hunter]They mocked your dog ears and tail, calling you too high and mighty for a dog... That was awful.",
     "files": [
       "pkdata/script/main_scenario/ch01_mori02_main01.kpd::ch01_mori02_main01/talk_00.lbn"
     ]
@@ -579,7 +579,7 @@
   {
     "id": 472,
     "jp": "[TALK レミリア]高貴なる私が、楽しげな雰囲気に惹かれて\nついゲーム大会に参加してしまった、\nと思ってるでしょう?",
-    "en": "[TALK Remilia]You think the noble me was drawn in\nby the lively atmosphere and accidentally\njoined the game tournament, don't you?",
+    "en": "[TALK Remilia]You think I was drawn in by the lively mood and joined the tournament by mistake, don't you?",
     "files": [
       "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn"
     ]
@@ -732,7 +732,7 @@
   {
     "id": 491,
     "jp": "[TALK_L イリヤ]そうよね。話してないもの。\nでも、ここにたどり着くまでの試練は全て、\nあなたたちの中から勝ち抜くひとりを\n選び出すものだった。",
-    "en": "[TALK_L Illya]Of course not. I never mentioned it.\nEvery trial leading up to here was meant\nto whittle you down and pick a single\nwinner from your team.",
+    "en": "[TALK_L Illya]Of course I never mentioned it. Every trial here was meant to pick one single winner from your team.",
     "files": [
       "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn"
     ]
@@ -1471,7 +1471,7 @@
   {
     "id": 581,
     "jp": "[TALK_R まゆり]え!?　あれ……?\n何か勘違いしてるのかな?\nまゆしぃは、その生き物は怖いから、\n逃げた方がいいよって言いたいのです。",
-    "en": "[TALK_R Mayuri]Huh!? Wait...?\nMaybe they misunderstood?\nMayushii just wanted to tell you that\ncreature is scary, so you should run away!",
+    "en": "[TALK_R Mayuri]Huh!? Wait... Did they misunderstand? Mayushii just meant that thing is scary, so run away!",
     "files": [
       "pkdata/script/main_scenario/ch02_dokutsu_main00.kpd::ch02_dokutsu_main00/talk_00.lbn"
     ]

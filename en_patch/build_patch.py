@@ -192,7 +192,7 @@ def main() -> None:
                 if en:
                     en = sanitize_for_font(en, valid_cps)
                     if is_desc:
-                        en = maybe_wrap(en, 385, glyphs, is_dialogue=False)
+                        en = maybe_wrap(en, 330, glyphs, is_dialogue=False)
                     tmap[ent["index"]] = en
                     mwm_count += 1
             mwm_trans[basename] = tmap
@@ -206,7 +206,7 @@ def main() -> None:
             en = item.get("en", "")
             if en:
                 en = sanitize_for_font(en, valid_cps)
-                en = maybe_wrap(en, 385, glyphs, is_dialogue=True)
+                en = maybe_wrap(en, 330, glyphs, is_dialogue=True)
                 lbn_trans[item["jp"]] = en
     print(f"[3/5] Loaded {len(lbn_trans):,} unique Lua (.lbn) translations")
 

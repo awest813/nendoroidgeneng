@@ -244,7 +244,7 @@
   {
     "id": 3030,
     "jp": "[TALK お嬢様]この奥の森、ちょっと変なんですの。\nなんでも[COL SYS_NAM]「無限回廊」[COL SYS_DEF]とかいう時空のねじれが\nできているらしくて…",
-    "en": "[TALK Young Lady]The forest deeper in is acting quite\nstrangely. Apparently a spatial\ndistortion called the [COL SYS_NAM]'Infinite Corridor'[COL SYS_DEF]\nhas appeared...",
+    "en": "[TALK Young Lady]The deep forest is acting strangely. A distortion called the [COL SYS_NAM]'Infinite Corridor'[COL SYS_DEF] has appeared...",
     "files": [
       "pkdata/script/sub_mission/submission51.kpd::submission51/st01_s000.lbn"
     ]

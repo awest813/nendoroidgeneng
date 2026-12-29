@@ -50,7 +50,7 @@
   {
     "id": 1806,
     "jp": "[TALK_L イセコッツ][COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]四天王がひとり\n[COL SYS_CHR]イセコッツ[COL SYS_DEF]様が、\nお前らの邪魔をするため\n地獄の淵から舞い戻ってきたぜェッ!!!",
-    "en": "[TALK_L Isecotz]One of the Four Heavenly Kings of the\n[COL SYS_NAM]Negacrai Army[COL SYS_DEF], the great [COL SYS_CHR]Isecotz[COL SYS_DEF],\nhas returned from the depths of hell\njust to ruin your day!!!",
+    "en": "[TALK_L Isecotz]One of the [COL SYS_NAM]Negacrai Army[COL SYS_DEF]'s Four Kings, the great [COL SYS_CHR]Isecotz[COL SYS_DEF], has returned from hell to ruin you!!!",
     "files": [
       "pkdata/script/main_scenario/ch04_nendoworld_main11.kpd::ch04_nendoworld_main11/talk_02.lbn"
     ]
@@ -346,7 +346,7 @@
   {
     "id": 1843,
     "jp": "[TALK_R コクレイ]この世界に不時着した際、\n[COL SYS_NAM]流刑ポッド[COL SYS_DEF]が大破したのです。\nですが、隔離封印されていた\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]様は解放に至らず……。",
-    "en": "[TALK_R Kokurei]When we crash-landed in this world,\nthe [COL SYS_NAM]Exile Pod[COL SYS_DEF] was wrecked. However,\nLord [COL SYS_CHR]Negacrai[COL SYS_DEF]'s isolation seal\nremained unbroken...",
+    "en": "[TALK_R Kokurei]Our [COL SYS_NAM]Exile Pod[COL SYS_DEF] was wrecked in the crash, yet Lord [COL SYS_CHR]Negacrai[COL SYS_DEF]'s isolation seal stayed intact...",
     "files": [
       "pkdata/script/main_scenario/ch04_nendoworld_main11.kpd::ch04_nendoworld_main11/talk_04.lbn"
     ]
@@ -778,7 +778,7 @@
   {
     "id": 1897,
     "jp": "[TALK_R 紅莉栖]そっか……!　[COL SYS_CHR]ネガクライ[COL SYS_DEF]が言ったように、\nこの世界が笑顔のチカラで創られたのなら、\n[COL SYS_NAM]聖石[COL SYS_DEF]や[COL SYS_NAM]聖樹[COL SYS_DEF]みたいに、私たちの願いを\n叶えてくれるかもしれないってことね!",
-    "en": "[TALK_R Kurisu]I see...! If [COL SYS_CHR]Negacrai[COL SYS_DEF] is right and the Power of Smiles made this world, then like the [COL SYS_NAM]Sacred Stone[COL SYS_DEF] and [COL SYS_NAM]Sacred Tree[COL SYS_DEF], it might grant our wish!",
+    "en": "[TALK_R Kurisu]If [COL SYS_CHR]Negacrai[COL SYS_DEF] is right and smiles built this world, then like the [COL SYS_NAM]Sacred Stone[COL SYS_DEF] & [COL SYS_NAM]Sacred Tree[COL SYS_DEF], it may grant our wish!",
     "files": [
       "pkdata/script/main_scenario/ch05_realworld_main00.kpd::ch05_realworld_main00/talk_02.lbn"
     ]

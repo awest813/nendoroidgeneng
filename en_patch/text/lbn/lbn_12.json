@@ -402,7 +402,7 @@
   {
     "id": 2450,
     "jp": "[TALK_L ネガクライ]どうしたどうした?\n戦う前から意気消沈か?\n諦めて世界ごと消えてなくなるか?",
-    "en": "[TALK_L Negacrai]What's wrong, what's wrong?\nLosing heart before the fight even\nstarts? Ready to give up and vanish\nalong with your world?",
+    "en": "[TALK_L Negacrai]What's wrong? Losing heart already? Ready to give up and vanish along with your world?",
     "files": [
       "pkdata/script/main_scenario/ch05_realworld_main08.kpd::ch05_realworld_main08/talk_01.lbn"
     ]

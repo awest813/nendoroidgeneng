@@ -844,7 +844,7 @@
   {
     "id": 1105,
     "jp": "[TALK_L 長門]学園のシンボルである[COL SYS_NAM]笑顔の像[COL SYS_DEF]が、\n泣き顔に変わるという事件が起き、\n生徒たちの間に動揺が広がった。",
-    "en": "[TALK_L Nagato]The academy's symbol, the [COL SYS_NAM]Statue of Smiles[COL SYS_DEF],\nsuddenly changed to a crying face,\ncausing panic among the students.",
+    "en": "[TALK_L Nagato]The academy's [COL SYS_NAM]Statue of Smiles[COL SYS_DEF] suddenly began crying, causing panic among the students.",
     "files": [
       "pkdata/script/main_scenario/ch04_nendoworld_main00.kpd::ch04_nendoworld_main00/talk_01.lbn"
     ]
@@ -1292,7 +1292,7 @@
   {
     "id": 1161,
     "jp": "[TALK_L ???]前は適当に来ただけだが、今回は違うぞ。\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]様のため、この世界から\n笑顔を奪いにきたんだぜ!",
-    "en": "[TALK_L ???]Last time I was just messing around, but\nthis time is different! For Lord [COL SYS_CHR]Negacrai[COL SYS_DEF],\nI'm here to steal every smile from this world!",
+    "en": "[TALK_L ???]Last time I was playing around, not now! For Lord [COL SYS_CHR]Negacrai[COL SYS_DEF], I'll steal every smile here!",
     "files": [
       "pkdata/script/main_scenario/ch04_nendoworld_main01.kpd::ch04_nendoworld_main01/talk_02.lbn"
     ]
@@ -1452,7 +1452,7 @@
   {
     "id": 1181,
     "jp": "[TALK_R ぐま子]じゃあ、学園中の消せない落書きを\n全部消しちゃえば、\n[COL SYS_NAM]笑顔の像[COL SYS_DEF]も元に戻るかもしれないって\nことぐまね!",
-    "en": "[TALK_R Gumako]Then if we erase all the permanent graffiti\nin the academy, maybe the [COL SYS_NAM]Statue of Smiles[COL SYS_DEF]\nwill go back to normal too, guma!",
+    "en": "[TALK_R Gumako]If we erase all the graffiti at school, maybe the [COL SYS_NAM]Statue of Smiles[COL SYS_DEF] will return to normal, guma!",
     "files": [
       "pkdata/script/main_scenario/ch04_nendoworld_main01.kpd::ch04_nendoworld_main01/talk_03.lbn"
     ]

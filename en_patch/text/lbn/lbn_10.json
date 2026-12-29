@@ -10,7 +10,7 @@
   {
     "id": 2001,
     "jp": "[TALK_L 凛]笑顔のチカラがこの世界から流れ込んでいる\nとすると、この人形に向けられた笑顔が、\nわたしたちを形作ったと考えても\nおかしくないってことね。",
-    "en": "[TALK_L Rin]If the Power of Smiles flows in from\nthis world, then it wouldn't be strange\nto think the smiles directed at these\nfigures are what gave us form.",
+    "en": "[TALK_L Rin]If the Power of Smiles flows from this world, maybe the smiles for these figures gave us form.",
     "files": [
       "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn"
     ]
@@ -82,7 +82,7 @@
   {
     "id": 2010,
     "jp": "人形を操っていた[COL SYS_NAM]ネガクライ団[COL SYS_DEF]を\n追い払った[COL SYS_CHR]ライダー[COL SYS_DEF]たちは\n一度状況を伝えるためにみんなのもとへと戻ってきた。",
-    "en": "Having driven off the [COL SYS_NAM]Negacrai Gang[COL SYS_DEF]\nwho were controlling the figures,\n[COL SYS_CHR]Rider[COL SYS_DEF] and the others returned to\neveryone to report the situation.",
+    "en": "After driving off the [COL SYS_NAM]Negacrai Gang[COL SYS_DEF] behind the figures, [COL SYS_CHR]Rider[COL SYS_DEF] and the others reported back.",
     "files": [
       "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/st09_s001.lbn"
     ]
@@ -386,7 +386,7 @@
   {
     "id": 2048,
     "jp": "[TALK_L アルフ]あたしたちソックリの人形が\nこの世界の人たちに迷惑をかけているんだ。\n笑顔のチカラが減るどころか、\n憎しみのチカラに蝕まれてしまうかも……",
-    "en": "[TALK_L Arf]Lookalikes of us are causing trouble here. Forget losing the Power of Smiles--we might be corroded by the Power of Hatred instead...",
+    "en": "[TALK_L Arf]Our lookalikes are causing trouble here. Worse than losing smiles, hatred might corrode us...",
     "files": [
       "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_02.lbn"
     ]
@@ -418,7 +418,7 @@
   {
     "id": 2052,
     "jp": "[TALK_L ブラックゴールドソー]とはいえ、どうするの?\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]の居所がわからない今、\n人形たちの悪事を止めるくらいしか\n対応策はないと思うんだけど。",
-    "en": "[TALK_L Black Gold Saw]Even so, what can we do?\nWith [COL SYS_CHR]Negacrai[COL SYS_DEF]'s whereabouts unknown,\nstopping the figures' mischief is\nabout all we can do right now.",
+    "en": "[TALK_L Black Gold Saw]Still, what can we do? Until we find [COL SYS_CHR]Negacrai[COL SYS_DEF], stopping the figures is all we can do.",
     "files": [
       "pkdata/script/main_scenario/ch05_realworld_main03.kpd::ch05_realworld_main03/talk_02.lbn"
     ]
@@ -1282,7 +1282,7 @@
   {
     "id": 2160,
     "jp": "[TALK_L イリヤ]笑顔のチカラが神殿に集まる流れを\n逆転させれば、人形たちにチカラを\n送ることができるんじゃないかって\n思いついたのよ。",
-    "en": "[TALK_L Illya]I figured if we reversed the flow of\nthe Power of Smiles gathering at the\ntemple, we could send power back to\nthe figures instead.",
+    "en": "[TALK_L Illya]I thought reversing the Power of Smiles at the temple could send power back to the figures.",
     "files": [
       "pkdata/script/main_scenario/ch05_realworld_main05.kpd::ch05_realworld_main05/talk_04.lbn"
     ]
