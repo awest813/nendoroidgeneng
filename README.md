@@ -9,8 +9,8 @@ Complete English translation toolchain, script database, and localized UI asset 
   - All `144` `.mwm` (`MWMS` UTF-16LE) message tables (`4,974` entries: menus, items, weapons, outfits, skills, enemies, missions, battle barks, BGM, staffroll)
   - All `1,681` `.lbn` (Lua 5.1 UTF-8 bytecode) story, sub-mission, battle, and Nendoroid Channel scripts (`3,139` unique strings / `15,170` occurrences)
   - `147` hardcoded UTF-8 strings in decrypted `EBOOT.BIN` (PSP system/save/DLC dialogs, save file metadata, episode titles, character names, dance songs/stages)
-- **51 Localized Visual Assets** (generated from your ISO during build):
-  - All `15` full-screen battle tutorial cards (`battle/tex/tutorial/tu_*.gim`) + embedded `battle/ana/tu_battle.ana`
+- **52 Localized Visual Assets** (generated from your ISO during build):
+  - All `15` full-screen battle tutorial cards (`battle/tex/tutorial/tu_*.gim`) + embedded `battle/ana/tu_battle.ana` (GIM 0 & GIM 1 `Next`/`Done`)
   - English **NENDOROID GENERATION** Title Screen Logo & Title Menu (`ti_logo01.ana`)
   - All `5` Story Chapter Title Cards (`mapdata/ana/anita_0000.ana`: *School Rumors*, *Game Tournament*, *Treasure Hunt*, *Cake Making*, *Nendoro World* + *Arc*)
   - Localized Boot-Up Notice Screen (`ti_logo00.ana`) and Data Install UI (`install/mis.ana`)
@@ -34,7 +34,7 @@ Complete English translation toolchain, script database, and localized UI asset 
    python en_patch/build_patch.py
    python en_patch/tools/verify_iso.py
    ```
-   *(All 51 localized English UI/tutorial/chapter-title/battle/minigame/save-icon/logo/XMB visual assets are automatically generated from your ISO on first run.)*
+   *(All 52 localized English UI/tutorial/chapter-title/battle/minigame/save-icon/logo/XMB visual assets are automatically generated from your ISO on first run.)*
 5. Boot `Nendoroid Generation (Japan) [EN].iso` in **PPSSPP** or on CFW PSP.
    - **Important:** Do **not** enable in-game "Data Install" (it installs the untranslated PGD-encrypted `INSDIR/DATAPACK.KPD` to Memory Stick).
    - **Recommended PPSSPP Graphics Settings:** Keep **Skip Buffer Effects = OFF** (Buffered Rendering ON) for accurate lighting/fades, enable **Smart 2D Texture Filtering = ON** for razor-sharp English UI text, and set **Anisotropic Filtering = 16x**.

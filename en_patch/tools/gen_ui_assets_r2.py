@@ -137,10 +137,14 @@ def gen_menu_sprites() -> None:
         (30, 114, 56, 130, "SUB", 11),
         (116, 184, 176, 200, "ATTACKER", 10),
         (116, 200, 174, 216, "PERFORMER", 9),
-        (116, 216, 146, 232, "MAIN", 11),
+        (116, 216, 130, 232, "MA", 10),
     ]
     for x0, y0, x1, y1, _, _ in boxes:
         arr[y0:y1, x0:x1, :] = 0
+    # Clear the split 'いん' fragments at (4..28, 24..32) [top half] and (4..32, 80..88) [bottom half] + leftover 'ん' at (130..146, 216..232)
+    arr[24:32, 4:28, :] = 0
+    arr[80:88, 4:32, :] = 0
+    arr[216:232, 130:146, :] = 0
     # Also clear pure-white JP tabs & mission stamps (能力/装備/技, 受注/断念)
     white_boxes = [
         (130, 48, 173, 70, "Stats", 13),
@@ -159,6 +163,12 @@ def gen_menu_sprites() -> None:
     for x0, y0, x1, y1, txt, sz in white_boxes:
         cx, cy = (x0 + x1) // 2, (y0 + y1) // 2
         d.text((cx, cy), txt, font=get_font(sz, FONT_ARIAL), fill=W, anchor="mm")
+    # Render 'IN' (24x16) and split its top/bottom halves into (4..28, 24..32) and (4..28, 80..88) so 'MA'+'IN' stitches cleanly!
+    in_tmp = Image.new("RGBA", (24, 16), (0, 0, 0, 0))
+    idraw = ImageDraw.Draw(in_tmp)
+    draw_outlined_text(idraw, (8, 8), "IN", get_font(10, FONT_ARIAL), fill=W, stroke_fill=(45, 45, 50, 255), stroke_width=2, anchor="mm")
+    canvas.paste(in_tmp.crop((0, 0, 24, 8)), (4, 24))
+    canvas.paste(in_tmp.crop((0, 8, 24, 16)), (4, 80))
     canvas.save(OUT_DIR / "menu_gim0.png")
 
 

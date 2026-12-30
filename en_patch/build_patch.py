@@ -40,6 +40,7 @@ ANA_GIM_PATCHES = [
     (None, "battle/ana/bt_st_text.ana", 11, "bt_st_text_gim11.png"),
     (None, "battle/ana/bt_game_over.ana", 0, "bt_game_over_gim0.png"),
     (None, "battle/ana/tu_battle.ana", 0, "tutorials/tu_battle00.gim.png"),
+    (None, "battle/ana/tu_battle.ana", 1, "result_gim2.png"),
     (None, "im/im_command.ana", 1, "im_command_gim1.png"),
     (None, "mapdata/ana/anita_0000.ana", 0, "anita_0000_gim0.png"),
     (None, "mapdata/ana/anita_0000.ana", 1, "anita_0000_gim1.png"),
@@ -245,9 +246,15 @@ def main() -> None:
                 en = ent.get("en", "")
                 if en:
                     en = sanitize_for_font(en, valid_cps)
-                    # Only auto-wrap MWM descriptions if the original Japanese was multi-line;
-                    # single-line scrolling marquee tickers strip '\n' without adding a space!
-                    if is_desc and ("\n" in ent.get("jp", "")):
+                    # Only auto-wrap MWM descriptions if the original Japanese was multi-line
+                    # (single-line scrolling marquee tickers strip '\n' without adding a space!).
+                    # Exception: msg_mission_00.mwm 'Details' boxes are multi-line (~195 px wide).
+                    if basename == "msg_mission_00.mwm":
+                        if "\n" in ent.get("jp", ""):
+                            en = maybe_wrap(en, 330, glyphs, is_dialogue=True)
+                        elif font_tool.measure_line_px(en, glyphs) > 195 and len(en) > 20:
+                            en = maybe_wrap(en, 195, glyphs, is_dialogue=True)
+                    elif is_desc and ("\n" in ent.get("jp", "")):
                         en = maybe_wrap(en, 330, glyphs, is_dialogue=False)
                     tmap[ent["index"]] = en
                     mwm_count += 1
