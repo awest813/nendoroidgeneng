@@ -177,6 +177,7 @@ def ensure_visual_assets(src_iso: Path) -> None:
         ASSETS_EN_DIR / "ndch_amh_gim2.png",
         ASSETS_EN_DIR / "anita_0000_gim1.png",
         ASSETS_EN_DIR / "ndch_nendotti_gim3.png",
+        ASSETS_EN_DIR / "SAVE_ICON.PNG",
         ASSETS_EN_DIR / "ICON0.PNG",
         ASSETS_EN_DIR / "PIC1.PNG",
     ]
@@ -378,6 +379,10 @@ def main() -> None:
         xp = ASSETS_EN_DIR / xmb_name
         if xp.exists():
             iso_reps[f"/PSP_GAME/{xmb_name}"] = xp
+    for save_icon in ("SAVE_ICON.PNG", "AUTOSAVE_ICON.PNG", "DANCE_REPLAY_ICON.PNG", "DANCE_SCREENSHOT_ICON.PNG"):
+        sp = ASSETS_EN_DIR / save_icon
+        if sp.exists():
+            iso_reps[f"/PSP_GAME/USRDIR/DATA/SAVE/{save_icon}"] = sp
     if DECRYPTED_EBOOT.exists():
         patched_eboot = eboot_tool.patch_eboot(DECRYPTED_EBOOT.read_bytes())
         iso_reps["/PSP_GAME/SYSDIR/EBOOT.BIN"] = patched_eboot

@@ -43,13 +43,20 @@ def main() -> None:
         assert b"Nendoroid Generation\x00" in sfo, "PARAM.SFO missing English title"
         print("  [PASS] PARAM.SFO English title verified")
 
-        # Check ICON0.PNG & PIC1.PNG decode cleanly
-        for xp, exp_sz in [("/PSP_GAME/ICON0.PNG", (144, 80)), ("/PSP_GAME/PIC1.PNG", (480, 272))]:
+        # Check ICON0.PNG, PIC1.PNG & all 4 Save/Load ICON PNGs decode cleanly
+        for xp, exp_sz in [
+            ("/PSP_GAME/ICON0.PNG", (144, 80)),
+            ("/PSP_GAME/PIC1.PNG", (480, 272)),
+            ("/PSP_GAME/USRDIR/DATA/SAVE/SAVE_ICON.PNG", (144, 80)),
+            ("/PSP_GAME/USRDIR/DATA/SAVE/AUTOSAVE_ICON.PNG", (144, 80)),
+            ("/PSP_GAME/USRDIR/DATA/SAVE/DANCE_REPLAY_ICON.PNG", (144, 80)),
+            ("/PSP_GAME/USRDIR/DATA/SAVE/DANCE_SCREENSHOT_ICON.PNG", (144, 80)),
+        ]:
             lba, sz, _ = idx[xp]
             f.seek(lba * 2048)
             im = Image.open(io.BytesIO(f.read(sz)))
             assert im.size == exp_sz, f"{xp} size {im.size} != {exp_sz}"
-        print("  [PASS] ICON0.PNG (144x80) and PIC1.PNG (480x272) decode cleanly")
+        print("  [PASS] ICON0.PNG (144x80), PIC1.PNG (480x272), and 4/4 Save/Load ICONs decode cleanly")
 
         # Check EBOOT.BIN is decrypted ELF with all 147 strings patched
         f.seek(eboot_lba * 2048)

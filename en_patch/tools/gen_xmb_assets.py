@@ -42,7 +42,29 @@ def main() -> None:
     logo_md = en_logo.resize((196, 108), Image.Resampling.LANCZOS)
     pic1_clean.alpha_composite(logo_md, (268, 126))
     pic1_clean.save(OUT_DIR / "PIC1.PNG")
-    print("Generated localized ICON0.PNG and PIC1.PNG!")
+
+    # 3. PSP Save/Load ICON PNGs (144x80): replace JP hiragana logo while preserving orange frame, checker bg & bottom ribbons!
+    save_specs = [
+        ("SAVE_ICON.PNG", 74, (124, 66), (10, 7)),
+        ("AUTOSAVE_ICON.PNG", 62, (112, 58), (16, 2)),
+        ("DANCE_REPLAY_ICON.PNG", 62, (112, 58), (16, 2)),
+        ("DANCE_SCREENSHOT_ICON.PNG", 62, (112, 58), (16, 2)),
+    ]
+    for fn, y_max, logo_sz, pos in save_specs:
+        src_p = AUDIT_DIR / fn
+        if not src_p.exists():
+            continue
+        im = Image.open(src_p).convert("RGBA")
+        sarr = np.array(im)
+        # Clean yellow/white 8x8 checker interior (x=8..136, y=3..y_max), preserving outer orange border & bottom label ribbon
+        for y in range(3, y_max):
+            for x in range(8, 136):
+                sarr[y, x] = c1 if ((x // 8) + (y // 8)) % 2 == 0 else c2
+        clean = Image.fromarray(sarr, "RGBA")
+        clean.alpha_composite(en_logo.resize(logo_sz, Image.Resampling.LANCZOS), pos)
+        clean.save(OUT_DIR / fn)
+
+    print("Generated localized ICON0.PNG, PIC1.PNG, and all 4 Save/Load ICON PNGs!")
 
 
 if __name__ == "__main__":

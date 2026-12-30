@@ -21,8 +21,15 @@ def extract_base_assets(iso_path: Path, audit_dir: Path) -> None:
     kpd_lba = idx["/PSP_GAME/USRDIR/DATAPACK.KPD"][0]
 
     with open(iso_path, "rb") as f:
-        # 1. XMB ICON0.PNG & PIC1.PNG
-        for p in ("/PSP_GAME/ICON0.PNG", "/PSP_GAME/PIC1.PNG"):
+        # 1. XMB ICON0.PNG, PIC1.PNG & PSP Save/Load ICON PNGs
+        for p in (
+            "/PSP_GAME/ICON0.PNG",
+            "/PSP_GAME/PIC1.PNG",
+            "/PSP_GAME/USRDIR/DATA/SAVE/SAVE_ICON.PNG",
+            "/PSP_GAME/USRDIR/DATA/SAVE/AUTOSAVE_ICON.PNG",
+            "/PSP_GAME/USRDIR/DATA/SAVE/DANCE_REPLAY_ICON.PNG",
+            "/PSP_GAME/USRDIR/DATA/SAVE/DANCE_SCREENSHOT_ICON.PNG",
+        ):
             lba, sz, _ = idx[p]
             f.seek(lba * 2048)
             (audit_dir / p.split("/")[-1]).write_bytes(f.read(sz))
