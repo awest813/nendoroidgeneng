@@ -1,4 +1,5 @@
 """ISO9660 reader and surgical file patcher for PSP UMD ISOs."""
+import os
 import shutil
 import struct
 from pathlib import Path
@@ -56,62 +57,71 @@ def patch_iso(
     dst_iso: Path,
     replacements: Dict[str, Union[bytes, Path]],
 ) -> None:
-    """Copy src_iso to dst_iso and replace specified ISO paths (in-place or appended)."""
+    """Copy src_iso to dst_iso atomically and replace specified ISO paths (in-place or appended)."""
+    if src_iso.resolve() == dst_iso.resolve():
+        raise ValueError("Source and destination ISO paths must be different.")
     dst_iso.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(src_iso, dst_iso)
+    tmp_iso = dst_iso.with_suffix(dst_iso.suffix + ".tmp")
+    try:
+        shutil.copy2(src_iso, tmp_iso)
 
-    index = index_iso(dst_iso)
-    with open(dst_iso, "r+b") as f:
-        f.seek(0, 2)
-        cur_iso_size = f.tell()
-        assert cur_iso_size % SECTOR_SIZE == 0, "ISO size not sector-aligned"
-        cur_sectors = cur_iso_size // SECTOR_SIZE
+        index = index_iso(tmp_iso)
+        with open(tmp_iso, "r+b") as f:
+            f.seek(0, 2)
+            cur_iso_size = f.tell()
+            assert cur_iso_size % SECTOR_SIZE == 0, "ISO size not sector-aligned"
+            cur_sectors = cur_iso_size // SECTOR_SIZE
 
-        for iso_path, content in replacements.items():
-            key = iso_path.upper()
-            if key not in index:
-                raise KeyError(f"Path not found in ISO: {iso_path}")
-            orig_lba, orig_size, rec_abs = index[key]
-            orig_sectors = (orig_size + SECTOR_SIZE - 1) // SECTOR_SIZE
+            for iso_path, content in replacements.items():
+                key = iso_path.upper()
+                if key not in index:
+                    raise KeyError(f"Path not found in ISO: {iso_path}")
+                orig_lba, orig_size, rec_abs = index[key]
+                orig_sectors = (orig_size + SECTOR_SIZE - 1) // SECTOR_SIZE
 
-            if isinstance(content, Path):
-                new_size = content.stat().st_size
-                read_from_path = content
-                raw_bytes = None
-            else:
-                new_size = len(content)
-                read_from_path = None
-                raw_bytes = content
+                if isinstance(content, Path):
+                    new_size = content.stat().st_size
+                    read_from_path = content
+                    raw_bytes = None
+                else:
+                    new_size = len(content)
+                    read_from_path = None
+                    raw_bytes = content
 
-            new_sectors = (new_size + SECTOR_SIZE - 1) // SECTOR_SIZE
+                new_sectors = (new_size + SECTOR_SIZE - 1) // SECTOR_SIZE
 
-            if new_sectors <= orig_sectors:
-                target_lba = orig_lba
-            else:
-                target_lba = cur_sectors
-                cur_sectors += new_sectors
+                if new_sectors <= orig_sectors:
+                    target_lba = orig_lba
+                else:
+                    target_lba = cur_sectors
+                    cur_sectors += new_sectors
 
-            f.seek(target_lba * SECTOR_SIZE)
-            if read_from_path is not None:
-                with open(read_from_path, "rb") as rf:
-                    while True:
-                        chunk = rf.read(4 * 1024 * 1024)
-                        if not chunk:
-                            break
-                        f.write(chunk)
-            else:
-                f.write(raw_bytes)
+                f.seek(target_lba * SECTOR_SIZE)
+                if read_from_path is not None:
+                    with open(read_from_path, "rb") as rf:
+                        while True:
+                            chunk = rf.read(4 * 1024 * 1024)
+                            if not chunk:
+                                break
+                            f.write(chunk)
+                else:
+                    f.write(raw_bytes)
 
-            rem = (new_sectors * SECTOR_SIZE) - new_size
-            if rem > 0:
-                f.write(b"\x00" * rem)
+                rem = (new_sectors * SECTOR_SIZE) - new_size
+                if rem > 0:
+                    f.write(b"\x00" * rem)
 
-            # Update both-endian LBA (offset +2) and Size (offset +10) in ISO9660 dir record
-            f.seek(rec_abs + 2)
-            f.write(struct.pack("<I", target_lba) + struct.pack(">I", target_lba))
-            f.seek(rec_abs + 10)
-            f.write(struct.pack("<I", new_size) + struct.pack(">I", new_size))
+                # Update both-endian LBA (offset +2) and Size (offset +10) in ISO9660 dir record
+                f.seek(rec_abs + 2)
+                f.write(struct.pack("<I", target_lba) + struct.pack(">I", target_lba))
+                f.seek(rec_abs + 10)
+                f.write(struct.pack("<I", new_size) + struct.pack(">I", new_size))
 
-        # Update PVD volume space size (both-endian at sector 16 + 80)
-        f.seek(16 * SECTOR_SIZE + 80)
-        f.write(struct.pack("<I", cur_sectors) + struct.pack(">I", cur_sectors))
+            # Update PVD volume space size (both-endian at sector 16 + 80)
+            f.seek(16 * SECTOR_SIZE + 80)
+            f.write(struct.pack("<I", cur_sectors) + struct.pack(">I", cur_sectors))
+        os.replace(tmp_iso, dst_iso)
+    except Exception:
+        if tmp_iso.exists():
+            tmp_iso.unlink()
+        raise

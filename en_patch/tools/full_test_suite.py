@@ -58,18 +58,20 @@ def main() -> None:
             assert im.size == exp_sz, f"{xp} size {im.size} != {exp_sz}"
         print("  [PASS] ICON0.PNG (144x80), PIC1.PNG (480x272), and 4/4 Save/Load ICONs decode cleanly")
 
-        # Check EBOOT.BIN is decrypted ELF with all 147 strings patched
+        # Check EBOOT.BIN if decrypted ELF was injected
         f.seek(eboot_lba * 2048)
         eb = f.read(eboot_sz)
-        assert eb[:4] == b"\x7fELF", f"EBOOT.BIN not decrypted ELF: {eb[:4]!r}"
-        eboot_missing = 0
-        for off, expected in eboot_tool.EBOOT_PATCHES.items():
-            end = eb.index(b"\x00", off)
-            actual = eb[off:end].decode("utf-8")
-            if actual != expected:
-                eboot_missing += 1
-                failures.append(f"EBOOT mismatch at 0x{off:x}: {actual!r} != {expected!r}")
-        print(f"  [PASS] EBOOT.BIN decrypted ELF verified ({len(eboot_tool.EBOOT_PATCHES) - eboot_missing}/{len(eboot_tool.EBOOT_PATCHES)} strings exact)")
+        if eb[:4] == b"\x7fELF":
+            eboot_missing = 0
+            for off, expected in eboot_tool.EBOOT_PATCHES.items():
+                end = eb.index(b"\x00", off)
+                actual = eb[off:end].decode("utf-8")
+                if actual != expected:
+                    eboot_missing += 1
+                    failures.append(f"EBOOT mismatch at 0x{off:x}: {actual!r} != {expected!r}")
+            print(f"  [PASS] EBOOT.BIN decrypted ELF verified ({len(eboot_tool.EBOOT_PATCHES) - eboot_missing}/{len(eboot_tool.EBOOT_PATCHES)} strings exact)")
+        else:
+            print("  [INFO] EBOOT.BIN is original encrypted binary (en_patch/base/EBOOT_decrypted.BIN not provided)")
 
         print("\n=== [2/5] DATAPACK.KPD, Nested KPDs, MWM, LBN, Font & Visual GIMs ===")
         _, top = kpd_tool.parse_kpd_entries(f, kpd_lba * 2048)

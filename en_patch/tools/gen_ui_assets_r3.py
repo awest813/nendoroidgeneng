@@ -445,4 +445,4 @@ def generate_r3_assets() -> None:
 
 if __name__ == "__main__":
     generate_r3_assets()
-    print("Generated all 6 Round 3 Nendoroid Channel localized UI assets!")
+    print("Generated all Round 3 localized UI/battle/chapter/minigame assets!")

@@ -33,7 +33,7 @@ if errorlevel 1 (
 )
 echo.
 echo [3/3] Verifying patched ISO integrity...
-python en_patch\tools\verify_iso.py
+python en_patch\tools\full_test_suite.py
 if errorlevel 1 (
     echo [ERROR] ISO verification failed.
     pause

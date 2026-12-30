@@ -13,9 +13,22 @@ TUT_OUT = OUT_DIR / "tutorials"
 FONT_BOLD = r"C:\Windows\Fonts\segoeuib.ttf"
 FONT_ARIAL = r"C:\Windows\Fonts\arialbd.ttf"
 
+_FALLBACK_FONTS = [
+    r"C:\Windows\Fonts\segoeuib.ttf",
+    r"C:\Windows\Fonts\arialbd.ttf",
+    "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+    "/Library/Fonts/Arial Bold.ttf",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+    "/usr/share/fonts/TTF/DejaVuSans-Bold.ttf",
+]
+
 
 def get_font(size: int, path: str = FONT_BOLD) -> ImageFont.FreeTypeFont:
-    return ImageFont.truetype(path, size)
+    for candidate in (path, *_FALLBACK_FONTS):
+        if candidate and Path(candidate).exists():
+            return ImageFont.truetype(candidate, size)
+    return ImageFont.load_default(size)
 
 
 def draw_outlined_text(
